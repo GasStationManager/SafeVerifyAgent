@@ -1,9 +1,10 @@
 # openai/math — claimed Lean proof that the matrix multiplication exponent is 9/4
 
 Status: **no defect found; statement EXACT; the headline's import closure built here with
-clean axioms, 2026-12-13.** What did not run is stated first: no externally developed kernel
-(nanoda, con-leche, con-ron) saw the proof; `leanchecker`'s replay of the project modules
-was still running when this was written (result appended in §7); the comparator itself was
+clean axioms and replayed by `leanchecker`, 2026-12-13.** What did not run is stated first:
+no externally developed kernel (nanoda, con-leche, con-ron) saw the proof; `leanchecker`
+shares Lean's own kernel, so its pass is a check on the stored environment, not an
+independent implementation; the comparator itself was
 not run (its two checks, statement equality and permitted axioms, were reproduced by hand);
 the repository's own `lakefile.lean` was not executed. The mathematics was read at the top
 of the route and at the places an error was most likely, not checked: of about 258,000
@@ -40,6 +41,7 @@ for matrix multiplication, which would be the first superlinear lower bound of i
 | supply chain | Mathlib pin is an upstream tag; the nine packages Lake resolved for Mathlib equal the repository manifest's revisions. The other 31 dependencies of the monorepo are not in the closure and were not fetched. |
 | build | the 592 closure files and the challenge file were copied into an isolated project with a minimal `lakefile.toml` (Mathlib at the pinned commit, `autoImplicit false`) and built with `lake build`: 9,518 jobs, 0 errors, about 50 minutes on 4 cores. SHA-256 of every file built: `mm-intake/SLICE-SHA256.txt`. |
 | axioms | `#print axioms` on `square_exponent`, `dual_exponent`, `rectangular_exponent`, `MatrixExponent.omega_eq`: `[propext, Classical.choice, Quot.sound]` each (`mm-intake/AXIOMS.txt`). |
+| `leanchecker` | all 592 project modules replayed in 20 batches, every batch exit 0 (`mm-intake/LEANCHECKER.txt`). One all-at-once run and nine batches were first killed for lack of memory (exit 137); the cause was the checker's parallel replay (13 GB), and each passes with `LEAN_NUM_THREADS=1` (peak 3.2 GB). Exit 137 was treated as no verdict (playbook lesson 21). Mathlib's modules were not replayed. |
 | export | `lean4export` 3.1.0 (tag v4.34.0, built against v4.34.1) of the three theorems with dependencies: 1.21 GB NDJSON, SHA-256 `90444ef2…8b5f44`; it contains exactly 3 `axiom` records, 68,852 `thm`, 22,258 `def`, 1,517 `inductive`, 39 `opaque`. Not replayed by an external kernel here. |
 | argument | route mapped; both load-bearing new results read to a mechanism and tested numerically against known facts; no contradiction found (§4). |
 
@@ -99,11 +101,38 @@ Nodes in `mm-intake/argument/`; each cites only `file:line` that was read.
   dimension 2 the Schouten identity ε_AB ε_CD = ε_AC ε_BD − ε_AD ε_BC is an exact two-term
   instance of such an identity at half the routing cost, so the phenomenon is real.
 
+- **The dichotomy** (DICHOTOMY). `SharedPrice`: if a spectral point extends to one more
+  party within given prices for each parameter value separately (outside a finite set), one
+  extension works for all values. If it fails, a valued lift and a tripod construction with a
+  strong minimum principle give D = D_* = Σa − (Σ1/a)⁻¹ everywhere, hence the contact point
+  (D_*(1,1,1) = 8/3, 6/(8/3) = 9/4) and a whole surface of spectral points that yields the
+  rectangular formula and α = 1/2; this branch uses the upper-bound inequality twice. If it
+  holds, sorting with exponent p < 2 follows in the same network model as `Tagged.Hard`, and
+  compression "for every η" contradicts Hard; the reader found no quantifier mismatch (p
+  never meets σ). Transfer between fields goes from any field down to some F_p by residue
+  specialisation, the direction that needs no equality across characteristics.
+
 Escalations raised by readers and their state: E1 (lower bound rests on an unpublished
 circuit-type lower bound) open as a claim, not refuted; E2 (upper bound rests on a new
 universal spectral inequality) open as a claim, tested; E3/E4 (the Busemann-convexity claim)
 tested against all known spectral points, proof read, open for an expert. No reader found a
 statement of the Lean that contradicts a known fact.
+
+## 4a. Big integers and kernel arithmetic
+
+Essentially none. Longest literal in the closure source: 11 digits (20000000000); 94
+seven-digit-or-longer constants, all slack constants in symbolic bounds. No primality or
+factorisation certificates, no modular-power chains, no numeric tables; factorials and
+binomials occur only symbolically. No `native_decide`, no `decide +kernel`; the `decide`
+calls on numerals that were looked at are of the kind `4 ≤ 10000000`. Two explicit large
+powers: `2 ^ 100` inside a real inequality proved by `linarith` and never evaluated
+(`Rectangle/Folding/Swap.lean:198`), and `((4 * 5) ^ 300 : ℕ)`, a 391-digit radix parameter
+(`Sphere/Price/Run.lean:514`) under the closure's only `set_option exponentiation.threshold
+300`, so the elaborator evaluates that power once; whether the kernel also reduces it was
+not traced. In the 1.21 GB export (91,110 declarations including Mathlib dependencies)
+there are 2,473 `natVal` literals, the longest 39 digits; 20^300 is not among them. The
+kernel exposure of this proof is definitional unfolding (1,684 `decide` sites over small
+finite types, 1,442 `rfl`-closed theorems), not arithmetic.
 
 ## 5. Denominators
 
@@ -113,11 +142,11 @@ statement of the Lean that contradicts a known fact.
 | lines | 37,857,503 | 257,771 |
 | built here | — | 593 of 593 |
 | scanned mechanically | — | 593 of 593 |
-| read line by line | — | statement files in full; about 60 files on the route in whole or part (six nodes) |
+| read line by line | — | statement files in full; about 70 files on the route in whole or part (seven nodes) |
 | kernel-exposure markers unexamined | — | 1,684 `decide` sites, 223 bare-`rfl` theorems, 1,219 closing-`rfl`, 94 seven-digit numerals |
 
-Not read at all: the dichotomy's "no shared price" branch (tripod and contact
-constructions), the sorting-network and routing layers, the universal processor
+Read only at the top level: the dichotomy's two branches. Not read at all: the analytic
+lemmas under the tripod (strong minimum principle, `one_rate`), the sorting-network and routing layers, the universal processor
 (≈ 10k lines), most of the compilation chain's proof bodies, the in-tree asymptotic-spectrum
 theory beneath `strictComparison`.
 
@@ -156,7 +185,8 @@ here from source against upstream Mathlib with only the three standard axioms. S
 theorem is false, the fault is in Lean's kernel or Mathlib, not in a trick in the source
 that this audit could find. The proof was not checked by an independently written kernel
 here, which is the step that would address a kernel fault directly; the 1.2 GB export is the
-input for that.
+input for that. `leanchecker` did replay every project module successfully, but it uses the
+same kernel.
 
 Is the mathematics believable? Reading found a real argument, not a degenerate one: two new
 structural theorems about the asymptotic spectrum of tensors, each derived from explicit
