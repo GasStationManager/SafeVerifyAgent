@@ -1,0 +1,321 @@
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Chunks.lean:36	scl only [hu, hu', hl, hl', hi, p.q_lower, p.B_lower, p.m_upper]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Chunks.lean:43	scl unfold [freq, chunkStart, Params.a, Params.k] only [p.lower, hu]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Chunks.lean:52	scl unfold [freq, Params.a, Params.b, Params.k, Params.V]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Chunks.lean:57	scl unfold [freq, chunkStart, Params.a, Params.k] only [p.lower, hu]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Expansion.lean:94	scl only
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Result.lean:56	have hz : 2 * p.V ≤ p.Z := by scl unfold [Params.V, Params.Z] only [p.lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Result.lean:67	· scl only [p.lower, hu, hh (a, j), hs (a, j), (L (a, j)).s_pos]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Result.lean:72	scl only [p.lower, hu, hBit]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Result.lean:75	scl only [p.lower, hX, hBit]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Result.lean:76	v_le k := by rw [hv]; scl unfold [Params.V] only [p.lower, hM]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Result.lean:77	inv_s_le k := by scl only [p.lower, hu', hs k]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Result.lean:78	card_S_le k := by rw [hS]; scl only [p.lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Result.lean:129	scl unfold [height] only [hq, p.lower, Q.c_pos]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Result.lean:133	(Q.width_repOne x).mono (by scl only [hq, p.lower])
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Result.lean:138	scl unfold [height, Params.V, Params.r] only [hq, p.lower, hu, Q.c_pos]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Result.lean:148	have hlarge : ∀ᶠ B : ℕ in atTop, Q.C ≤ B ∧ Q.c ≤ B := by scl only
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Formula/Assemble.lean:28	scl unfold [Params.k, rounds] only [p.bounds]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Formula/Assemble.lean:37	· scl only [p.lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Formula/Assemble.lean:38	· scl only [p.lower, p.cells]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Formula/Assemble.lean:39	· scl unfold [Params.k] only [p.bounds]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Formula/Assemble.lean:43	scl unfold [rounds] only [p.lower, p.base_ge, base_bound p]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Formula/Assemble.lean:48	scl unfold [Params.k] only [p.bounds, p.base_ge, capacity p]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Formula/Assemble.lean:54	scl unfold [Params.k] only [p.bounds, p.base_ge, capacity p]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Formula/Assemble.lean:84	scl unfold [Params.k] only [p.lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Formula/Assemble.lean:122	· scl only [p.lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Formula/Assemble.lean:123	· scl only [p.lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Formula/Assemble.lean:125	· scl unfold [Params.a, Params.k] only [p.lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Formula/Assemble.lean:126	· scl unfold [Params.a, Params.b, Params.k] only [p.lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Formula/Assemble.lean:129	scl unfold [Params.b, Params.k] only [p.lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Geometry/Frame.lean:50	scl -generic unfold [ρ] only [p.q_lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Geometry/Frame.lean:52	scl -generic unfold [Params.a, Params.b, ρ, Params.k] only [p.lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Geometry/Frame.lean:55	have hq : 0 < (p.q : ℝ) := by scl -generic only [p.q_lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Geometry/Frame.lean:56	have hk : 0 < (p.k : ℝ) := by scl -generic unfold [Params.k] only [p.lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Geometry/Frame.lean:71	lemma M_large : 1000 ≤ p.M := by scl -generic only [p.q_lower, p.M_lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Geometry/Frame.lean:146	scl -generic +abs only [M_large p, ha, hg, hx 0, hx 1]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Geometry/Frame.lean:151	scl -generic +abs unfold [lag] only [ht, hx, c.abs_ell_le P, M_large p]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Geometry/Grid.lean:70	have hN : 0 < (N : ℝ) := by scl -generic unfold [N] only [p.lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Geometry/Grid.lean:72	· scl -generic unfold [N] only [p.bounds]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Geometry/Grid.lean:84	scl -generic unfold [ρ, N, δ, Params.a, Params.k] only [p.lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Geometry/Motion.lean:69	scl -generic unfold [ρ] only [h, p.q_lower, p.M_lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Geometry/Motion.lean:73	scl -generic unfold [Params.Z, δ, Params.a, Params.k] only [h, p.lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Geometry/Peel.lean:71	_ ≤ _ := by scl -generic unfold [Params.Z] only [p.lower, norm_nonneg P]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Geometry/Peel.lean:72	· scl -generic unfold [Params.Z] only [p.lower, norm_nonneg P]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Geometry/Peel.lean:88	scl -generic unfold [Params.V, Params.a, Params.k] only [p.lower, h.1]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Geometry/Peel.lean:91	scl -generic unfold [Params.Z, Params.a, Params.k] only [p.lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Integer/Estimates.lean:37	theorem base_le_Q : (p.B : ℝ) ≤ Q p := by scl unfold [Q] only [p.lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Integer/Estimates.lean:39	theorem cells_le_Q : exp ((p.B : ℝ) ^ 4) ≤ Q p := by scl unfold [Q] only [p.lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Integer/Estimates.lean:41	theorem walls_le_Q : p.Z ≤ Q p := by scl unfold [Q, Params.Z] only [p.bounds]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Integer/Estimates.lean:48	scl unfold [Q, Params.tol] only [p.lower, hn]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Integer/Estimates.lean:112	have hmd : p.m ≤ p.d := by scl unfold [Params.d] only [p.lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Integer/Estimates.lean:116	scl unfold [Params.k] only [p.lower, hη, f.mass_pos, hf.mass, hf.deg, hc]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Integer/Estimates.lean:121	scl unfold [Q, Params.d] only [p.bounds, hη, hη']
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Peel/Job.lean:26	have hZ : 1 ≤ p.Z := by scl unfold [Params.Z] only [p.lower]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Upgrade/Sizing.lean:63	scl (deepen := 2) unfold [slack] only [sa.J_large, Q.c_pos]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Upgrade/Sizing.lean:68	scl (deepen := 3) unfold [D]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Upgrade/Sizing.lean:108	scl only [sz.B_small, sz.q_large, sz.q_le]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Upgrade/Sizing.lean:117	scl (deepen := 2) only [sz.q_large, sz.q_le, sz.poly_le, sz.m_le, hw, hb,
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Upgrade/Sizing.lean:130	scl only [sz.q_large, sz.q_le, sz.c_lower, sz.C_le, s.m_ge]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Upgrade/Sizing.lean:137	scl only [sz.q_large, sz.q_le]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/DigitSum/Estimates.lean:124	scl unfold [extra] only [hc]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/DigitSum/Estimates.lean:129	scl unfold [slack] only [hc]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/DigitSum/Estimates.lean:134	scl only [hc]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/DigitSum/Estimates.lean:165	scl unfold [extra] only [h, Q.c_pos]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/DigitSum/Estimates.lean:170	scl unfold [slack, extra] only [hv]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Construct/Pulse.lean:84	scl -generic unfold [step, Room] only [h]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Construct/Pulse.lean:87	pulse_bound p unfold [step, Room] [h]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Construct/Pulse.lean:90	scl -generic unfold [step, Room] only [h]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Construct/Pulse.lean:93	exact le_trans (by pulse_bound p) h.log
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Construct/Pulse.lean:96	exact p.card_bin_le.trans (by pulse_bound p unfold [step, Room] [h])
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Construct/Pulse.lean:99	pulse_bound p unfold [step, Room] [h, hd]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Construct/Pulse.lean:113	pulse_bound p unfold [fanFee, fee] [p.card_bin_le]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Construct/Pulse.lean:116	pulse_bound p unfold [fee]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Construct/Pulse.lean:225	have hc : p.count ≤ p.W := by pulse_bound p [p.card_bin, p.card_bin_le]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Construct/Pulse.lean:230	have hu : allowance p d ≤ p.W := (hr.fits hd).trans (by pulse_bound p)
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Construct/Pulse.lean:431	have hW : C ≤ p.W := hB.trans (by pulse_bound p)
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/BinGeometry.lean:42	pulse_bound p
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/BinGeometry.lean:44	theorem wf_lt_g : p.wf < p.g := by pulse_bound p
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Fraction.lean:51	linarith only [this, hfrac, hn, show p.chi ≤ 1 by pulse_bound p]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Fraction.lean:68	exact (div_le_div₀ ((abs_nonneg _).trans hnum) hnum p.g_pos hab).trans (by pulse_bound p)
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Fraction.lean:85	pulse_bound p
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Fraction.lean:98	_ ≤ _ := by pulse_bound p [norm_nonneg X, h]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Fraction.lean:131	(div_le_div₀ (by pulse_bound p)
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Fraction.lean:133	_ ≤ _ := by pulse_bound p
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Mirror.lean:21	one_le := by pulse_bound p
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Mirror.lean:47	have ht : p.T ≤ p.extent := by pulse_bound p unfold [extent]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Mirror.lean:49	have hw : p.W ≤ p.extent := by pulse_bound p unfold [extent]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Support.lean:79	pulse_bound p [h]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Support.lean:96	have hsmall : 2 * p.g ≤ 1 / 2 := by pulse_bound p
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Support.lean:99	exact (not_le_of_gt (show p.B ^ 4 < p.W * (P 0 / 2) by pulse_bound p [h])) this
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Tactic.lean:27	| `(tactic| pulse_bound $p $[unfold [$ids,*]]? $[[$ts,*]]?) => do
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Tactic.lean:30	`(tactic| scl -generic
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Wall.lean:29	pulse_bound p [h']
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Propagate/Band.lean:95	pulse_bound p [hi, hctrl]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Propagate/LowBand.lean:28	left_bound := by pulse_bound p
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Propagate/LowBand.lean:29	right_bound := by pulse_bound p
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Propagate/LowBand.lean:38	pulse_bound p [hlo]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Propagate/LowBand.lean:43	have ht : h * (p.B ^ 8)⁻¹ ≤ (p.B ^ 4)⁻¹ := by pulse_bound p [hh]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Propagate/LowBand.lean:69	pulse_bound p [hlpos, hlm, s.m_ge, hB, herr]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Propagate/Potential.lean:31	left_bound := by pulse_bound p
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Propagate/Potential.lean:37	have hloss : h * (p.B ^ 8)⁻¹ ≤ p.eta / 4 := by pulse_bound p [hh]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Propagate/Potential.lean:55	_ ≤ _ := by pulse_bound p [hi]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Propagate/Potential.lean:83	_ ≤ _ := (mul_le_mul_of_nonneg_right (by pulse_bound p) (abs_nonneg _)).trans (hw X)
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Propagate/Potential.lean:92	(mul_le_mul_of_nonneg_right (by pulse_bound p) (abs_nonneg _))
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Secant/Accounting.lean:259	_ ≤ _ := by pulse_bound p [hB]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Secant/Accounting.lean:264	pulse_bound p
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Secant/Accounting.lean:281	pulse_bound p [apertureMass_pos, apertureMass_le_one]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Secant/Accounting.lean:310	have hbt : p.c * (1 + p.sigma) < τ := by pulse_bound p [ht]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Secant/Budget.lean:81	_ ≤ p.B ^ 4 * (p.eta / 4) := by pulse_bound p
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Extract.lean:33	pulse_bound p unfold [seedM]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Extract.lean:36	pulse_bound p unfold [seedM]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Extract.lean:39	pulse_bound p unfold [seedM]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Extract.lean:50	pulse_bound p [h]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Extract.lean:68	have hU : p.U ≤ p.seedM := by pulse_bound p unfold [seedM]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Extract.lean:78	pulse_bound p [hg, p.mesh_le]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Extract.lean:82	pulse_bound p unfold [seedM]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Extract.lean:128	pulse_bound p [hsize, p.card_bin_le]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Extract.lean:131	pulse_bound p [hsize, p.card_bin_le]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Extract.lean:158	have heta : p.eta ≤ 0.9 := by pulse_bound p
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Extract.lean:161	(hsup.trans (by pulse_bound p))
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Localize.lean:83	scl only [hq, hM, h, t.mg]
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Localize.lean:90	scl only [hm, norm_nonneg A, hy, ha 0, ha 1]
+generic_point	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Localize.lean:231	generic_point m =>
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Localize.lean:233	· scl only
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Localize.lean:234	· scl only
+scl	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Localize.lean:235	· scl only
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Boost.lean:52	pulse_bound p [h1]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Locate.lean:76	h.trans_le (by pulse_bound p)
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Locate.lean:82	exact le_trans h.le (by pulse_bound p)
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Locate.lean:85	obtain ⟨_, _⟩ := in_band (h.1.trans_le (by pulse_bound p))
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Locate.lean:91	pulse_bound p [h]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Locate.lean:119	pulse_bound p [hik, hψ]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Locate.lean:127	have : p.sigma ≤ 1 := by pulse_bound p
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Locate.lean:155	pulse_bound p [hi, hik, hx, h]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Locate.lean:172	le_trans (mul_le_mul_of_nonneg_right (by pulse_bound p) (le_max_left ..)) hwall
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Locate.lean:189	pulse_bound p [hone, hwall']
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Locate.lean:213	exact hr.trans_le (by pulse_bound p [hone])
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Locate.lean:236	have hσ : p.sigma ≤ 1 := by pulse_bound p
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Locate.lean:237	have hκ : p.kappa ≤ 2 := by pulse_bound p
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Locate.lean:241	le_trans aff_ctrl (mul_le_mul_of_nonneg_right (by pulse_bound p) (by positivity))
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Locate.lean:247	pulse_bound p unfold [ctrl] [hc]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Locate.lean:251	pulse_bound p unfold [ctrl] [h]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Locate.lean:256	pulse_bound p unfold [ctrl] [h]
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Locate.lean:291	exact hQ.trans (by pulse_bound p)
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Locate.lean:294	fun _ h => h.1.trans (by pulse_bound p)
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Locate.lean:297	le_trans (add_le_add h.2 le_rfl) (by pulse_bound p)
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Multiply.lean:56	exact ⟨h, by pulse_bound p [this]⟩
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Power.lean:65	exact le_trans (by pulse_bound p) (zone_one hx.pos hp.1)
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Transfer.lean:29	mul_le_of_le_one_left (U.support_nonneg P) (by pulse_bound p)
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Zones.lean:31	exact this.trans (by pulse_bound p [hik])
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Zones.lean:37	(mul_lt_mul_of_pos_right (neg_lt_neg (by pulse_bound p)) hp)
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Zones.lean:55	_ ≤ _ := by pulse_bound p
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Zones.lean:60	exact le_trans (add_le_add h hP.1.le) (by pulse_bound p)
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Zones.lean:84	exact hs.2.trans_lt (by pulse_bound p)
+pulse_bound	OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Zones.lean:104	pulse_bound p [hx, hy, hz]
+scl	OAI/NumberTheory/Transcendence/Arith/Scl.lean:835	trace[scl.model] ""
+scl	OAI/NumberTheory/Transcendence/Arith/Scl.lean:837	trace[scl.model] ""
+scl	OAI/NumberTheory/Transcendence/Arith/Scl.lean:848	trace[scl] ""
+scl	OAI/NumberTheory/Transcendence/Arith/Scl.lean:852	trace[scl] ""
+scl	OAI/NumberTheory/Transcendence/Arith/Scl.lean:855	trace[scl] ""
+scl	OAI/NumberTheory/Transcendence/Arith/Scl.lean:869	trace[scl] ""binary""natural""
+scl	OAI/NumberTheory/Transcendence/Arith/Scl.lean:961	trace[scl] ""
+scl	OAI/NumberTheory/Transcendence/Arith/Scl.lean:994	let `(tactic| scl $config:optConfig $[unfold [$ids,*]]? $[only%$onlyTok]? $[[$ts,*]]?) := stx
+scl	OAI/NumberTheory/Transcendence/Arith/Scl/Search.lean:852	trace[scl.cuts] ""
+scl	OAI/NumberTheory/Transcendence/Arith/Scl/Search.lean:878	trace[scl.cuts] ""
+scl	OAI/NumberTheory/Transcendence/Arith/Scl/Search.lean:897	trace[scl.steps] ""
+scl	OAI/NumberTheory/Transcendence/Arith/Scl/Search.lean:905	trace[scl.steps] ""
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/Bound.lean:397	| `(tactic| diag_bound $s $[[$hs,*] $[[$ls,*]]?]?) =>
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:368	(fast_bool.prod (fast_label s w)).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:373	diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:376	(fast_signed (span s)).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:379	(((fast_addr s w).prod (fast_amt s w)).equiv _).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:384	(fast_signed (accBits s)).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:387	((fast_letter s w).prod (fast_acc s w)).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:396	diag_bound s [sort_depth s, sh_depth s])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:426	(by diag_bound s [(fast_addr s w).len_le, (fast_amt s w).len_le])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:446	((test_slot_zero hp i).or (xd.eq yd).not).mono (by diag_bound s [(fast_addr s w).len_le])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:462	exact (he.and (hc.imp hl)).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:481	diag_bound s [sort_depth s, sh_depth s, (fast_letter s w).len_le, (fast_bundle s w).len_le])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCodec.lean:45	exact (fast_fin _).mono (by diag_bound s [h])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCodec.lean:48	(s.fast_pidCodec.prod (fast_bool.prod s.fast_pinCodec)).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCodec.lean:51	(Fast.pi fun _ => fast_word _).mono (by simp only [Nat.card_fin]; diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCodec.lean:54	(s.fast_headerCodec.prod s.fast_cablesCodec).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:109	(hh.equiv (payloadEquiv s)).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:113	(((fast_payload s w).prod hs).equiv (packetEquiv s)).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:116	(s.fast_headerCodec.option.prod (fast_payload s w)).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:122	diag_bound s [(fast_data s 0).len_le]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:128	diag_bound s [requests_le s]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:129	diag_bound s [h]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:152	diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:236	diag_bound s [requests_le s]))
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:303	diag_bound s [requests_le s]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:415	diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:52	(S.data.coord_fast.len_le.trans (by diag_bound s))) c)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:64	(Nat.pow_le_pow_right (by decide) (by diag_bound s))⟩)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:82	diag_bound s [S.data.coord_fast.len_le])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:83	· exact ((r.dst_easy j).patch _).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:84	· exact (r.amount_easy j).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:111	⟨A.exp r, (S.data.exp_small r).trans (Nat.pow_le_pow_right (by decide) (by diag_bound s))⟩
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:115	(S.data.row_fast.len_le.trans (by diag_bound s))) r
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:140	exact le_trans S.small (by diag_bound s)⟩
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:144	exact i.isLt.le.trans (by diag_bound s)⟩
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:165	· exact easy_signed_iff.mpr (hv.mono (by diag_bound s))
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:166	· exact easy_signed_iff.mpr ((hv.neg (span s) (fun a => (v a).property)).mono (by diag_bound s))
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:170	easy_signed_iff.mpr (S.data.weight_easy.mono (by diag_bound s)),
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:172	(S.easy_notes S.rowEm).mono (by diag_bound s)⟩
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:181	diag_bound s [s.pid_len.le])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:183	(hh.fst.prod hh.snd.fst)).mono (by rw [Nat.mul_zero]; diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:212	diag_bound s [(fast_data s 0).len_le])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:223	have h : 4 ≤ arityGate s := by diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostVerify.lean:126	diag_bound s [queue_depth s])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostVerify.lean:131	diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostVerify.lean:134	diag_bound s [(fast_state s 0).len_le]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostVerify.lean:150	diag_bound s [sorter_depth (s.L + qh s) (Packet s), (fast_packet s w).len_le])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostVerify.lean:157	(.const (k := 0) 0)).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostVerify.lean:285	diag_bound s [s.pin_len, s.cables_len.le, (s.fast_invocCodec (w := 0)).len_le])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseA.lean:42	diag_bound s [s.header_len]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseA.lean:56	diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseA.lean:79	exact ⟨size.trans (by diag_bound s), lo, hi⟩
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseA.lean:100	(by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseA.lean:119	obtain ⟨a,hs,hv⟩ := (s.fast_invocCodec.mono (by diag_bound s)).slab
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseA.lean:121	refine ⟨a, hs.mono (by diag_bound s [arity_bound s]) (by diag_bound s), fun u => ?_⟩
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoom.lean:417	diag_bound s [hsize]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoom.lean:419	diag_bound s [hc, hd]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:63	le_trans (by diag_bound s [h.tile_len]) (le_max_right _ W)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:75	diag_bound s [hl])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:90	diag_bound s [h.tile_len]) p).mono (by simp)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:97	diag_bound s [s.header_len, s.pin_len, s.pid_len.le])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:104	rw [Nat.card_fin]; diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:137	((Nat.add_le_add hs (h.charge_tile ..)).trans (by diag_bound s))
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:147	((Nat.add_le_add (h.charge_tile ..) hs).trans (by diag_bound s))
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:157	diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:160	(fun _ => (pin_bound _).trans (by diag_bound s))).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:164	have c := a.mul shift Q (fun _ => (h.step_bound _ d).trans (by diag_bound s))
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:165	exact (c.sub b Q (fun _ => (h.offset_bound _ d).trans (by diag_bound s))).mono
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:166	(by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:170	have le : 2^Q ≤ 2^K := by diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:174	(by diag_bound s [h.tile_len])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:178	weight := (r.snd.gate_digits h.narrow B.kit.wt).mono (by rw [Nat.mul_zero]; diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:179	exp := ((Digits.ite anchor shift zero).add (tile B.gate.τ) Q h.exp_bound).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:186	exact ((tile d).add bonus Q (fun t => h.charge_bound t d)).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:68	simp only [Nat.mul_zero, Nat.zero_add]; diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:87	exact (fast_short (len.trans ((show s.B 1 ≤ w by diag_bound s).trans
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:88	(le_max_right ..)))).mono (by diag_bound s [len])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:99	have kc : k ≤ cap := by diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:111	rw [Nat.mul_zero, Nat.zero_add]; diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:121	exact (fast_fin _).mono (by diag_bound s [clog])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:123	(fast_bool.prod ((fast_word _).prod fast_bool)).mono (by rw [Nat.card_fin]; diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:125	exact (r.sum ((tiny_fast h).sum (d.prod d))).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:131	(fun r d => h.charge_small _ _) (by rw [← Nat.card_eq_fintype_card]; diag_bound s [h.dim])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:134	exact (m.sumElim (c.sumElim (emits_socketCharge p le_rfl))).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:136	(by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:144	diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:307	exact (fast_tiny _).mono (by diag_bound s [hlen])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:315	diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:321	diag_bound s [E.tile_fast.len_le]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:326	diag_bound s [E.C.dim]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:330	diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:332	private theorem widen : width s ≤ w s := by diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:339	short (by rw [Nat.card_fin]; diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:341	short (by diag_bound s [E.small_card])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:343	short (by rw [Nat.card_eq_fintype_card]; diag_bound s [query_card (s := s)])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:347	(by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:353	((Bit.const (k := 0) _).sumElim (.const (k := 0) _)))).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:360	rw [Nat.mul_zero]; diag_bound s [A.packet_fast.len_le]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:388	(by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:396	diag_bound s [this, E.post_emits.bound_two r A.hot]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:402	diag_bound s [hf (E.tile r), hm r]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:406	diag_bound s [A.public_fast.len_le]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:421	· exact ((E.mix_fast d (E.C.slope d)).2 r).trans (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:422	· rw [← Nat.card_eq_fintype_card]; diag_bound s [E.small_card]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:435	refine .dense ?_ ?_ (by diag_bound s [query_card (s := s)])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:442	· rw [len_prod, len_bool]; diag_bound s [E.tile_fast.len_le]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:443	· rw [Nat.mul_zero]; diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:461	diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:474	(by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:484	.dense (fun _ => .const _) (fun _ => hf) (by rw [← Nat.card_eq_fintype_card]; diag_bound s [hc])
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:486	rw [len_word, Nat.card_fin]; diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:494	diag_bound s [A.small.cap]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:496	diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:502	rw [Option.elim_none, Int.natAbs_natCast]; diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:506	exact h.trans (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:509	diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:512	(by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:521	key_fast := (A.data.key_fast.widen widen).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:526	exp_small r := (hs r).trans (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:527	exp_easy := he.mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean:234	· diag_bound s [A.data.load_charges m, hm]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean:237	diag_bound s [A.data.exponent_bound m, hm]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean:239	· diag_bound s [A.data.charges_bound m a, hm]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean:240	· rw [Int.natAbs_natCast]; diag_bound s [hm]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean:460	diag_bound s [h.volume]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean:463	(A.data.coord_fast.sum Codec.fast_bool.option).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean:466	(A.public_fast.prod (Codec.fast_signed _)).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean:469	(A.data.key_fast.prod A.packet_fast).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean:507	diag_bound s [card_le A.data.key_fast, card_le A.packet_fast]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:50	diag_bound s [slots_card n]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:81	diag_bound s [slots_card n, A.public_fast.len_le]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:90	diag_bound s [A.data.row_fast.len_le]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:99	diag_bound s [A.data.row_fast.len_le, A.data.key_fast.len_le]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:122	· exact (A.data.exp_easy.neg _ A.data.exp_small).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:123	· exact A.data.exp_easy.mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:126	· rw [extra, Int.natAbs_neg]; diag_bound s [A.data.exp_small r]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:127	· rw [extra]; diag_bound s [A.data.exp_small r]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:129	diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:130	exact (A.data.charge_emits.sumElim hextra).mono (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:138	diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:152	diag_bound s [slots_card n]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:158	(k' := s.B (10^990)) (by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:161	diag_bound s [A.public_fast.len_le]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:179	diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:223	refine ⟨S, fun n => (small n).mono ?_ (by diag_bound s),
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:225	diag_bound s [n.isLt]
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:274	(by diag_bound s)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean:55	exact (show 4096 ≤ s.B base by diag_bound s).trans (s.B_mono this)
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean:67	have ha : 2*s.mesoShrink ≤ Q s := by diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean:68	have hb : 4 * Q s ≤ 2 ^ depth s := by diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean:69	have hK : 1025 ^ (4096 * depth s) * (Q s * 4 + 1) ≤ s.mesoSize := by diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean:72	diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean:73	have room : 4*s.mesoNames+1 ≤ 2 ^ (budget s).fuel 0 := by rw [fuel_low]; diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean:74	have room' : 1024 * Q s ≤ 2 ^ (budget s).fuel 0 := by rw [fuel_low]; diag_bound s
+diag_bound	OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean:75	have time : 4096 * depth s + 1 ≤ (budget s).fuel 0 := by rw [fuel_low]; diag_bound s

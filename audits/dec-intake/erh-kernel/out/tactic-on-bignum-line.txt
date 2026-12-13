@@ -1,0 +1,4 @@
+OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Scale.lean:89: [rfl] lemma X_eq : s.X = (s.m : ℝ)^2 * (s.b : ℝ)^100 := rfl
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Binary.lean:111: [decide] _ ≤ 9 / Q ^ 161 + 8 / Q ^ 161 := by gcongr <;> decide
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Wall.lean:209: [decide] have h10 : Q ^ 10 ≤ Q ^ 210 := pow_le_pow_right₀ hQ (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:240: [decide] obtain ⟨T, hT⟩ := h (10^1400) recutIndex 10000 (by decide)

@@ -1,0 +1,331 @@
+OAI/NumberTheory/ExtendedRiemannHypothesis/Activation/High/Propagate.lean:97	exact one_div_lt_one_div_of_lt hm0 ((lt_self_pow₀ hm (by decide)).trans_le
+OAI/NumberTheory/ExtendedRiemannHypothesis/Activation/High/Seed.lean:44	mul_lt_mul_of_pos_of_nonneg' (lt_self_pow₀ hm (by decide))
+OAI/NumberTheory/ExtendedRiemannHypothesis/Activation/High/Seed.lean:45	(pow_le_pow_right₀ hb (by decide)) (pow_pos (b_pos s) _) (sq_nonneg _)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Activation/High/Seed.lean:55	_ ≤ _ := mul_le_mul_of_nonneg_left (pow_le_pow_right₀ hb (by decide)) (sq_nonneg _)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Activation/Low/Final.lean:81	exact hb.trans (le_self_pow₀ hb' (by decide))
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Formula/Assemble.lean:93	exact Nat.pow_le_pow_left (le_trans (by decide) p.base_ge) _
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Formula/Rep.lean:309	convert diag (p := p) (n := n) 1 le_rfl (fun j => decide (i = j)) using 1
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Geometry/Motion.lean:65	· exact mul_le_mul_of_nonneg_right (pow_le_pow_right₀ hM (by decide)) (by positivity)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Geometry/Peel.lean:58	(pow_le_pow_right₀ (by linarith only [M_large p]) (by decide)) (norm_nonneg _)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Upgrade/Packet.lean:118	apply pow_le_pow_right₀ _ (by decide)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Upgrade/Packet.lean:119	exact_mod_cast (le_trans (by decide) b.p.q_lower).trans b.p.B_lower
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Upgrade/Sizing.lean:109	exact Nat.le_of_mul_le_mul_left (h.trans hj) (by decide)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Window/Newton.lean:150	have hh : s.card < 2 ^ l := hk.trans_le (Nat.pow_le_pow_right (by decide) hl)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Window/Span.lean:114	exact ⟨c, fun e => (hc e).trans (Nat.pow_le_pow_right (by decide) h), hcf⟩
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Window/Template.lean:188	exact Nat.le_mul_of_pos_left _ (Nat.mul_pos (by decide) hm)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Comparison/DigitIndex.lean:84	_ ≤ _ := le_self_pow₀ hm (by decide)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Comparison/DigitIndex.lean:100	_ ≤ _ := pow_le_pow_right₀ hm (by decide)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Comparison/DigitIndex.lean:146	_ ≤ d.R := le_self_pow₀ d.one_le_r (by decide : (20 : ℕ) ≠ 0)
+OAI/NumberTheory/ExtendedRiemannHypothesis/DigitSum/Estimates.lean:96	s.N_le.trans (pow_le_pow_right₀ hm (by decide))
+OAI/NumberTheory/ExtendedRiemannHypothesis/DigitSum/Estimates.lean:100	exact (pow_le_pow_left₀ hk.le hr 2).trans (pow_le_pow_right₀ d.one_le_r (by decide))
+OAI/NumberTheory/ExtendedRiemannHypothesis/DigitSum/Successor.lean:51	exact pow_le_of_le_one d.τ_pos.le d.τ_le_one (by decide)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Pressure/Measure/Hyperbolic.lean:81	exact (tendsto_pow_atTop (by decide : 2 ≠ 0)).comp
+OAI/NumberTheory/ExtendedRiemannHypothesis/Pressure/Measure/Projection.lean:65	(tendsto_pow_atTop (by decide))))
+OAI/NumberTheory/ExtendedRiemannHypothesis/Pressure/Sector/Basic.lean:69	have := a.rate_le_pressure p (by decide) hne
+OAI/NumberTheory/ExtendedRiemannHypothesis/Price/Tangent.lean:186	· rw [hw, soft_zero, show Finset.univ = ({0,1} : Finset (Fin 2)) by decide]
+OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/ChebotarevProof.lean:209	filter_upwards [(tendsto_pow_atTop (by decide : (2 : ℕ) ≠ 0)).eventually
+OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Scale.lean:91	lemma b_pos : 0 < s.b := lt_of_lt_of_le (by decide) s.b_ge
+OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Scale.lean:95	simpa using Nat.pow_le_pow_right s.b_pos (show 1 ≤ P.J from le_trans (by decide) P.J_large)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Scale.lean:123	((tendsto_pow_atTop (by decide : 2 ≠ 0)).comp tendsto_m_real).atTop_mul_atTop₀
+OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Scale.lean:124	((tendsto_pow_atTop (by decide : 100 ≠ 0)).comp tendsto_b_real)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Binary.lean:111	_ ≤ 9 / Q ^ 161 + 8 / Q ^ 161 := by gcongr <;> decide
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Compose.lean:39	(show (1 : ℕ) < 2 by decide)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Compose.lean:52	_ ≤ _ := pow_le_pow_right₀ q1 (by decide)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Compose.lean:70	have q3 : Q ≤ Q ^ 3 := le_self_pow₀ q1 (by decide)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Pad.lean:196	(log_le_self q0.le).trans (le_self_pow₀ q1 (by decide))
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Tree.lean:46	· exact (h ..).trans (by decide)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Tree.lean:48	· exact (h ..).trans (by decide)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Wall.lean:117	· exact le_self_pow₀ hQ (by decide)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Wall.lean:118	· exact (le_self_pow₀ (n := 10) hQ (by decide)).trans
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Wall.lean:209	have h10 : Q ^ 10 ≤ Q ^ 210 := pow_le_pow_right₀ hQ (by decide)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Construct/Pulse.lean:372	exact ⟨w₂, w₁.mono (by decide), _, .start hz⟩
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Construct/Pulse.lean:385	(hr.held.scramble hc) (wy.mono (by decide)) (wv.scramble _)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Derived.lean:115	exact (s.derived_b.gap sp).mono (by decide)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/BinGeometry.lean:151	let j : Fin p.count := ⟨p.count - 1, Nat.sub_lt p.count_pos (by decide)⟩
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Digits.lean:114	refine le_trans ?_ (bound 5 (by decide))
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Digits.lean:121	refine le_trans ?_ (bound 2 (by decide))
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Digits.lean:125	refine le_trans ?_ (bound 100 (by decide))
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Foundation.lean:190	lemma exponent_pos : 0 < exponent := by decide
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Foundation.lean:228	exact le_self_pow₀ (by exact_mod_cast s.m_pos) (by decide)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Foundation.lean:257	exact pow_le_of_le_one d.τ_pos.le d.τ_le_one (by decide)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Foundation.lean:278	(h.raw_width_aux hl).trans (pow_le_pow_right₀ d.one_le_log_R (by decide))
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Foundation.lean:295	_ ≤ _ := by rw [← pow_mul]; exact pow_le_pow_right₀ (by linarith) (by decide)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Foundation.lean:311	le_trans (by exact_mod_cast (show 3 ≤ Q.q from le_trans (by decide) h.prime_large)) h.prime_le
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Foundation.lean:319	· exact hC'.trans (le_self_pow₀ hl1 (by decide))
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Foundation.lean:324	exact mul_le_mul_of_nonneg_left (pow_le_pow_right₀ hl1 (by decide)) (Nat.cast_nonneg _)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Realization.lean:244	(le_trans (by linarith [p.q_bound]) (le_self_pow₀ hb (by decide)))
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Realization.lean:264	inv_anti₀ p.B_pos (le_self_pow₀ h₁ (by decide))
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Params.lean:45	theorem k_pos : 0 < p.k := lt_of_lt_of_le (by decide) p.k_ge
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Secant/Budget.lean:161	(le_trans (by norm_num) p.B_ge).trans (le_self_pow₀ (B_ge p) (by decide))
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Secant/Budget.lean:171	exact le_trans (by linarith [p.q_bound, qtwo p]) (le_self_pow₀ (B_ge p) (by decide))
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Secant/Budget.lean:178	(le_trans (le_trans (by norm_num) p.B_ge) (le_self_pow₀ (B_ge p) (by decide)))
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Localize.lean:157	S.M ^ 10 ≤ S.M ^ 60 := pow_le_pow_right₀ hM (by decide)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Psi.lean:45	have hq : (1 : ℝ) ≤ q := by exact_mod_cast le_trans (by decide) p.q_ge
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Psi.lean:85	(pow_le_pow_right₀ hB (by decide)),
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Psi.lean:159	(le_self_pow₀ (by linarith) (by decide))
+OAI/NumberTheory/Transcendence/Arith/Artin/BrauerGroup.lean:52	have hij' : 2^i * 2 ≤ (2 : ℕ)^j := by rw [← pow_succ]; exact Nat.pow_le_pow_right (by decide) hij
+OAI/NumberTheory/Transcendence/Arith/CFT/Twisting.lean:98	orderOf_eq_prime (by decide) (by decide)
+OAI/NumberTheory/Transcendence/Arith/Gauge/Det.lean:399	have : FiniteDimensional K V := .of_finrank_pos (by rw [hr]; decide)
+OAI/NumberTheory/Transcendence/Arith/Place/BaseField.lean:255	⟨fun hx => exists_pow v x hx (by decide), by rintro ⟨y,rfl⟩; exact sign_sq ..⟩
+OAI/NumberTheory/Transcendence/Arith/Place/LocalGlobal.lean:190	apply (pow_right_strictMono₀ (by decide : 1 < (2:ℕ))).injective
+OAI/NumberTheory/Transcendence/Arith/Scl/Cuts.lean:347	let neg := decide (e.num ≥ 0)
+OAI/NumberTheory/Transcendence/Arith/Scl/Cuts.lean:784	let neg := decide (v < 0)
+OAI/NumberTheory/Transcendence/Arith/Scl/Pack.lean:152	Nat.ble k.succ (up b c) && Nat.beq (Nat.mod k c) 0
+OAI/NumberTheory/Transcendence/Arith/Scl/Rules.lean:56	bif Nat.beq n 0 then x else (↑(2 ^ n : Nat):ℝ) * x
+OAI/NumberTheory/Transcendence/Arith/Scl/Rules.lean:58	bif Nat.beq n 0 then L b x else L b x + (n : ℝ) * L b 2
+OAI/NumberTheory/Transcendence/Arith/Scl/Rules.lean:461	theorem npowLit (b : Bool) (x : ℝ) (n : ℕ) (hn : Nat.ble 1 n = true) :
+OAI/NumberTheory/Transcendence/Arith/Scl/Search.lean:181	let neg := decide (c > 0)
+OAI/NumberTheory/Transcendence/Arith/Scl/Search.lean:266	let n := decide (c > 0)
+OAI/NumberTheory/Transcendence/Arith/Scl/Search.lean:283	let neg := decide (c < 0)
+OAI/NumberTheory/Transcendence/Arith/Scl/Search.lean:491	decide (a.members[i]!.length ≤ a.members[j]!.length)) then
+OAI/NumberTheory/Transcendence/Arith/Scl/Search.lean:546	let fast := decide (r.rank < 100)
+OAI/NumberTheory/Transcendence/Arith/Scl/Simplex.lean:231	j < t.n || (low == decide (k > 0) && t.cons[j]!.tag != .eq)
+OAI/NumberTheory/Transcendence/Arith/Thesis/LocalHaar.lean:437	(inv_lt_one_of_one_lt₀ (one_lt_pow₀ ha' (by decide))) hp.le
+OAI/NumberTheory/Transcendence/Arith/Thesis/LocalHaar.lean:438	(by rw [←he]; exact inv_lt_one_of_one_lt₀ (one_lt_pow₀ ha' (by decide)))
+OAI/NumberTheory/Transcendence/Schanuel/Cube/Displacement.lean:430	lemma Batch.sq_le (r : Batch) : r.h^2 ≤ r.h := pow_le_of_le_one r.hpos.le r.h_le (by decide)
+OAI/NumberTheory/Transcendence/Schanuel/Cube/Displacement.lean:432	lemma Batch.cube_le (r : Batch) : r.h^3 ≤ r.h := pow_le_of_le_one r.hpos.le r.h_le (by decide)
+OAI/NumberTheory/Transcendence/Schanuel/Cube/Scaffold.lean:242	(pow_le_pow_of_le_one r.hpos.le r.h_le (by decide : 2 ≤ 3))
+OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Powers.lean:334	· exact ⟨1, by decide, by rw [hx, pow_one]; exact HasSpanBound.zero⟩
+OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Signs.lean:242	apply Nat.pow_lt_pow_right (by decide)
+OAI/NumberTheory/Transcendence/Shared/Batcher.lean:210	def pulse (width shift ones i : ℕ) : Bool := decide ((i + shift) % width < ones)
+OAI/NumberTheory/Transcendence/Shared/Batcher.lean:259	if i < n then decide (a ≤ i) else decide (i - n < b) := by
+OAI/NumberTheory/Transcendence/Shared/Batcher.lean:291	fun i ↦ if up then decide (2 ^ b - k ≤ i.val) else decide (i.val < k)
+OAI/NumberTheory/Transcendence/Shared/Batcher.lean:301	rw [min_bool, width_succ, pulse_and (Nat.pow_pos (by decide))]
+OAI/NumberTheory/Transcendence/Shared/Batcher.lean:309	rw [max_bool, width_succ, pulse_or (Nat.pow_pos (by decide))]
+OAI/NumberTheory/Transcendence/Shared/Batcher.lean:353	· split <;> decide
+OAI/NumberTheory/Transcendence/Shared/Batcher.lean:366	Monotone (fun x ↦ decide (a ≤ x)) := by
+OAI/NumberTheory/Transcendence/Shared/Batcher.lean:374	let cut := fun a : α ↦ decide (sort b true x i ≤ a)
+OAI/NumberTheory/Transcendence/Shared/Batcher.lean:387	let cut := fun a : α ↦ decide (sort b false x j ≤ a)
+OAI/NumberTheory/Transcendence/Shared/Batcher.lean:422	Nat.xor_lt_two_pow hx (Nat.pow_lt_pow_right (by decide) hj)
+OAI/NumberTheory/Transcendence/Shared/Batcher.lean:436	have hstride : 2 ^ j < 2 ^ h := Nat.pow_lt_pow_right (by decide) hj
+OAI/NumberTheory/Transcendence/Shared/Batcher.lean:445	simp [Nat.pow_div hj (by decide : 0 < (2 : ℕ)), hm, partner]
+OAI/NumberTheory/Transcendence/Shared/Batcher.lean:555	def phaseDirection (a i : ℕ) : Bool := decide ((i / 2 ^ a) % 2 = 0)
+OAI/NumberTheory/Transcendence/Shared/Batcher.lean:558	phaseDirection a (site * 2 ^ a + i) = decide (site % 2 = 0) := by
+OAI/NumberTheory/Transcendence/Shared/Batcher.lean:570	block a site (runPhases a x) = sort a (decide (site % 2 = 0)) (block a site x) := by
+OAI/NumberTheory/Transcendence/Shared/SpectralBooks/Extraction.lean:201	rw [Matrix.det_isEmpty, Nat.choose_eq_zero_of_lt (by decide : 0 < 2), pow_zero, mul_one]
+OAI/NumberTheory/Transcendence/Shared/ZariskiCurve.lean:161	obtain ⟨x, rfl⟩ := IsAlgClosed.exists_pow_nat_eq y (show 0 < 2 by decide)
+OAI/NumberTheory/Transcendence/Shared/ZariskiCurve.lean:162	exact ⟨⟨x, IsOfFinOrder.of_pow hy (by decide)⟩, rfl⟩
+OAI/NumberTheory/Transcendence/Shared/ZariskiCurve.lean:164	isOfFinOrder_iff_pow_eq_one.mpr ⟨2, by decide, by simp⟩
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/BoundCore.lean:22	decide (a.c = 0 ∧ b.c > 0 ∨
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/BoundCore.lean:150	cases up <;> exact Nat.pow_le_pow_right (by decide) h
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/BoundCore.lean:162	have pos : 0 < 2^v s a := Nat.pow_pos (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/BoundCore.lean:188	(h : decide (2^z ≤ x) = true) : 2^(v s ⟨0,0,0,z⟩) ≤ x := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/BoundCore.lean:193	(h : decide (x ≤ 2^z) = true) : x ≤ 2^(v s ⟨0,0,0,z⟩) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/BoundCore.lean:204	theorem two_lt {a b : ℕ} : a < b → 2^a < (2:ℕ)^b := Nat.pow_lt_pow_right (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSL.lean:57	Bit w S k (fun x => decide (P x))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSL.lean:158	Nat.testBit_lt_two_pow (x.isLt.trans_le ((Nat.clog_le_iff_le_pow (by decide)).mp hi))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSL.lean:177	x.testBit i = decide (x < 0) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSL.lean:178	have h := hx.trans_lt (Nat.pow_lt_pow_right (by decide) hi)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSL.lean:343	Bit w S k (fun s => decide (P s)) :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLArithmetic.lean:486	(Nat.mod_eq_of_lt (x.isLt.trans_le (Nat.le_pow_clog (by decide) m)))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLArithmetic.lean:500	(fun _ => Nat.le_pow_clog (by decide) m)).congr (fun u => (range_fin u).symm)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLArithmetic.lean:510	(fun s => (x s).isLt.le.trans (Nat.le_pow_clog (by decide) m))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLArithmetic.lean:511	(fun s => (y s).isLt.le.trans (Nat.le_pow_clog (by decide) m))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLArithmetic.lean:517	(fun s => (x s).isLt.le.trans (Nat.le_pow_clog (by decide) m))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLArithmetic.lean:518	(fun s => (y s).isLt.le.trans (Nat.le_pow_clog (by decide) m))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLArithmetic.lean:525	have h : (2:ℕ)^n < 2^(n+2) := Nat.pow_lt_pow_right (by decide) (by omega)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLArithmetic.lean:551	have h : (2:ℕ)^n ≤ 2^(n+2) := Nat.pow_le_pow_right (by decide) (by omega)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLArithmetic.lean:632	have hm' := Nat.le_pow_clog (b:=2) (by decide) m
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLGrid.lean:134	have left := hu.zero ((i,0),3) (off _ _ (by decide)) (by simp)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLGrid.lean:135	have right := hu.zero ((i,Fin.last m),1) (off _ _ (by decide)) (by simp)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLGrid.lean:140	(fun j => by simpa using hu.neg ((i,j.castSucc),1) (off _ _ (by decide))) right
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLGrid.lean:149	simpa using hu.neg ((i.castSucc,j),2) (off _ _ (by decide))))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLGrid.lean:153	hu.zero _ (off _ _ (by decide)) (by simp))]
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLGrid.lean:324	· exact (name_lt _).trans_le (h.trans (Nat.pow_le_pow_right (by decide) (by omega)))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLGrid.lean:326	have := Nat.pow_le_pow_right (by decide : 0 < 2) (show 1 ≤ w+1 by omega)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLLift.lean:276	let allow (r) := decide (∃ (x : σ) (i : Fin (count c k)), R x ∧ request hn x (H x) i = r)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLLogic.lean:98	(h.bit.map (fun b => decide (f (b = true)))).test.congr (by simp)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLLogic.lean:102	(h.bit.map₂ g.bit (fun b c => decide (f (b = true) (c = true)))).test.congr (by simp)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLLogic.lean:412	h.gate hw (fun a => decide (P a))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLLogic.lean:426	(fun u => decide (u ∈ Set.range c.val))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLRealize.lean:171	(·.elim (decide (u ∈ Set.range c.val)) (fun j => v j u))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLRealize.lean:294	· decide
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLRealize.lean:295	split <;> decide
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLRealize.lean:302	rcases this with (rfl|rfl|rfl) <;> decide
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DSLRealize.lean:318	exact Nat.pow_le_pow_right (by decide) (by omega)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DiskPanel.lean:201	exact Nat.pow_le_pow_right (by omega) (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DiskPanel.lean:205	def root (t : Option (Fin b)) := decide (t = some 0)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DiskPanel.lean:247	(fun _ => (count_le _).trans (by decide))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:83	Nat.mul_pos (Nat.mul_pos (by decide) p.apos) (Nat.succ_pos _)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:86	Nat.mul_pos (by decide) (Nat.mul_pos
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:87	(Nat.mul_pos (Nat.mul_pos (by decide) p.apos) p.kpos)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:90	theorem rate_pos : 0 < p.rate := Nat.mul_pos (by decide) p.apos
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:96	theorem LH : p.L ≤ p.H := Nat.le_mul_of_pos_left _ (Nat.mul_pos (by decide) p.bpos)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:135	show Fintype.card Field4 = 4 from by decide]
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:171	(Nat.le_mul_of_pos_left _ (by decide : 0 < 2)))) hd
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:173	(Nat.le_mul_of_pos_left _ (Nat.mul_pos p.lpos (Nat.mul_pos (by decide) hw))).trans hL
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:239	(Nat.le_mul_of_pos_left _ (by decide : 0 < 1000)))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:298	size := d.card.trans_le (Nat.le_mul_of_pos_left _ (by decide))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:302	refine (h.states (d.row v)).trans (Nat.pow_le_pow_right (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:303	(Nat.mul_le_mul ?_ (Nat.le_mul_of_pos_left _ (by decide : 0 < 2))))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:399	· refine ⟨1, fun _ => cooled p d, Nat.one_le_pow _ _ (by decide),
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:462	exact Nat.pow_le_pow_right (by decide) (by unfold patchBits; omega)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:485	((h.alt r.1.1 r.1.2).states r.2).trans (Nat.pow_le_pow_right (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:489	exact Nat.pow_le_pow_right (by decide) (by unfold patchBits; ring_nf; omega)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:561	apply pow_le_pow_right₀ (by decide : (1:ℤ) ≤ 2)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:575	exact (h.count d).trans (Nat.pow_le_pow_right (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:614	(fun i => (x y i : ℝ)) p.bpos (Nat.mul_pos (by decide) hw) (le_max_left ..)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:638	have hi := hclip.high_bound he hc p.lpos (Nat.mul_pos (by decide) hw)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarReset.lean:294	exact Nat.pow_le_pow_right (by decide) (Nat.mul_le_mul (by omega) (by omega)))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarReset.lean:301	rw [h]; exact Nat.pow_le_pow_right (by decide) (by omega))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarReset.lean:328	rw [show 16 = 2^4 by decide, ← pow_add]
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarReset.lean:329	apply Nat.pow_le_pow_right (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarReset.lean:336	rw [show 8 = 2^3 by decide, ← pow_add]
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarReset.lean:337	exact Nat.pow_le_pow_right (by decide) (by omega)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarReset.lean:523	_ ≤ _ := Nat.pow_le_pow_right (by decide) (Nat.le_mul_of_pos_left _ (by omega))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarReset.lean:635	refine count.trans (Nat.pow_le_pow_right (by decide) ?_)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarReset.lean:643	records := h.card.trans (Nat.pow_le_pow_right (by decide) (by omega))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarReset.lean:649	_ ≤ _ := Nat.pow_le_pow_right (by decide) hr
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:92	apply Nat.pow_le_pow_right (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:375	(π.labels.trans (Nat.pow_le_pow_right (by decide) (start_width _ _ _)))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:476	(Nat.le_mul_of_pos_left _ (Nat.mul_pos (Nat.mul_pos (by decide) p.apos) p.kpos)).trans ht
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:558	exact Nat.pow_le_pow_right (by decide) (Nat.mul_le_mul_right _ h)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:565	simpa using Nat.pow_le_pow_right (show 0 < 2 by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:567	have hx' : x s ≤ 2^m := h₁.trans (Nat.pow_le_pow_right (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:569	have hy' : y s ≤ 2^m := h₂.trans (Nat.pow_le_pow_right (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:579	exact Nat.pow_le_pow_right (by decide) (Nat.mul_le_mul_left _ hs)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:593	exact (Nat.pow_le_pow_left h₁ _).trans (Nat.pow_le_pow_right (Nat.pow_pos (by decide)) h₂)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:607	exact Nat.pow_le_pow_right (by decide) (by decide)).trans s.far_large)))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:612	hx.mono fun s h' => h'.trans (Nat.pow_le_pow_right (by decide) (below s h).le)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:639	(Cost.below s (by decide))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:640	apply Nat.pow_le_pow_right (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:663	exact (((label.mul ((label.mul (Cost.const 4)).pow 4)).add two).pow p.K).close (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:670	filter_upwards [(x.mul y).close (by decide)] with s h
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:672	Nat.pow_le_pow_right (by decide) (s.B_mono (by decide))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:685	(cap_cost p t).close (by decide)]
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:689	hl.trans (Nat.pow_le_pow_right (by decide) hb),?_,
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:690	hdim.trans (Cost.below s (by decide)).le,?_,hcap⟩
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:709	let p : Grammar.Params := ⟨2^(m+1), K, M, Nat.pow_pos (by decide), hK⟩
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:85	cases threshold d <;> decide
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:372	rw [show Nat.clog 2 3 = 2 by decide]
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:453	(Nat.pow_le_pow_right (by decide) (Nat.le_add_left ..))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:459	(Nat.pow_le_pow_right (by decide) (Nat.le_succ _))) hbd
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCodec.lean:28	rw [pinCodec, len_fin, Nat.clog_le_iff_le_pow (by decide)]
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCodec.lean:30	exact Nat.pow_lt_pow_right (by decide) (Nat.lt_succ_self _)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostNetwork.lean:50	Nat.testBit_lt_two_pow (i.isLt.trans_le <| Nat.pow_le_pow_right (by decide) hj)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostNetwork.lean:68	(xorBit j i).val.testBit t = (i.val.testBit t ^^ decide (j.val = t)) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostNetwork.lean:352	(x-1).testBit j = (x.testBit j ^^ decide (Owe x j)) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostNetwork.lean:373	(bitEquiv b).symm fun j => i.val.testBit j.val ^^ decide (j.val < t ∧ Owe i j.val)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostNetwork.lean:376	(source t i).val.testBit j = (i.val.testBit j ^^ decide (j < t ∧ Owe i j)) :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:127	rw [Nat.clog_le_iff_le_pow (by decide)]
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:64	(Nat.pow_le_pow_right (by decide) (by diag_bound s))⟩)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:111	⟨A.exp r, (S.data.exp_small r).trans (Nat.pow_le_pow_right (by decide) (by diag_bound s))⟩
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostVerify.lean:56	· decide
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostVerify.lean:272	· rw [table_hot]; split <;> decide
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/Jobs.lean:426	split <;> decide
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/Jobs.lean:429	split <;> decide
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/MesoSpec.lean:37	decide
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchCut.lean:55	pow_le_pow_iff_right₀ (by decide : 1 < (2:ℕ))] at h
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchCut.lean:81	nlinarith only [show 0 < (2:ℤ)^b by positivity, one_le_pow₀ (n := d) (show 1 ≤ (2:ℤ) by decide)]
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchDecoder.lean:46	let e := Nat.pow_le_pow_right (by decide : 0 < 2) hd
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchDecoder.lean:171	good _ _ (by decide : 2 ≤ 4), small _ _ ?_ ?_ (fun _ => hg _ _),
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchDecoder.lean:174	exact Nat.pow_le_pow_right (by decide) (by omega)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchDecoder.lean:180	· exact eval _ _ (by decide : 2 ≤ 4) (fun _ => rfl) inj (x k,i)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchDecoder.lean:196	⟨good _ _ (by decide : 3 ≤ 4), hb⟩
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchDecoder.lean:202	exact Nat.pow_le_pow_right (by decide) (by omega)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchDecoder.lean:228	exact eval _ _ (by decide : 3 ≤ 4) (fun _ => rfl) inj (k,i,j)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchDecoder.lean:238	let J : C.Joint A [] (port 0) [] p t := ⟨good _ _ (by decide : 1 ≤ 4), ha⟩
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchDecoder.lean:242	exact Nat.pow_le_pow_right (by decide) (by omega)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchDecoder.lean:256	exact eval _ _ (by decide : 1 ≤ 4) (fun _ => rfl)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchFinish.lean:123	(hp.eval_bound x).trans (pow_le_pow_right₀ (by decide) (Nat.mul_le_mul_right _ (by omega)))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchFinish.lean:127	refine (Map.abs_partition_le _ _ _ _ (ht i)).trans (pow_le_pow_right₀ (by decide) ?_)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchFinish.lean:239	eventually_exp (2*M) 2 1 (by decide)] with w straighten hw grow
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchFinish.lean:254	_ ≤ _ := Nat.pow_le_pow_right (by decide) (by omega)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchInitial.lean:142	refine (LocalRule.card_states hr).trans (Nat.pow_le_pow_right (by decide) ?_)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchInitial.lean:146	exact (LocalRule.abs_prod_wt hr z.2).trans (one_le_pow₀ (by decide))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchLocal.lean:43	let hle := Nat.pow_le_pow_right (by decide : 0 < 2) hw
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchPolygon.lean:267	def band (a b : ℕ) : Slice := fun i => decide (a ≤ i ∧ i < b)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchPolygon.lean:379	· rw [abs_zero]; exact pow_nonneg (by decide) _
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchPolygon.lean:382	exact mul_le_mul_of_nonneg_right (by exact_mod_cast h.card) (pow_nonneg (by decide) _)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchPolygon.lean:417	refine Nat.pow_le_pow_right (by decide) ((thin_cut_bound _ hall).trans ?_)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchStraighten.lean:154	have hd : 0 < d := Nat.mul_pos hD (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchStraighten.lean:170	refine Nat.pow_le_pow_right (by decide) ?_
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchStraighten.lean:220	exact Nat.pow_le_pow_right (by decide) hd
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchStraighten.lean:283	have save := grows.trans (Nat.pow_le_pow_right (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchStraighten.lean:322	C A 1 (by decide), eventually_ge_atTop J] with w h hw
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchUncross.lean:214	exact Nat.pow_le_pow_right (by decide) (by have := t.width; omega)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchUncross.lean:287	exact Nat.pow_le_pow_right (by decide) (by omega)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchUncross.lean:295	exact pow_le_pow_right₀ (by decide) (by omega)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseABus.lean:132	decide (B.kit.terminal t = some B.root)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:59	rw [len_tiny, Nat.clog_le_iff_le_pow (by decide)]
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:76	have bound (i) : (v i).natAbs ≤ 2^(k+1) := (hv i).trans (Nat.one_le_pow _ _ (by decide))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:85	rw [len_tiny, Nat.clog_le_iff_le_pow (by decide)]
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:114	exp_small := fun r => (h.exp_small _).trans (Nat.pow_le_pow_right (by decide) kc)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:120	(Nat.clog_le_iff_le_pow (by decide)).mpr le_rfl
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:128	(fun b => if b then 1 else 0) (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:133	((self.self.prod (.const i)).prod (self.nbr i)).mono (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:135	· exact ((ticket_easy (.const true) (.id _) (fun _ => -1) (by decide)).inl _).mono
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:141	Nat.pow_le_pow_right (by decide) h.row_fast.len_le
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:306	(Nat.clog_le_iff_le_pow (by decide)).mpr h
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:419	· exact Nat.one_le_pow _ _ (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:431	split <;> decide
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:445	refine le_trans ?_ (Nat.one_le_pow _ _ (by decide))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:447	split_ifs <;> decide
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:515	obtain ⟨he, hs⟩ := E.mix_fast E.gate.τ (a := 1) (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean:500	exact this.trans (Nat.pow_le_pow_right (by decide) h.len_le)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBRows.lean:270	unfold root; split <;> decide
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:125	· exact Nat.one_le_pow _ _ (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:240	obtain ⟨T, hT⟩ := h (10^1400) recutIndex 10000 (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/Scale.lean:64	apply Nat.pow_lt_pow_right (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/Scale.lean:80	theorem B_pos (i : ℕ) : 0 < s.B i := s.B_eq i ▸ Nat.pow_pos (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/Scale.lean:92	exact Nat.pow_lt_pow_right (by decide) ((Nat.mul_lt_mul_right s.T_pos).mpr h)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/Scale.lean:100	theorem N_pos : 0 < s.N := Nat.pow_pos (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/Scale.lean:104	apply Nat.pow_lt_pow_right (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/Scale.lean:109	_ ≤ s.L := by rw [← s.B_add]; exact s.B_mono (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorBlock.lean:52	∃! y : {v // p v = i}, decide (n y = p y) = true := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorBlock.lean:63	∀ v, S.test (mask (G.env (fun v => (p v, a v)) v)) (decide (n v = p v)) (w v)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorBlock.lean:67	∀ x, S.test ((G.induce (p · = i)).env b x) (decide (n x = p x)) (w x)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorBlock.lean:133	(decide (e.self.1 = head.self.1)) (R.weight head s)) ∧
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorConstruction.lean:100	exact Nat.mul_pos (Nat.pow_pos (by decide)) (Nat.succ_pos _)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:31	rw [Nat.card_fin]; exact le_trans (by decide) (b.big _)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:34	rw [Nat.card_fin]; exact le_trans (by decide) (b.big _)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:37	rw [Round.stat_card]; exact le_trans (by decide) (b.big _)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:40	le_trans (le_trans (by decide) (b.big _)) Nat.lt_two_pow_self.le
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:109	exact (all.and (atRoot.and (notRoot.imp (chosen'.and tie)))).mono (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:136	exact ⟨h.self.snd.mono (by decide), fun i => (next i).fst, fun i => (next i).snd⟩
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:151	· exact (Query.const True).mono (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:152	· exact (hj.val.lt (target.get k).val).mono (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:153	· exact (hj.eq (target.get k)).mono (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:164	| none => exact (Amount.tiny 1).mono (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:177	le_trans (le_trans (by decide) (S.b.big 0)) Nat.lt_two_pow_self.le
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:207	fun t => (h.side t).mono (by decide)⟩
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:214	fun t => (h.side t).mono (by decide)⟩
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:218	have root : Query S 14 (fun u => decide ((e u).self.1 = (e u).self.2.1) = true) :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:219	((h.self.fst.eq h.self.snd.fst).mono (by decide)).congr (by simp)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorFast.lean:236	fun j => (h.side j).mono (by decide)⟩
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorGraded.lean:55	_ ≤ _ := b.pow' n (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorGraded.lean:90	_ ≤ _ := b.pow' n (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorGraded.lean:210	theorem tiny (k : ℕ) (hk : k ≤ 4096 := by decide) : Amount S 0 (fun _ => k) :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorGraded.lean:214	⟨fun s => (h.bound s).trans (Nat.pow_le_pow_right (by decide) (S.b.mono le)),
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean:33	refine ⟨abc.fast.mono ((b.mono (by decide)).trans fuel), ?_, ?_⟩
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean:40	have short := ((Numeric.fin b 4 four).mono (by decide : 1 ≤ 9)).fast.len_le
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean:54	Nat.le_mul_of_pos_right _ (Nat.pow_pos (by decide))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorNumeric.lean:23	exact b.pow' n (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorNumeric.lean:30	have := (Nat.clog_le_iff_le_pow (by decide)).mpr hk
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorNumeric.lean:36	rw [Codec.len_fin, Nat.clog_le_iff_le_pow (by decide)] at len
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorNumeric.lean:45	exact ⟨fun s => (bd s).trans (Nat.pow_le_pow_right (by decide) (by omega)),
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorNumeric.lean:51	(hk.trans (Nat.pow_le_pow_right (by decide) (S.b.base n))) (h.bound s)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorNumeric.lean:54	exact ⟨fun s => (bd s).trans (Nat.pow_le_pow_right (by decide) (by omega)),
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorProgress.lean:408	(Nat.pow_le_pow_right (by decide) ht)).trans hK)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorRound.lean:64	| none => exact (by decide : 1 ≤ 4)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorTree.lean:314	simp +decide only [↓reduceIte] at h0 h1 h2 h3
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorTree.lean:378	_ ≤ X^10 := Nat.pow_le_pow_right (by omega) (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SocketCharge.lean:30	split_ifs <;> decide
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SocketCharge.lean:62	(.single hf (.const 1) (fun _ => Nat.one_le_pow _ _ (by decide)) hk)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SocketCharge.lean:63	(.single (hf.snd.prod hf.fst) (.const (-1)) (fun _ => Nat.one_le_pow _ _ (by decide)) hk)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SoupFast.lean:151	small i x := (r.small i x).trans (Nat.pow_le_pow_right (by decide) h)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SoupFast.lean:444	split <;> decide
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SoupFast.lean:467	· split <;> decide
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SoupFast.lean:505	exp_small := fun r => (d.exp_small r).trans (Nat.pow_le_pow_right (by decide) hk)
+OAI/NumberTheory/Transcendence/Tensor/Flat/Defs.lean:46	instance : NeZero l.size := ⟨(lt_of_lt_of_le (by decide) l.two).ne'⟩
+OAI/NumberTheory/Transcendence/Tensor/Robust/Grid.lean:59	complete x := by cases x <;> decide
+OAI/NumberTheory/Transcendence/Tensor/SensorTwo/Spec.lean:88	I.val.nonempty_coe_sort.mpr (Finset.card_pos.mp (lt_of_lt_of_le (by decide) I.property))
+OAI/NumberTheory/Transcendence/Tensor/Tropical/Crossing.lean:188	simp +decide [diag, same, cross, boundary, horiz, vert, pair, Raw.edge, Raw.prod, Raw.of,
+OAI/NumberTheory/Transcendence/Tensor/Tropical/Crossing.lean:243	exact Nat.pow_le_pow_right (by decide) (by omega)
+OAI/NumberTheory/Transcendence/Tensor/Tropical/Object.lean:231	card := h.card.trans (Nat.pow_le_pow_right (by decide) hkl)
+OAI/NumberTheory/Transcendence/Tensor/Tropical/Object.lean:249	Nat.lt_two_pow_self.le.trans (Nat.pow_le_pow_right (by decide) (by omega)),
+OAI/NumberTheory/Transcendence/Tensor/Tropical/Simulation.lean:270	⟨Unit, inferInstance, fun _ => T, by rw [Nat.card_unique]; exact Nat.one_le_pow _ _ (by decide),
+OAI/NumberTheory/Transcendence/Tensor/Tropical/Simulation.lean:285	refine ⟨I, inst, G, hc.trans (Nat.pow_le_pow_right (by decide) hh), fun i => ?_,
+OAI/NumberTheory/Transcendence/Tensor/WireGeometry/Comparison.lean:79	have hh := pow_lt_pow_left₀ hlt (abs_nonneg _) (show (2:ℕ) ≠ 0 by decide)
+OAI/Probability/Perceptron/Interpolation/FiniteOverlap.lean:345	have herase : (Finset.univ : Finset (Fin 1)).erase 0 = ∅ := by decide
+OAI/Probability/Perceptron/Variational/GaussianAverage.lean:151	zero_pow (by decide : 2 ≠ 0), sub_zero] at hv

@@ -1,0 +1,220 @@
+OAI/NumberTheory/ExtendedRiemannHypothesis/Activation/High/Seed.lean:43: [pow^100] _ < (s.m : ℝ) ^ 2 * (s.b : ℝ) ^ 100 :=
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Result.lean:40: [pow^500] (hu : p.B ^ 500 ≤ u) (hu' : u ≤ p.m)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Result.lean:47: [pow^403] (hh : ∀ k, (L k).h ≤ (p.B : ℝ) ^ 403)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Result.lean:53: [pow^100] LowOK V n L (p.m * (u : ℝ) ^ 10) ((p.m : ℝ) ^ (100 * (C + 1))) where
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Result.lean:135: [pow^500] private lemma basic_bounds (hq : Q.C ≤ p.B ∧ Q.c ≤ p.B) {u : ℕ} (hu : p.B ^ 500 ≤ u) :
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Result.lean:137: [pow^402,pow^403] p.r * Q.c ≤ (p.B : ℝ) ^ 402 ∧ 0 ≤ height Q p ∧ height Q p ≤ (p.B : ℝ) ^ 403 := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Statement.lean:63: [pow^100] ((p.m : ℝ) ^ (100 * (C + 1)))
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Statement.lean:67: [pow^402] eta_le : p.r * Q.c ≤ (p.B : ℝ) ^ 402
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Bits/Statement.lean:87: [pow^500] ∀ (C u : ℕ), p.B ^ 500 ≤ u → u ≤ p.m → p.M ≤ (p.m : ℝ) ^ C →
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Integer/Estimates.lean:111: [pow^200] ((p.d : ℝ) - p.m) * η + p.m * (p.B : ℝ) ^ 200 := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Integer/Estimates.lean:119: [pow^402] theorem width_le_Q (hη : 0 ≤ η) (hη' : η ≤ (p.B : ℝ) ^ 402) :
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Integer/Estimates.lean:120: [pow^200] ((p.d : ℝ) - p.m) * η + p.m * (p.B : ℝ) ^ 200 ≤ Q p := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Integer/Realization.lean:124: [pow^402] (ends : Finset (Bin n)) {η : ℝ} (_ : 0 ≤ η) (_ : η ≤ (p.B : ℝ) ^ 402)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Integer/Realization.lean:130: [pow^200] (∀ i, WidthLE (r i) (((p.d : ℝ) - p.m) * η + p.m * (p.B : ℝ) ^ 200)) ∧
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Job.lean:63: [pow^200] ((p.d : ℝ) - p.m) * η + p.m * (p.B : ℝ) ^ 200
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/JobSuccess.lean:39: [pow^402] ∀ (γ : 𝓞 K) (η : ℝ), 0 ≤ η → η ≤ (p.B : ℝ) ^ 402 →
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Params.lean:28: [pow^500] m_lower : B ^ 500 ≤ m
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Params.lean:56: [pow^400] def r : ℕ := p.B ^ 400
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Params.lean:63: [pow^500] 1000000 ≤ p.q ∧ p.q ≤ p.B ∧ p.B ^ 500 ≤ p.m ∧ 1000 * (p.q : ℝ) ≤ p.M :=
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Params.lean:68: [pow^500] (1000000 ≤ p.q ∧ p.q ≤ p.B ∧ p.B ^ 500 ≤ p.m ∧ 1000 * (p.q : ℝ) ≤ p.M) ∧
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Upgrade/Finish.lean:162: [pow^500] have small : p.B ^ 500 ≤ s.b := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Upgrade/Sizing.lean:43: [pow^500] B_small : B ^ 500 ≤ s.b
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Upgrade/Sizing.lean:57: [pow^500] (slack C m) ^ 500 ≤ b ∧
+OAI/NumberTheory/ExtendedRiemannHypothesis/Clock/Upgrade/Sizing.lean:128: [pow^200] (p).m * ((p).B : ℝ) ^ 200 ≤ (p).m * ((p).r * Q.c) := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Comparison/DigitIndex.lean:71: [pow^100] lemma R_low (h : d.low) : d.R = (s.m : ℝ) ^ 100 := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Comparison/DigitIndex.lean:112: [pow^100] lemma R_upper : d.R ≤ (s.m : ℝ) ^ 100 := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/DigitSum/Estimates.lean:133: [pow^100] m * (log (m ^ 100)) ^ D + log (k ^ 2) ≤ c * k := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Round/BandLift.lean:149: [pow^100] (hN : N ≤ m ^ 100) {δ : ℝ} (hδ : 0 < δ)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Round/BandLift.lean:151: [pow^100] (hbuffer : 1 / (m : ℝ) ^ 100 < δ * (1 / (b : ℝ)))
+OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Round/Numerics.lean:44: [pow^100] count : n ≤ m ^ 100
+OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Round/Numerics.lean:46: [pow^100] buffer : 1 / m ^ 100 < δ * (1 / b)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Round/Numerics.lean:108: [pow^100] let X := m ^ 2 * b ^ 100
+OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Round/Numerics.lean:109: [pow^104] Fits B b m (X * b ^ 2) (b ^ 3 / X) (m ^ 2 * b ^ 104) (1 / m ^ 32) := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Round/Numerics.lean:141: [pow^104] refine ⟨(b ^ J) ^ 2 * b ^ 104, 1 / ((b : ℝ) ^ J) ^ 32, ?_⟩
+OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Round/Proof.lean:120: [pow^100] have hmcard : N ≤ m ^ 100 := by exact_mod_cast hf.count
+OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Scale.lean:33: [pow^100] def Xval (b m : ℕ) : ℝ := (m : ℝ)^2 * (b : ℝ)^100
+OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Scale.lean:38: [pow^100] card_le : L.card ≤ m^100
+OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Scale.lean:41: [pow^100] buffer : ∀ x ∈ core.carrier, ∀ y : ℝ, |y - x| ≤ 1 / (m : ℝ)^100 → y ∈ interior L.carrier
+OAI/NumberTheory/ExtendedRiemannHypothesis/Primes/Scale.lean:89: [pow^100] lemma X_eq : s.X = (s.m : ℝ)^2 * (s.b : ℝ)^100 := rfl
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Binary.lean:94: [pow^210] (cost : b - u ≤ 8 * Q ^ 210)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Binary.lean:95: [pow^190] (defect : a + b - u - j ≤ 9 / Q ^ 190) :
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Binary.lean:97: [pow^160] j * log (Nat.card P.G) + 1 / Q ^ 160 := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Binary.lean:105: [pow^190,pow^210,pow^496] _ ≤ (9 / Q ^ 190) * Q ^ 6 + (8 * Q ^ 210) * (1 / Q ^ 496) := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Binary.lean:110: [pow^184,pow^286] _ = 9 / Q ^ 184 + 8 / Q ^ 286 := by field_simp
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Binary.lean:111: [pow^161,pow^161] _ ≤ 9 / Q ^ 161 + 8 / Q ^ 161 := by gcongr <;> decide
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Binary.lean:112: [pow^160] _ ≤ 1 / Q ^ 160 := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Binary.lean:182: [pow^160] (1 / Q ^ 160) := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Compose.lean:27: [pow^160] private def loss (Q : ℝ) (d : ℕ) : ℝ := (2 ^ d - 1) / Q ^ 160
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Pad.lean:47: [pow^496] log_H : log (Nat.card H) ≤ log (Nat.card G) + 1 / Q ^ 496
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Pad.lean:131: [pow^497] log L ≤ h + 499 * log Q ∧ log M - log L ≤ 1 / Q ^ 497 := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Pad.lean:136: [pow^497] let L := ⌈3 * t * Q ^ 497⌉₊
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Pad.lean:145: [pow^497] (L : ℝ) ≤ 3 * t * Q ^ 497 + 1 := (Nat.ceil_lt_add_one (by positivity)).le
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Pad.lean:146: [pow^497] _ ≤ 4 * t * Q ^ 497 := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Pad.lean:148: [pow^497] _ ≤ Q * t * Q ^ 497 := by gcongr; linarith
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Pad.lean:157: [pow^497] _ ≤ 3 * t * Q ^ 497 := by gcongr; linarith
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Pad.lean:201: [pow^497] _ ≤ Nat.card (Idx K) * (1 / Q ^ 497) := by gcongr
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Pad.lean:202: [pow^497] _ ≤ Q * (1 / Q ^ 497) := by gcongr
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Pad.lean:203: [pow^496] _ = 1 / Q ^ 496 := by field_simp
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Splitting.lean:28: [pow^160] Can S (1 / Q ^ 160) fun T g (y : T.E → 𝓞 K × 𝓞 K) =>
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Splitting.lean:49: [pow^210] (Cell.seg !₂[3 * Q ^ 10, -(Q ^ 210)])
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Splitting.lean:50: [pow^210] (Cell.seg !₂[3 * Q ^ 10,   Q ^ 210])
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Wall.lean:35: [pow^210] Q ^ 210 • -NormedSpace.normalize v
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Wall.lean:59: [pow^210] seg !₂[3 * Q ^ 10, -(Q ^ 210)] ≤ wall Q v ∧
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Wall.lean:60: [pow^210] seg !₂[3 * Q ^ 10,   Q ^ 210] ≤ wall Q (-v) := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Wall.lean:67: [pow^210] · have : axial Q v + transverse Q v = !₂[3 * Q ^ 10, -(Q ^ 210)] := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Wall.lean:72: [pow^210] · have : -axial Q v - -transverse Q v = !₂[3 * Q ^ 10, Q ^ 210] := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Wall.lean:170: [pow^210] ‖axial Q v‖ = Q ^ 210 := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Wall.lean:183: [pow^190] A.width + B.width - U.width - (A ⊔ B).width ≤ 9 / Q ^ 190 := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Wall.lean:203: [pow^210] (U ⊔ wall Q v).width - U.width ≤ 8 * Q ^ 210 := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Reflection/Fan/Wall.lean:209: [pow^210] have h10 : Q ^ 10 ≤ Q ^ 210 := pow_le_pow_right₀ hQ (by decide)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Construct/Pulse.lean:68: [pow^160,pow^160] def fee (n : ℕ) : ℝ := n * (1 / p.B ^ 160 + 1 / p.B ^ 160)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Construct/Pulse.lean:115: [pow^120] theorem fee_total (n : ℕ) : p.k * (3 * fee p n) ≤ n / p.B ^ 120 := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Construct/Spec.lean:39: [pow^120] ∃ (T : State) (f : Hom S T), Born f (n / p.B ^ 120 : ℝ) ∧
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/BinGeometry.lean:40: [pow^381] theorem card_bin_le : (Fintype.card p.Bin : ℝ) ≤ p.B ^ 381 := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Defs.lean:48: [pow^210] def upTip : Plane := !₂[3 * p.B ^ 10, -(p.B ^ 210)]
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Defs.lean:51: [pow^210] def downTip : Plane := !₂[3 * p.B ^ 10, p.B ^ 210]
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Defs.lean:60: [pow^6000] def extent : ℝ := p.B ^ 6000
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Fraction.lean:80: [pow^300] ∃ a ∈ x.I, |X 1 - a * X 0| ≤ (p.B ^ 300)⁻¹ := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Fraction.lean:128: [pow^300,pow^300] _ ≤ (2 * p.chi) * p.B ^ 2 + ((p.B ^ 300)⁻¹ + (p.B ^ 300)⁻¹) / p.g := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Support.lean:43: [pow^6000] p.B ^ 6000 * (|P 0| + max (-P 1) 0) ≤ p.S.support P := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Support.lean:52: [pow^6000] p.B ^ 6000 * |P 0| ≤ p.S.support P :=
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Geometry/Support.lean:58: [pow^210] private theorem gap_scale : p.g * p.B ^ 210 = p.B ^ 10 := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Foundation.lean:252: [pow^100] lemma B_low (h : Tuned Q p d) (hl : d.low) : p.B = (s.m : ℝ) ^ 100 :=
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Foundation.lean:264: [pow^2000] p.B ^ 2000 ≤ (s.m : ℝ) ^ exponent := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Realization.lean:49: [pow^120] born : Born f (n / p.B ^ 120)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Realization.lean:213: [pow^120] H.center r.T.view + n * Initial.toll p D ≤ J.center (r.star D) + n / p.B ^ 120 := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Realization.lean:222: [pow^120] J.center (baseView Q.q n p.Ssites p.Kinsites) - n / p.B ^ 120 ≤
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Realization.lean:231: [pow^120] have h₂ : J.center (r.star D) - J.center ((start p n).view ⊔ extra D) ≤ b + n / p.B ^ 120 :=
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Realization.lean:236: [pow^110] n * (Real.log Q.q * I - (p.B ^ 110)⁻¹) ≤
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Realization.lean:237: [pow^120] n * (Real.log Q.q * (I - 5 / p.T)) - n / p.B ^ 120 := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Realization.lean:240: [pow^110] have h : (Real.log Q.q * 5 + 1) / p.T ≤ (p.B ^ 110)⁻¹ := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Integration/Realization.lean:263: [pow^120] have h₂ : (p.B ^ 120)⁻¹ ≤ p.B⁻¹ :=
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Params.lean:54: [pow^120] def T : ℝ := p.B ^ 120
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Params.lean:57: [pow^130] def U : ℝ := p.B ^ 130
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Params.lean:60: [pow^200] def g : ℝ := (p.B ^ 200)⁻¹
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Params.lean:63: [pow^250] def wf : ℝ := (p.B ^ 250)⁻¹
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Params.lean:66: [pow^5000] def W : ℝ := p.B ^ 5000
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Propagate/Band.lean:89: [pow^6000] (hctrl : p.B ^ 6000 * |Px 0| ≤ p.B ^ 4) :
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Propagate/Engine.lean:54: [pow^6000] ∀ P : Plane, p.B ^ 6000 * |P 0| ≤ K.support P
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Propagate/LowBand.lean:50: [pow^100] (hB : (s.m : ℝ) ^ 100 ≤ p.B)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Propagate/LowSpec.lean:34: [pow^100] Pulse setup o → p.k = s.m → (s.m : ℝ) ^ 100 ≤ p.B →
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Secant/Accounting.lean:262: [pow^110] Real.log q * (16 / p.W + 16 * p.c ^ 2) + (p.B ^ 110)⁻¹ ≤
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Secant/Accounting.lean:270: [pow^110] Real.log q * coneIntegral - (p.B ^ 110)⁻¹ := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Secant/Accounting.lean:303: [pow^110] (hl : n * (Real.log q * coneIntegral - (p.B ^ 110)⁻¹) ≤
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Secant/Spec.lean:29: [pow^110] n * (Real.log q * coneIntegral - (p.B ^ 110)⁻¹) ≤
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Extract.lean:30: [pow^210] def seedM := p.B ^ 210
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Extract.lean:35: [pow^2000] theorem seedM_le : p.seedM ≤ p.B ^ 2000 := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Extract.lean:123: [pow^2000] theorem card_le (hsize : p.B ^ 2000 ≤ (m : ℝ) ^ C) :
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Extract.lean:206: [pow^2000] (hk : p.k = q) (hsize : p.B ^ 2000 ≤ (m : ℝ) ^ C)
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Extract.lean:284: [pow^2000] (hwidth : H ≤ Real.log m ^ C) (hk : p.k = q) (hsize : p.B ^ 2000 ≤ (m : ℝ) ^ C) :
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Localize.lean:230: [pow^100] (m : ℝ) ^ C * (1 / B) ≤ 1 / (m : ℝ) ^ 100 := by
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Seed/Localize.lean:232: [pow^100] refine ⟨?_, ?_, (m : ℝ) ^ 100 * ((m : ℝ) * (m : ℝ) ^ C) ^ 60, ?_⟩
+OAI/NumberTheory/ExtendedRiemannHypothesis/Resonance/Tangent/Locate.lean:218: [pow^6000] def ctrl (p : Params q) (P : Plane) := p.B ^ 6000 * (|P 0| + max (-P 1) 0)
+OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Square.lean:250: [pow^400] ∀ i, |(Yn n i : ℝ) - z i / (↑((2:ℤ)^(22*n)) : ℝ) - ↑((2:ℤ)^(400*n)) * d i| ≤
+OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Square.lean:258: [pow^400] refine ⟨(fun i => z i / (2:ℂ)^(22*n)), (fun i => (2:ℂ)^(400*n) * d i),
+OAI/NumberTheory/Transcendence/Schanuel/TensorPrice/Square.lean:282: [pow^400] obtain ⟨f,b,ne,ann⟩ := Dual.mesh_separate V (Yn n) (2^(22*n)) (2^(400*n))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DiskPanel.lean:184: [threshold=1100] set_option exponentiation.threshold 1100 in
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DiskPanel.lean:185: [pow^1000] theorem card : Nat.card (alphabet N S b) ≤ (M+b+2)^1000 := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DiskSpec.lean:36: [pow^1000] card : Nat.card alphabet ≤ (M+b+2)^1000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:233: [pow^1000] Nat.card (a.rule v).state ≤ 2^(1000 * (a.heat v + 1) * patchBits w)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:363: [pow^1000] 2^(1000*((if _ then _ else _) + 1) * patchBits w)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarExpand.lean:484: [pow^1000] Nat.card (A.output.rule r).state ≤ 2^(1000*(t+1)*patchBits w) :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarReset.lean:69: [pow^1000] let label := prof * ((n+n+2)^1000 * (n+2)^e)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarReset.lean:260: [pow^1000] ((n+n+2)^1000 * (n+2)^e)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:601: [threshold=5000] set_option exponentiation.threshold 5000 in
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/Host.lean:61: [pow^1200] digits : Digits (s.B 50) s.invocCodec.src (s.B (10^1200)) F.run
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:33: [threshold=6000] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:39: [pow^610] def span := s.B (10^610)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:367: [pow^611] theorem fast_box : (boxCodec s).Fast w (s.B (10^611)) :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:370: [pow^612] theorem fast_addr : (addrCodec s).Fast w (s.B (10^612)) :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:375: [pow^612] theorem fast_amt : (amtCodec s).Fast w (s.B (10^612)) :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:378: [pow^613] theorem fast_letter : (letterCodec s).Fast w (s.B (10^613)) :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:383: [pow^613] theorem fast_acc : (accCodec s).Fast w (s.B (10^613)) :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:386: [pow^614] theorem fast_bundle : (bundleCodec s).Fast w (s.B (10^614)) :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:422: [pow^615] Test w S (s.B (10^615)) (fun a => f a ≤ g a) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:441: [pow^620] Test w S (s.B (10^620)) (fun a => Step (slot s _ (p a, i)) (x a) (y a)) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:445: [pow^615] have hc : Test w S (s.B (10^615)) C :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:468: [pow^1020] Test w S (s.B (10^1020)) (fun a => Check (p a) (x a) (v a)) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCodec.lean:21: [threshold=6000] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:40: [threshold=6000] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:54: [pow^600] abbrev arity := s.B (10^600)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:82: [pow^700] abbrev testBudget := s.B (10^700)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:106: [pow^615] theorem fast_payload (w : ℕ) : (payloadCodec s).Fast w (s.B (10^615)) :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:111: [pow^710] theorem fast_packet (w : ℕ) : (packetCodec s).Fast w (s.B (10^710)) :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:115: [pow^620] theorem fast_data (w : ℕ) : (dataCodec s).Fast w (s.B (10^620)) :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:120: [pow^710] theorem requests_le : requests s ≤ s.B (10^710) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:410: [pow^1020] Digits w S (s.B (10^1020)) (fun a => weight (u a)) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:33: [threshold=6000] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:78: [pow^610] (notesCodec s).Easy (arityGate s) D (s.B (10^610)) (S.notes r) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:160: [pow^620] (amtCodec s).Easy (arityGate s) D (s.B (10^620)) (fun a => three u (v a) j) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:168: [pow^620] theorem easy_row : (payloadCodec s).Easy (arityGate s) S.data.row.src (s.B (10^620)) S.row :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:175: [pow^630] (payloadCodec s).Easy (arityGate s) s.headerCodec.src (s.B (10^630)) S.exterior := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostVerify.lean:21: [threshold=6000] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostVerify.lean:137: [pow^1030] Test w (siteCodec s).src (s.B (10^1030)) (fun a => Check a.1 a.2) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostVerify.lean:153: [pow^1100] Digits w (siteCodec s).src (s.B (10^1100)) sign := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/MesoSpec.lean:74: [pow^950] abbrev mesoSize (s : Scale) := s.B (10^950)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/MesoSpec.lean:76: [pow^100] abbrev mesoBudget (s : Scale) := s.B (10^100)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchFinish.lean:122: [pow^12000] have hx (x) : |P.eval x| ≤ 2^(12000*K*w) :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PatchPolygon.lean:415: [pow^65] · have ht : Fintype.card (P.web.Tag S) ≤ 2^(65*w) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseA.lean:33: [threshold=6000] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseA.lean:35: [pow^1300] abbrev p := (10:ℕ)^1300
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoom.lean:400: [threshold=6000] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:45: [threshold=6000] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:24: [threshold=6000] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:34: [pow^200] local notation "" => s.B (10^200)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:34: [threshold=6000] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:285: [pow^600] abbrev budget (s : Scale) := s.B (10^600)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:328: [pow^240] private theorem query_card : Fintype.card (Query s) ≤ s.B (10^240) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:386: [pow^250] A.publicCodec.Emits (w s) E.rowCodec.src (s.B (10^250)) E.post :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:391: [pow^300] Digits (w s) E.rowCodec.src (s.B (10^300)) (fun r => E.mix r d a) ∧
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:392: [pow^270] ∀ r, (E.mix r d a).natAbs ≤ 2 ^ s.B (10^270) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:393: [pow^260] have hm (r : E.Row) : (a * E.post r A.hot).natAbs ≤ 2 ^ s.B (10^260) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:400: [pow^270] have h (r) : (E.mix r d a).natAbs ≤ 2 ^ s.B (10^270) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:409: [pow^300] (tiny E.Small).Emits (w s) E.rowCodec.src (s.B (10^300)) E.tax := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:434: [pow^250] (tiny (Query s)).Emits (w s) E.rowCodec.src (s.B (10^250)) E.ballot := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:451: [pow^250] (w s) E.rowCodec.src (s.B (10^250)) E.token := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:458: [pow^260] E.localCodec.Emits (w s) E.rowCodec.src (s.B (10^260)) E.check := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:464: [pow^260] ((workerCodec A).prod E.localCodec).Emits (w s) E.rowCodec.src (s.B (10^260)) E.perWorker := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:479: [pow^200] (hf : ∀ x, (f x).natAbs ≤ 2 ^ s.B (10^200))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:481: [pow^220] c.Emits (w s) (Soup.inputCodec s).src (s.B (10^220)) (fun p => once s f p.1) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:483: [pow^200] have h : c.Emits (w s) (Soup.inputCodec s).src (s.B (10^200)) (fun _ => f) :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:491: [pow^200] have hp (x) : (A.offsets x).natAbs ≤ 2 ^ s.B (10^200) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:498: [pow^200] have hd (d) : (E.offset d).natAbs ≤ 2 ^ s.B (10^200) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean:43: [threshold=6000] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean:127: [pow^200] abbrev fuel := s.B (10^200)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean:134: [pow^950] abbrev block := s.B (10^950)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean:136: [pow^960] abbrev packetLimit := s.B (10^960)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean:138: [pow^220] abbrev amountFuel := s.B (10^220)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean:432: [pow^230] abbrev tape := s.B (10^230)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean:462: [pow^210] theorem public_fast : A.publicCodec.Fast (width s) (s.B (10^210)) :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean:465: [pow^225] theorem packet_fast : A.packetCodec.Fast (width s) (s.B (10^225)) :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBRows.lean:32: [threshold=6000] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:17: [threshold=6000] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:46: [pow^1100] private theorem codec_fast : (A.codec n).Fast (width s) (s.B (10^1100)) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:72: [pow^980] Test (width s) (A.codec n).src (s.B (10^980))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:85: [pow^980] Test (width s) (A.codec n).src (s.B (10^980)) (fun g => A.Ordered g.2) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:93: [pow^980] Test (width s) (A.codec n).src (s.B (10^980)) (fun g => A.Pure g.1.1 g.2) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:116: [pow^260] A.publicCodec.Emits (width s) A.data.row.src (s.B (10^260)) A.publicRow := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:117: [pow^250] have hextra : Codec.bool.option.Emits (width s) A.data.row.src (s.B (10^250))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:133: [pow^980] A.publicCodec.Emits (width s) (A.codec n).src (s.B (10^980))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:147: [pow^980] A.publicCodec.Emits (width s) (A.codec n).src (s.B (10^980))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:155: [pow^1000] Test (width s) (A.codec n).src (s.B (10^1000))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:158: [pow^990] (k' := s.B (10^990)) (by diag_bound s)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:166: [pow^1100] Digits (width s) (A.codec n).src (s.B (10^1100)) (A.wt n) := by
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:219: [pow^1400] (∀ n, (S n).Small (s.B (10^1400)) (s.B 10000)) ∧
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:240: [pow^1400] obtain ⟨T, hT⟩ := h (10^1400) recutIndex 10000 (by decide)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/Scale.lean:27: [pow^1000] def peak : ℕ := 10^1000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/Scale.lean:30: [pow^900] def gap : ℕ := 10^900
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/Scale.lean:33: [pow^5000] def horizon : ℕ := 10^5000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorConstruction.lean:32: [pow^4096] (hK : 1025^(4096*b) * (Q*4+1) ≤ K) :
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorConstruction.lean:71: [pow^4096] (hK : 1025^(4096*b) * (Q*4+1) ≤ K) : SepScheme M a K where
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorConstruction.lean:98: [pow^4096] refine ⟨1025^(4096*b) * (Q*4+1), _, ?_, fun M =>
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean:20: [threshold=6000] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean:63: [pow^902] abbrev Q := s.B (10^902)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean:64: [pow^905] abbrev depth := (10^905) * s.T
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean:69: [pow^4096] have hK : 1025 ^ (4096 * depth s) * (Q s * 4 + 1) ≤ s.mesoSize := by diag_bound s
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorProgress.lean:393: [pow^4096] (hK : 1025^(4096*b) * (Q*4+1) ≤ K) :
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/Soup.lean:136: [pow^950] group : ∀ x m, S.Valid x m → ∀ k, (S.group m k).card ≤ s.B (10^950)
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SoupFast.lean:99: [pow^200] def FastA (A : Soup s) : Prop := A.Fast (s.B 1000) (s.B (10^200))
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SoupFast.lean:101: [pow^600] def FastB (A : Soup s) : Prop := A.Fast (s.B 30000) (s.B (10^600))

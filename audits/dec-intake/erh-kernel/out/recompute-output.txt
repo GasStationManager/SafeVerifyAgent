@@ -1,0 +1,58 @@
+== A. Scale constants and literal B-indices (Scale.lean:27-33)
+OK   recutIndex = peak - gap/2 > peak - gap (index of quota)
+OK   peak - gap > 0 (Nat subtraction not truncated)
+   141 literal B-index occurrences; largest 10^1400 at PhaseBSlabs.lean:219
+OK   every literal B-index < horizon (dom side condition a.b < horizon)  -- margin 10^3600
+OK   L = B 1000000: index 10^6 < horizon
+OK   largest bare literal in Diagonal sources <= horizon (dom side condition a.c <= horizon)  -- max bare literal 1000000
+== B. SeparatorMeso.lean:55-75 explicit diag_bound goals; B i = 2^(i*T), T >= Tmin
+OK   :55 4096 <= B(10^24)
+OK   :67 2*mesoShrink <= Q  -- coef ratio 10^2
+OK   :68 4*Q <= 2^depth  -- coef ratio 10^3
+OK   :69 1025^(4096 depth)*(4Q+1) <= mesoSize  -- log2 LHS / log2 RHS <= 4.506e-41
+OK   :71 base*32^34 <= 10^100 (closed)  -- 1.4966e+75 vs 1e100, margin 10^25
+OK   :73 room: 4*mesoNames+1 <= 2^fuel0  -- exponent 10^20*T + 3 < 10^24*T for T>=1
+OK   :74 room': 1024*Q <= 2^fuel0  -- log2 LHS ~ 19607 vs 10^24*T
+OK   :75 time: 4096*depth+1 <= fuel0  -- log2 LHS ~ 19628
+OK   Scale.exists_large shape at toy f=3: T^f < 2^T and f < T
+== C. diag_bound leaf certificates (Bound.lean:124-134, BoundCore.lean:21-29,187-199)
+OK   L_lit_hi: decide (c <= 2^z), z = log2(c-1)+1, every tested c with z <= 5000  -- 3023 values
+OK   L_lit_lo: decide (2^z <= c), z = min(log2 c, 5000), every tested c > 0
+OK   lt_of_dom on toy scale: dom a b -> v a < v b (all pairs)  -- 16384 pairs
+== D. scl Kronecker/Farkas certificate (Scl/Pack.lean:76-168, 438-546)
+OK   Pack.check true on 400 random cancelling combinations  -- 400/400
+OK   Pack.check false on every non-cancelling combination tested  -- 394 rejected
+OK   digits lemma exhaustive (b<=4, n<=4, m=b)
+== E. scl literal-log certificates (Scl/Generate.lean:346-369, Rules.lean:366-386)
+OK   Kpower: n.beq (u^k) at every tested n
+OK   Kproduct: n.beq (u^k*v), 1 <= v
+OK   enclose: (1<<<l).ble (n^d) && (n^d).ble (1<<<(l+1))  -- largest n^d evaluated: 65512 bits
+== F. ERH-side exponent bookkeeping (symbolic in the parameter; boundary value)
+OK   Binary:105-110 (9/Q^190)Q^6 + 8Q^210/Q^496 = 9/Q^184 + 8/Q^286
+OK   Binary:111-115 9/Q^161 + 8/Q^161 <= 1/Q^160 at Q=10^4 (needs Q>=17)
+OK   Pad:145-148 3tQ^497+1 <= 4tQ^497 <= Q t Q^497 (t>=1,Q>=1000)
+OK   Pad:201-203 Q*(1/Q^497) = 1/Q^496
+OK   Resonance Support:58 g*B^210 = B^10 (g = B^-200)
+OK   Resonance Pulse:115 k*3*n*(2/B^160) <= n/B^120 with k <= B  -- needs 6k <= B^40
+OK   Clock Params satisfiable at q=B=10^6, m=B^500: B^500 <= 2^B <= exp B  -- log2(B^500) ~ 9966 vs B = 1000000
+== G. closed `decide` goals on big-number lines
+OK   PhaseBSlabs:240 HasCompression side condition 100 <= 10000
+OK   Binary:111 gcongr exponent goals 161 <= 184, 161 <= 286
+OK   Wall:209 10 <= 210
+OK   GrammarStep:606-607 10^3 <= horizon via 0<10, 3<=5000
+== Negative controls (each must report FIRED)
+FIRED fuel index vs 10^75 instead of 10^100
+FIRED mesoSize index 10^909 instead of 10^950 (:69)
+FIRED Q index 2*gap instead of 10^902 (:67)
+FIRED L_lit_hi with z-1
+FIRED L_lit_lo with z+1
+FIRED dom without the a.t < horizon guard
+FIRED digits with m = b+1
+FIRED enclose with lower bound 1<<<(l+1)
+FIRED Binary final step at Q=16
+FIRED B-index max vs horizon 10^1399
+FIRED Clock Params at B=3000 (B^500 <= 2^B fails)
+FIRED Pack.check on x0 <= x0 + x1 (formal sum x1, not zero)
+controls fired: 12/12
+
+FAIL count: 0
