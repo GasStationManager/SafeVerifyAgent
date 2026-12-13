@@ -3,9 +3,8 @@
 Status: **the closure of the three theorems built here with clean axioms and statements
 identical to the challenge, 2026-12-14; no defect found at this rung.** What did not run: no
 externally developed kernel; the comparator itself (its two checks were reproduced by hand);
-the repository's `lakefile.lean`; any reading of the mathematics. `leanchecker` and a
-kernel-surface pass (custom tactics, 10^950-size constants) were in progress when this was
-written; results in §4 when appended. The statement rung is in
+the repository's `lakefile.lean`; any reading of the mathematics. `leanchecker` replayed all
+1,081 modules and a kernel-surface pass was done (§4). The statement rung is in
 [`2026-12-14-openai-math-december-statements.md`](2026-12-14-openai-math-december-statements.md).
 
 Artifact: `github.com/openai/math` at `0a7d702ba75db81ba09de7600adeefcd637588c1`;
@@ -49,7 +48,22 @@ numeric facts, are the subject of the kernel-surface pass.
 
 ## 4. Results appended after this report was first written
 
-(see below)
+- **`leanchecker`.** All 1,081 project modules replayed in 28 batches of 40 with
+  `LEAN_NUM_THREADS=1`; every batch exit 0, 139–154 s each
+  (`dec-intake/erh-build/LEANCHECKER.txt`). It shares Lean's kernel, so this checks the
+  stored environment, not the kernel. Mathlib's modules were not replayed.
+- **Kernel-surface pass**
+  ([`2026-12-14-openai-math-erh-kernel-surface.md`](2026-12-14-openai-math-erh-kernel-surface.md)).
+  No defect. No file touches the environment. `diag_bound` (156 sites) and `scl` (151 sites
+  including a macro) assign goals through `checkedAssign`, which in this Lean version does
+  not type-check, so the kernel is the only checker at those sites; both emit reflective
+  certificates closed by `Eq.refl true` that make the kernel evaluate natural-number
+  arithmetic on operands up to 10^5000 (16,610 bits) and powers up to about 65,000 bits,
+  with the checkers' correctness theorems proved in the tree. The 10^k constants are slack
+  indices in an existential-scale diagonal argument; no finite range is computed. 34 closed
+  numeric facts recomputed in Python, all true; 12 negative controls fire. Not re-derived:
+  148 implicit `diag_bound` goals and all `scl` certificates, which exist only after
+  elaboration.
 
 ## 5. Plain-language summary
 
