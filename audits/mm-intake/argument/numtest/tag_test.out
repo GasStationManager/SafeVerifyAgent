@@ -1,0 +1,13 @@
+  recheck (np.float64(0.0028735292937697105), np.float64(0.827626900077458), np.float64(0.16949957062877244)) 2 0 slack at 2500 it -5.404282255705925e-08 at 30000 it 1.9859431845444725e-16
+  recheck (np.float64(0.0028735292937697105), np.float64(0.827626900077458), np.float64(0.16949957062877244)) 3 0 slack at 2500 it -3.4349984425360033e-07 at 30000 it 0.0
+min rel slack  F(shared) - (F(C3)^(1/p)+F(C1)^(1/p))^p : -7.258536658455482e-16
+min rel slack  2^p F(C(a+1,b+2)) - F(shared)            : -2.233753680063207e-16
+a=2  2*log(2a-1)/log a = 3.1699
+a=4  2*log(2a-1)/log a = 2.8074
+a=16  2*log(2a-1)/log a = 2.4771
+a=64  2*log(2a-1)/log a = 2.3296
+a=256  2*log(2a-1)/log a = 2.2493
+a=300  2*log(2a-1)/log a = 2.2425
+a=1024  2*log(2a-1)/log a = 2.1999
+a=1000000  2*log(2a-1)/log a = 2.1003
+smallest a with barrier <= 9/4: 252

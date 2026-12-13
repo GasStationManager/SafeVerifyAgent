@@ -1,0 +1,7 @@
+theta count: 20
+min relative slack, concavity  R1 (>= -1e-6 means OK): -2.0276004186421216e-05
+min relative slack, tripling   R2 (>= -1e-6 means OK): -1.839051786673202e-15
+min slack, rank bound          R3 (>= 0 OK): -1.5987211554602254e-14
+min slack, character_bound quadratic over A,B,C<=6 (>=0 OK): 0
+theta (0.3333333333333333, 0.3333333333333333, 0.3333333333333333) F(C(3,n)) n=1..6: [2.0801, 2.8845, 3.5569, 4.1602, 4.7177, 5.2415]
+theta (0.2, 0.3, 0.5) F(C(3,n)) n=1..6: [2.1577, 3.0673, 3.873, 4.6251, 5.3415, 6.0314]

@@ -1,0 +1,8 @@
+separation M=1 p=11 (True, 5)
+separation M=2 p=11 (True, 10)
+separation M=3 p=31 (True, 15)
+separation M=4 p=41 (True, 20)
+separation M=1 p=5 (True, 4)
+separation M=5 p=101 (True, 25)
+determinant a,b<=5: True
+tripling a,h in 1..6: True
