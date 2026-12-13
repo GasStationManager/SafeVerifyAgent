@@ -1,0 +1,37 @@
+Closures computed with mm-intake/tools/closure2.py on /home/user/openai/math/lean (commit 0a7d702), 2026-12-14.
+seed(s)                                                         project modules   lines    external roots
+OAI.LinearAlgebra.SpectralBooks.SpectralFlatLaw (headline)       179               27,037   Mathlib 96, Lean 1
+OAI.LinearAlgebra.SpectralBooks.PlacedDiagonal                   206               29,912   Mathlib 97, Lean 1
+OAI.LinearAlgebra.SpectralBooks.BinaryJointConvexity             234               32,939   Mathlib 109, Lean 1
+OAI.LinearAlgebra.SpectralBooks.GridCubeExtension                351               47,433   Mathlib 137, FixedPointTheorems 1, Lean 1
+SpectralFlatLaw + BinaryJointConvexity + GridCubeExtension       380               50,617   Mathlib 147, FixedPointTheorems 1 (brouwer), Lean 1
+  scan_repo.py over these 380: no sorry/admit/axiom, trust surface NONE; grep_markers.py: 5 set_option, 0 other markers
+OAI.Combinatorics.Sunflower.PlanarInput (full supply, d = 2)     7,242             881,636  Mathlib 503, FixedPointTheorems 1, Lemmata 6, Std 1, Lean 6
+  top dirs: 5,284 Computability.BorderVNP, 806 SpectralBooks, 506 Computability.VPVNP, 395 Geometry.HyperbolicGroups
+  (not scanned, not read)
+
+Suppliers of the headline's hypotheses (each statement read):
+  CAT(0) of a real inner product space   innerProductSpace_catZero      SpectralBooks/GridCubeExtension.lean:22-26 (proof read)
+  JointlyConvexDiagonal for every P      jointlyConvexDiagonal_of_raw   SpectralBooks/PlacedDiagonal.lean:78-85
+                                         + rawDiagonalJointConvexity K  SpectralBooks/BinaryJointConvexity.lean:36-45
+  a SpectralPlacementPrices on R^2       matrix_spectral_plane F        SpectralBooks/EveryField.lean:66-70 (docstring 66, statement 67-69, proof 70)
+                                         <- exists_jointly_convex_spectral_plane  SpectralBooks/FinitePlaneCriterion.lean:33-41
+                                         <- nonTreeWireMetric_every_field / allFieldBounds  EveryField.lean:46-64 (statement and top-level proof read; the chain below not read)
+  flats of every dimension (Thm 1.2)     prime characteristic, every dimension, CLAIMED UNCONDITIONALLY:
+                                         Hierarchy/PrimeFlats.lean:10-16  prime_flats : UnboundedPrimeFieldFlats, discharging the
+                                           `hosts` variable of Hierarchy/PaperBoundsFromPurchasedHosts.lean:12-17 by
+                                           `c.produces_original_hosts` (not read); prime_flat_from_purchased_hosts gives every d
+                                         Hierarchy/FlatFieldExtension.lean:87-95  base change ZMod p -> any field of characteristic p
+                                         closure of OAI.Hierarchy.PrimeFlats: 18,768 project modules, 2,117,412 lines (not scanned, not read)
+                                         characteristic 0, dimension >= 3: no unconditional theorem located (searched: theorem
+                                           statements ending in HasSpectralFlat / AllHomogeneousFlats / UnboundedPrimeFieldFlats in OAI/)
+                                         other conditional forms: GridCubeExtension.lean:41-51 (hmid, hCN, hjoint),
+                                           SpectralFlatRigidity.lean:39-47 (diameter-average hypothesis)
+Composed with all hypotheses supplied by proved theorems:
+  Combinatorics/Sunflower/PlanarInput.lean:25-32   (matrix_spectral_plane C, innerProductSpace_catZero, rawDiagonalJointConvexity)
+  SpectralBooks/StudentTestFromBook.lean:26-34      (pullback to the chart; P itself is a hypothesis there)
+  FiniteFourier/RadialPlaneLaws.lean:28-51          (sublinearity hypothesis; supplied via BatchedTheorem.lean:99-100 from matrix_spectral_plane)
+  Hierarchy/BallWidth.lean:19-37                    (uses FlatLaw.flatDiagonalLaw directly; P : HomogeneousFlat, convexity a structure field;
+                                                     HasSpectralFlat F 2 from matrix_spectral_plane at Hierarchy/Flat.lean:33-35;
+                                                     Hierarchy/Homogenization.lean:71 turns a flat into a HomogeneousFlat, statement line only seen)
+OAI.Hierarchy.PrimeFlats (Thm 1.2, prime char.)                 18,768            2,117,412  Mathlib 577, Lemmata 6, FixedPointTheorems 1, Batteries 1, Std 1

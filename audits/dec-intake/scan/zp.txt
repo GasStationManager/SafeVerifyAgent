@@ -1,0 +1,1092 @@
+OAI/AlgebraicGeometry/ZilberPink/FlagGeneration/CurveDetection/PolynomialDerivation.lean:31: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/AlgebraicGeometry/ZilberPink/FlagGeneration/GrowthBounds/Growth.lean:137: [macro] macro "" : tactic => `(tactic| apply BoundExists.intro)
+OAI/AlgebraicGeometry/ZilberPink/HodgeMetric/Bounds.lean:31: [macro] macro "" n:num : tactic =>
+OAI/AlgebraicGeometry/ZilberPink/HodgeMetric/Bounds.lean:47: [macro] macro "" : tactic => `(tactic|(
+OAI/AlgebraicGeometry/ZilberPink/Jacobi/CurveInduction/Spread.lean:26: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/AlgebraicGeometry/ZilberPink/Jacobi/Spread/Cover.lean:58: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Arithmetic.lean:54: [macro] scoped macro "" M:ident "" p:term : term =>
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Display.lean:25: [syntax] scoped syntax:max "" term,* "" term "" : term
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Display.lean:26: [syntax] scoped syntax:max "" term,* "" term "" : term
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Display.lean:27: [syntax] scoped syntax:max "" term,* "" term "" : term
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Display.lean:28: [syntax] scoped syntax:max "" term,* "" term "" : term
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Display.lean:29: [syntax] scoped syntax:max "" ident "" term "" : term
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Eventually.lean:101: [syntax] scoped syntax:max "" term:max : term
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Eventually.lean:102: [syntax] scoped syntax "" ident "" tacticSeq : tactic
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Eventually.lean:194: [elab_rules] elab_rules : term
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Eventually.lean:226: [elab_rules] elab_rules : tactic
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Linear/Costs.lean:55: [elab] scoped elab "" id:ident : term => do
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Linear/Costs.lean:62: [elab] scoped elab "" id:ident ppSpace bill:ident : term => do
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Linear/Costs.lean:81: [elab] scoped elab "" : tactic => liftMetaTactic fun g => do
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Linear/External.lean:66: [macro] scoped macro:max "" t:term:max : term => `(by exact ☆$t)
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Linear/Tactic.lean:26: [macro] scoped macro "" id:ident : command => do
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Linear/Tactic.lean:36: [macro] scoped macro "" ids:ident,+ : command => do
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Linear/Tactic.lean:107: [syntax] scoped syntax (name := linSimp) "" (&"")? (simpArgs)? : tactic
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Linear/Tactic.lean:125: [elab] scoped elab "" "" hs:term,* "" : tactic => withMainContext do
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Linear/Tactic.lean:139: [syntax] scoped syntax "" optConfig ("" term,* "")? : tactic
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Linear/Tactic.lean:142: [macro_rules] macro_rules
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/SaturatedModel.lean:22: [syntax] scoped syntax "" optConfig (&"")? : tactic
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/SaturatedModel.lean:29: [syntax] scoped syntax "" optConfig : tactic
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/SaturatedModel.lean:70: [elab_rules] elab_rules : tactic
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Syntax.lean:21: [syntax] scoped syntax:max (name := stype) "" term:max : term
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Syntax.lean:24: [syntax] scoped syntax:max (name := dslValue) "" term:max : term
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Syntax.lean:28: [syntax] scoped syntax:max (name := dslSplice) "" term:max : term
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Transfer.lean:36: [syntax] scoped syntax "" optConfig ("" term,* "")? : tactic
+OAI/AlgebraicGeometry/ZilberPink/Nonstandard/Transfer.lean:101: [elab_rules] elab_rules : tactic
+OAI/AlgebraicGeometry/ZilberPink/Transport/GridEstimates/Existence.lean:40: [set_option] set_option maxHeartbeats 400000 in
+OAI/AlgebraicGeometry/ZilberPink/Transport/GridEstimates/Existence.lean:63: [set_option] set_option maxHeartbeats 600000 in
+OAI/AlgebraicGeometry/ZilberPink/Transport/LocalStep/BaseChange.lean:125: [set_option] set_option maxHeartbeats 1200000 in
+OAI/Analysis/AnalyticFiber.lean:10: [set_option] set_option autoImplicit false
+OAI/Analysis/AnalyticLocalInverse.lean:17: [set_option] set_option autoImplicit false
+OAI/Analysis/Nash/Basic.lean:16: [set_option] set_option autoImplicit false
+OAI/Analysis/Nash/DifferentialRank.lean:10: [set_option] set_option autoImplicit false
+OAI/Analysis/Nash/PolynomialEvaluation.lean:9: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/ACF/Core.lean:164: [elab] elab &"" opts:effOpts : tactic =>
+OAI/NumberTheory/Transcendence/ACF/Core.lean:171: [elab] elab &"" h:(effLoc)? : tactic =>
+OAI/NumberTheory/Transcendence/ACF/Core.lean:177: [elab] elab &"" val:term : tactic => holeTactic fun hole => do
+OAI/NumberTheory/Transcendence/ACF/Poly.lean:22: [macro] local macro "" w:ident i:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/ACF/Poly.lean:227: [macro] local macro "" w:ident i:ident r:ident s:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/ACF/Submodule.lean:29: [macro] local macro "" w:ident k:ident v:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/ACF/Submodule.lean:88: [macro] local macro "" w:ident k:ident v:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Arith/AlgHeight/Int.lean:11: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Arith/Diophantine/Eliminate.lean:22: [set_option] set_option maxSynthPendingDepth 4
+OAI/NumberTheory/Transcendence/Arith/Local/KW.lean:419: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Arith/Place/Unramified.lean:44: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Arith/Place/Unramified.lean:56: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Arith/Place/Unramified.lean:66: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Arith/Place/Unramified.lean:91: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Arith/Relative.lean:189: [set_option] set_option synthInstance.maxHeartbeats 200000 in
+OAI/NumberTheory/Transcendence/Arith/SUnitDirichlet.lean:294: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Arith/Scl.lean:975: [syntax] syntax (name := tacticScl)
+OAI/NumberTheory/Transcendence/CurvePeriods/Bridge/Allowance.lean:22: [set_option] set_option maxSynthPendingDepth 4
+OAI/NumberTheory/Transcendence/CurvePeriods/Bridge/Assembly.lean:24: [set_option] set_option maxSynthPendingDepth 4
+OAI/NumberTheory/Transcendence/CurvePeriods/Bridge/Bounds.lean:26: [set_option] set_option maxSynthPendingDepth 4
+OAI/NumberTheory/Transcendence/CurvePeriods/Bridge/Exchange.lean:39: [set_option] set_option maxSynthPendingDepth 4
+OAI/NumberTheory/Transcendence/CurvePeriods/Bridge/Game.lean:29: [set_option] set_option maxSynthPendingDepth 4
+OAI/NumberTheory/Transcendence/CurvePeriods/Bridge/Height.lean:20: [set_option] set_option maxSynthPendingDepth 4
+OAI/NumberTheory/Transcendence/CurvePeriods/Bridge/MaskCost.lean:22: [set_option] set_option maxSynthPendingDepth 4
+OAI/NumberTheory/Transcendence/CurvePeriods/Bridge/Recovery.lean:28: [set_option] set_option maxSynthPendingDepth 4
+OAI/NumberTheory/Transcendence/CurvePeriods/Bridge/Tracking.lean:21: [set_option] set_option maxSynthPendingDepth 4
+OAI/NumberTheory/Transcendence/CurvePeriods/Bridge/Tune.lean:23: [set_option] set_option maxSynthPendingDepth 4
+OAI/NumberTheory/Transcendence/CurvePeriods/Bridge/Weyl.lean:335: [set_option] set_option maxSynthPendingDepth 4
+OAI/NumberTheory/Transcendence/CurvePeriods/Core/PumpBound.lean:189: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/CurvePeriods/Core/PumpBound.lean:376: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/CurvePeriods/Core/PumpBound.lean:387: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/CurvePeriods/Pair/AsympPrice.lean:545: [syntax] scoped syntax (name := priceTac)
+OAI/NumberTheory/Transcendence/CurvePeriods/Pair/AsympPrice.lean:552: [elab_rules] elab_rules : tactic
+OAI/NumberTheory/Transcendence/CurvePeriods/Pair/AsympScaleLP.lean:373: [syntax] scoped syntax (name := scaleLpTac)
+OAI/NumberTheory/Transcendence/CurvePeriods/Pair/AsympScaleLP.lean:379: [elab_rules] elab_rules : tactic
+OAI/NumberTheory/Transcendence/CurvePeriods/Seed/Block.lean:627: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/CurvePeriods/Swap/Gauges.lean:33: [set_option] set_option maxSynthPendingDepth 4
+OAI/NumberTheory/Transcendence/CurvePeriods/Swap/Protocol.lean:40: [set_option] set_option maxSynthPendingDepth 4
+OAI/NumberTheory/Transcendence/CurvePeriods/Swap/Restriction.lean:37: [set_option] set_option maxSynthPendingDepth 4
+OAI/NumberTheory/Transcendence/CurvePeriods/Swap/Restriction.lean:600: [set_option] set_option exponentiation.threshold 512 in
+OAI/NumberTheory/Transcendence/Curves/Cobar/Relative.lean:123: [set_option] set_option maxHeartbeats 800000 in
+OAI/NumberTheory/Transcendence/Curves/Continuation/Accuracy.lean:124: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Curves/RCost/Division.lean:34: [set_option] set_option maxSynthPendingDepth 6
+OAI/NumberTheory/Transcendence/Curves/RCost/Height.lean:326: [set_option] set_option maxSynthPendingDepth 8
+OAI/NumberTheory/Transcendence/Curves/RCost/SplitDiagonal.lean:201: [set_option] set_option maxSynthPendingDepth 4
+OAI/NumberTheory/Transcendence/Curves/RCost/SplitDiagonal.lean:332: [set_option] set_option maxSynthPendingDepth 6
+OAI/NumberTheory/Transcendence/Curves/Scheme/Generation.lean:33: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Curves/Scheme/Smooth.lean:45: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Curves/Taylor/StepLens.lean:362: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Deep/Absolute/PPOmegaAction.lean:68: [set_option] set_option maxHeartbeats 4000000 in
+OAI/NumberTheory/Transcendence/Deep/Absolute/PPOmegaAction.lean:91: [set_option] set_option maxHeartbeats 4000000 in
+OAI/NumberTheory/Transcendence/Deep/Absolute/PPProjective.lean:61: [set_option] set_option maxHeartbeats 1200000 in
+OAI/NumberTheory/Transcendence/Deep/Absolute/UnitComparison.lean:218: [set_option] set_option maxHeartbeats 1000000 in
+OAI/NumberTheory/Transcendence/Deep/CDGA/Ideal.lean:492: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Et/Basis.lean:76: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Et/BettiEfface.lean:75: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Deep/Et/EtO.lean:57: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Et/EtO.lean:274: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Deep/Et/EtO.lean:320: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Et/GenHomotopy.lean:130: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Et/GenHomotopy.lean:234: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Et/GenHomotopy.lean:265: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Et/GenHomotopy.lean:272: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Et/GenHomotopy.lean:299: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Et/LocalBC.lean:158: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Et/Site.lean:118: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Et/Zar.lean:240: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Et/Zar.lean:251: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Fontaine/Ainf.lean:18: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/Augment.lean:20: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/BC.lean:19: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/BD.lean:16: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/Blocks.lean:17: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/DivSeq.lean:23: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/Embed.lean:19: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/Envelope.lean:16: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/EnvelopeDP.lean:25: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/Invariants.lean:13: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/Invert.lean:22: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/Modulo.lean:14: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/Norm.lean:22: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/PC.lean:10: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/PD.lean:26: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/Plus.lean:20: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/Principal.lean:22: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/Profile.lean:6: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/Scalar.lean:23: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/Slope.lean:17: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/Specialize.lean:20: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/Tate.lean:21: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Fontaine/Tilt.lean:19: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Frob/Evaluation.lean:145: [set_option] set_option maxHeartbeats 500000 in
+OAI/NumberTheory/Transcendence/Deep/Frob/Evaluation.lean:472: [set_option] set_option maxHeartbeats 500000 in
+OAI/NumberTheory/Transcendence/Deep/Frob/Model.lean:532: [set_option] set_option maxHeartbeats 1200000 in
+OAI/NumberTheory/Transcendence/Deep/Frob/Relay.lean:282: [set_option] set_option maxHeartbeats 600000 in
+OAI/NumberTheory/Transcendence/Deep/Frob/RelayEval.lean:401: [set_option] set_option maxHeartbeats 450000 in
+OAI/NumberTheory/Transcendence/Deep/Frob/RelayEval.lean:432: [set_option] set_option maxHeartbeats 1200000 in
+OAI/NumberTheory/Transcendence/Deep/Frob/Scheme.lean:478: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Frob/View.lean:409: [set_option] set_option maxHeartbeats 800000 in
+OAI/NumberTheory/Transcendence/Deep/Jet/EtFinite.lean:71: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Lisse/CellArch.lean:217: [set_option] set_option maxHeartbeats 600000 in
+OAI/NumberTheory/Transcendence/Deep/Lisse/CellEt.lean:153: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Deep/Lisse/CellEtLisse.lean:114: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Deep/Lisse/EtFieldPath.lean:330: [set_option] set_option maxHeartbeats 1000000 in
+OAI/NumberTheory/Transcendence/Deep/PBC/Integral.lean:45: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Deep/PBC/PointNorm.lean:192: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Deep/Primitive/ModelSpec.lean:59: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Primitive/ModelSpec.lean:124: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Primitive/ModelSpec.lean:158: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Primitive/ValPair.lean:36: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Deep/ProjectiveLine/AcyclicSmooth.lean:158: [set_option] set_option maxHeartbeats 700000 in
+OAI/NumberTheory/Transcendence/Deep/ProjectiveLine/Hirsch.lean:284: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/ProjectiveLine/Line.lean:199: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/ProjectiveLine/Line.lean:616: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/ProjectiveLine/Smooth.lean:16: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Deep/RZ/Hensel.lean:29: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Relative/ChartModel.lean:164: [set_option] set_option maxHeartbeats 700000 in
+OAI/NumberTheory/Transcendence/Deep/Relative/Reflect.lean:36: [set_option] set_option maxHeartbeats 450000 in
+OAI/NumberTheory/Transcendence/Deep/Relative/Reflect.lean:63: [set_option] set_option maxHeartbeats 1200000 in
+OAI/NumberTheory/Transcendence/Deep/Tray/U.lean:322: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Tray/U.lean:341: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/TrayEff/Axiomatize.lean:36: [macro] local macro "" i:ident ppSpace a:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Deep/TrayEff/Axiomatize.lean:39: [macro] local macro "" i:ident ppSpace a:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Deep/TrayEff/Universal.lean:101: [macro] local macro "" T:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Deep/TrayEff/Universal.lean:274: [macro] local macro "" R:ident ppSpace P:ident ppSpace L:ident ppSpace f:ident
+OAI/NumberTheory/Transcendence/Deep/TraySh/AffineU.lean:328: [set_option] set_option maxHeartbeats 1200000 in
+OAI/NumberTheory/Transcendence/Deep/TraySh/OmegaReduction.lean:104: [set_option] set_option maxHeartbeats 700000 in
+OAI/NumberTheory/Transcendence/Deep/TraySh/OmegaReduction.lean:152: [set_option] set_option maxHeartbeats 700000 in
+OAI/NumberTheory/Transcendence/Deep/TraySh/OmegaSh.lean:306: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/TraySh/OmegaSh.lean:311: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/TraySh/OmegaSh.lean:348: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/TraySh/OmegaSh.lean:544: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/TraySh/OmegaSh.lean:549: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Vertical/BTGauss.lean:21: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Vertical/BTWindow.lean:16: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Vertical/Coordinate.lean:20: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Deep/Vertical/Coordinate.lean:249: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Weil/NodeCone.lean:131: [set_option] set_option maxHeartbeats 700000 in
+OAI/NumberTheory/Transcendence/Deep/Weil/NodeCone.lean:132: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deep/Weil/NodeCone.lean:183: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Deligne/DiagonalWeight.lean:226: [set_option] set_option maxHeartbeats 800000 in
+OAI/NumberTheory/Transcendence/Deligne/DiagonalWeight.lean:269: [set_option] set_option maxHeartbeats 1600000 in
+OAI/NumberTheory/Transcendence/Eff/AbData.lean:58: [macro] local macro "" Ms:ident+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/AlgHom.lean:29: [macro] local macro "" r:ident xs:(ppSpace ident)+ "" b:term : term => do
+OAI/NumberTheory/Transcendence/Eff/Algebraic.lean:102: [macro] local macro "" k:ident l:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Approx.lean:45: [macro] local macro "" xs:ident+ "" t:term : term => do
+OAI/NumberTheory/Transcendence/Eff/Approx.lean:110: [macro] macro &"" f:term:max ppSpace x:term:max : tactic =>
+OAI/NumberTheory/Transcendence/Eff/Approx.lean:549: [macro] local macro "" s:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Approx.lean:581: [macro] local macro "" s:ident r:ident i:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Attr.lean:14: [initialize] initialize
+OAI/NumberTheory/Transcendence/Eff/Attr.lean:18: [initialize] initialize ruleExt : SimpleScopedEnvExtension Entry RuleTree ←
+OAI/NumberTheory/Transcendence/Eff/Attr.lean:48: [initialize] initialize
+OAI/NumberTheory/Transcendence/Eff/Basic.lean:509: [syntax] syntax effCasePat := "" introName* ""
+OAI/NumberTheory/Transcendence/Eff/Basic.lean:510: [syntax] syntax effDestruct := &"" <|> &""
+OAI/NumberTheory/Transcendence/Eff/Basic.lean:513: [syntax] syntax effEquation := atomic(binderIdent "")
+OAI/NumberTheory/Transcendence/Eff/Basic.lean:516: [elab] elab kw:effDestruct eq:(effEquation)? t:term "" pats:(ppSpace colGt effCasePat)* : tactic =>
+OAI/NumberTheory/Transcendence/Eff/Basic.lean:695: [elab] elab &"" ih:binderIdent ppSpace &"" args:(ppSpace colGt introName)+
+OAI/NumberTheory/Transcendence/Eff/Cochain.lean:38: [macro] local macro "" C:ident ppSpace P:ident As:(ppSpace ident)+ "" t:term : term => do
+OAI/NumberTheory/Transcendence/Eff/Core.lean:150: [syntax] syntax ebPlain := "" binderIdent+ "" term ""
+OAI/NumberTheory/Transcendence/Eff/Core.lean:151: [syntax] syntax ebInst := "" (atomic(ident ""))? term ""
+OAI/NumberTheory/Transcendence/Eff/Core.lean:152: [syntax] syntax ebBracketed := ebPlain <|> ebInst
+OAI/NumberTheory/Transcendence/Eff/Core.lean:153: [syntax] syntax ebMany := ebBracketed+
+OAI/NumberTheory/Transcendence/Eff/Core.lean:154: [syntax] syntax ebOne := binderIdent+ ("" term)?
+OAI/NumberTheory/Transcendence/Eff/Core.lean:155: [syntax] syntax ebinders := ebOne <|> ebMany
+OAI/NumberTheory/Transcendence/Eff/Core.lean:173: [macro] scoped macro "" bs:ebinders "" A:term : term => do
+OAI/NumberTheory/Transcendence/Eff/Core.lean:176: [macro] scoped macro "" bs:ebinders "" A:term : term => do
+OAI/NumberTheory/Transcendence/Eff/Core.lean:179: [macro] scoped macro "" bs:ebinders "" A:term : term => do
+OAI/NumberTheory/Transcendence/Eff/Core.lean:182: [macro] scoped macro "" x:ident "" p:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Core.lean:185: [macro] scoped macro "" x:ident "" ty:term "" p:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Cx.lean:20: [macro] scoped macro "" Xs:ident+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Cx.lean:25: [macro] scoped macro "" Xs:ident+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/DataOps.lean:24: [elab] elab &"" names:(ppSpace colGt ident)* : tactic => do
+OAI/NumberTheory/Transcendence/Eff/Eliminate.lean:123: [macro] local macro "" K:ident σ:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Eliminate.lean:266: [macro] local macro "" K:ident L:ident σ:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/FP.lean:38: [macro] scoped macro "" R:term:max Ms:(ppSpace ident)+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/FP.lean:49: [macro] scoped macro "" R:term:max Ms:(ppSpace ident)+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/FP.lean:52: [macro] local macro "" R:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/FPInt.lean:37: [macro] local macro "" T:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Fiber.lean:14: [macro] local macro "" X:ident ppSpace Y:ident ppSpace f:ident ppSpace i:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Finsets.lean:322: [macro] macro &"" x:Lean.binderIdent s:Lean.binderIdent
+OAI/NumberTheory/Transcendence/Eff/Finsupp.lean:21: [macro] local macro "" i:ident r:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/GLEliminate.lean:65: [macro] local macro "" ι:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/ListOps.lean:193: [macro] macro &"" x:Lean.binderIdent xs:Lean.binderIdent ih:Lean.binderIdent : tactic =>
+OAI/NumberTheory/Transcendence/Eff/ListOps.lean:332: [macro] local macro "" len:ident ppSpace elt:ident : tactic =>
+OAI/NumberTheory/Transcendence/Eff/Localization.lean:26: [macro] local macro "" R:ident ppSpace M:ident "" c:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Localization.lean:139: [macro] local macro "" R:ident "" c:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Matrix.lean:160: [set_option] set_option synthInstance.maxSize 512 in
+OAI/NumberTheory/Transcendence/Eff/Matrix.lean:749: [set_option] set_option synthInstance.maxSize 512 in
+OAI/NumberTheory/Transcendence/Eff/MatrixESA.lean:20: [macro] local macro "" xs:ident+ "" t:term : term => do
+OAI/NumberTheory/Transcendence/Eff/MatrixSA.lean:27: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Eff/MonoidAlgebra.lean:19: [macro] local macro "" r:ident m:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/MoreTools.lean:29: [syntax] syntax introStep := &"" <|> ("" introName) <|> ("" binderIdent) <|> introName
+OAI/NumberTheory/Transcendence/Eff/MoreTools.lean:86: [elab] elab &"" xs:(ppSpace colGt introStep)* : tactic =>
+OAI/NumberTheory/Transcendence/Eff/MoreTools.lean:130: [macro] macro &"" f:term : tactic =>
+OAI/NumberTheory/Transcendence/Eff/MoreTools.lean:135: [macro] macro &"" r:term : tactic =>
+OAI/NumberTheory/Transcendence/Eff/Multisets.lean:82: [macro] macro &"" x:Lean.binderIdent s:Lean.binderIdent ih:Lean.binderIdent : tactic =>
+OAI/NumberTheory/Transcendence/Eff/MvPolynomial.lean:31: [macro] local macro "" r:ident s:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/MvPolynomial.lean:374: [macro] local macro "" r:ident m:ident n:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/MvPolynomial.lean:561: [set_option] set_option maxHeartbeats 1000000 in
+OAI/NumberTheory/Transcendence/Eff/MvRelations.lean:37: [macro] scoped macro "" R:ident σ:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/MvRelations.lean:266: [macro] local macro "" R:ident T:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/MvRelations.lean:342: [macro] local macro "" R:ident σ:ident I:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Nested.lean:39: [elab] elab &"" : tactic => do
+OAI/NumberTheory/Transcendence/Eff/PolyDiv.lean:28: [macro] local macro "" r:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/PolyDiv.lean:122: [set_option] set_option synthInstance.maxSize 1024
+OAI/NumberTheory/Transcendence/Eff/PolyDiv.lean:131: [macro] local macro "" r:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/PolyDiv.lean:203: [macro] local macro "" k:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/PolyDiv.lean:225: [macro] local macro "" r:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Polynomial.lean:31: [macro] local macro "" r:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Polynomial.lean:275: [macro] local macro "" r:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/QETools.lean:41: [macro] scoped macro "" d:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/QETools.lean:52: [macro] scoped macro &"" p:term : tactic =>
+OAI/NumberTheory/Transcendence/Eff/Quot.lean:128: [macro] local macro "" R:ident ppSpace M:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Quot.lean:246: [macro] local macro "" R:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Quot.lean:294: [macro] local macro "" R:ident ppSpace M:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Quot.lean:298: [macro] local macro "" R:ident ppSpace M:ident ppSpace p:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Quot.lean:419: [macro] local macro "" R:ident ppSpace I:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Relations.lean:55: [macro] scoped macro "" R:ident ms:ident* "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Relations.lean:58: [macro] scoped macro "" R:ident ms:ident* "" b:term : term => do
+OAI/NumberTheory/Transcendence/Eff/Relations.lean:574: [macro] local macro "" R:ident M:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Relations.lean:641: [macro] scoped macro "" R:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/RingEquiv.lean:30: [macro] local macro "" R:ident ppSpace l:level "" t:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Search.lean:75: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Eff/Search.lean:109: [elab] elab &"" q:term : tactic => holeTactic fun hole => do
+OAI/NumberTheory/Transcendence/Eff/Search.lean:131: [macro] macro &"" : tactic => `(tactic| (eff_apply can_semi_of_decide; eff_true))
+OAI/NumberTheory/Transcendence/Eff/Search.lean:134: [macro] macro &"" : tactic => `(tactic| (eff_apply can_semi_of_decide; eff_false))
+OAI/NumberTheory/Transcendence/Eff/Search.lean:260: [macro] macro &"" x:Lean.binderIdent "" p:term ""
+OAI/NumberTheory/Transcendence/Eff/Search.lean:391: [macro] macro &"" : tactic => `(tactic| eff_apply can_search)
+OAI/NumberTheory/Transcendence/Eff/Search.lean:395: [macro] macro &"" p:term : tactic =>
+OAI/NumberTheory/Transcendence/Eff/Steps.lean:492: [elab] elab &"" : tactic => holeTactic fun hole => return [hole.goal]
+OAI/NumberTheory/Transcendence/Eff/Steps.lean:528: [syntax] syntax inputPair := "" binderIdent "" binderIdent ""
+OAI/NumberTheory/Transcendence/Eff/Steps.lean:529: [syntax] syntax introName := binderIdent <|> inputPair
+OAI/NumberTheory/Transcendence/Eff/Steps.lean:537: [elab] elab &"" xs:(ppSpace colGt introName)+ : tactic =>
+OAI/NumberTheory/Transcendence/Eff/Steps.lean:544: [elab] elab &"" : tactic => holeTactic fun hole => do
+OAI/NumberTheory/Transcendence/Eff/Steps.lean:561: [elab] elab &"" t:term : tactic => holeTactic fun hole => do
+OAI/NumberTheory/Transcendence/Eff/Steps.lean:618: [syntax] syntax havePrefix :=
+OAI/NumberTheory/Transcendence/Eff/Steps.lean:621: [syntax] syntax obtainPrefix :=
+OAI/NumberTheory/Transcendence/Eff/Steps.lean:634: [elab] elab pre:havePrefix "" t:term : tactic =>
+OAI/NumberTheory/Transcendence/Eff/Steps.lean:638: [elab] elab &"" id:(ppSpace binderIdent)? "" t:term : tactic =>
+OAI/NumberTheory/Transcendence/Eff/Steps.lean:646: [elab] elab pre:obtainPrefix "" t:term : tactic =>
+OAI/NumberTheory/Transcendence/Eff/Steps.lean:662: [elab] elab &"" id:binderIdent "" p:term : tactic =>
+OAI/NumberTheory/Transcendence/Eff/Steps.lean:675: [elab] elab &"" : tactic => holeTactic fun hole => do
+OAI/NumberTheory/Transcendence/Eff/Steps.lean:696: [elab] elab &"" : tactic => holeTactic fun hole => decideConst hole true
+OAI/NumberTheory/Transcendence/Eff/Steps.lean:699: [elab] elab &"" : tactic => holeTactic fun hole => decideConst hole false
+OAI/NumberTheory/Transcendence/Eff/Steps.lean:716: [syntax] syntax effLoc := "" ident
+OAI/NumberTheory/Transcendence/Eff/Steps.lean:722: [elab] elab &"" t:term h:(effLoc)? : tactic =>
+OAI/NumberTheory/Transcendence/Eff/Steps.lean:738: [elab] elab &"" h:(effLoc)? : tactic =>
+OAI/NumberTheory/Transcendence/Eff/Steps.lean:743: [elab] elab &"" t:term : tactic => holeTactic fun hole => do
+OAI/NumberTheory/Transcendence/Eff/Tactic.lean:678: [syntax] syntax effOption := "" ident ("" term)? ""
+OAI/NumberTheory/Transcendence/Eff/Tactic.lean:679: [syntax] syntax effLemma := ("")? ident
+OAI/NumberTheory/Transcendence/Eff/Tactic.lean:680: [syntax] syntax effOpts :=
+OAI/NumberTheory/Transcendence/Eff/Tactic.lean:736: [elab] elab &"" opts:effOpts : tactic => effTactic opts
+OAI/NumberTheory/Transcendence/Eff/Tactic.lean:754: [syntax] syntax specialArg := &"" <|> &"" <|> &"" <|> &"" <|> &""
+OAI/NumberTheory/Transcendence/Eff/Tactic.lean:755: [syntax] syntax binderTarget := ident <|> ""
+OAI/NumberTheory/Transcendence/Eff/Tactic.lean:756: [syntax] syntax targetArg := atomic("" binderTarget "") term ""
+OAI/NumberTheory/Transcendence/Eff/Tactic.lean:757: [syntax] syntax spineArg := targetArg <|> specialArg <|> term:max
+OAI/NumberTheory/Transcendence/Eff/Tactic.lean:758: [syntax] syntax appSrc := term:max (ppSpace colGt spineArg)*
+OAI/NumberTheory/Transcendence/Eff/Tactic.lean:934: [elab] elab &"" src:appSrc : tactic =>
+OAI/NumberTheory/Transcendence/Eff/Tactic.lean:938: [elab] elab pre:havePrefix "" src:appSrc : tactic =>
+OAI/NumberTheory/Transcendence/Eff/Tactic.lean:942: [elab] elab pre:obtainPrefix "" src:appSrc : tactic =>
+OAI/NumberTheory/Transcendence/Eff/Tensor.lean:134: [set_option] set_option synthInstance.maxSize 512
+OAI/NumberTheory/Transcendence/Eff/TensorESA.lean:18: [macro] local macro "" xs:ident+ "" t:term : term => do
+OAI/NumberTheory/Transcendence/Eff/Vector.lean:75: [macro] scoped macro "" R:ident x:ident* "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/Vector.lean:79: [macro] scoped macro "" K:ident x:ident* "" b:term : term => do
+OAI/NumberTheory/Transcendence/Eff/Vector.lean:163: [macro] local macro "" K:ident M:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/VectorBasis.lean:30: [macro] scoped macro "" x:ident* "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/VectorBasis.lean:33: [macro] scoped macro "" R:ident x:ident* "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/VectorBasis.lean:37: [macro] scoped macro "" R:ident x:ident* "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/VectorBasis.lean:266: [macro] macro &"" n:ident b:ident "" R:term "" M:term : tactic =>
+OAI/NumberTheory/Transcendence/Eff/VectorMap.lean:30: [macro] local macro "" x:ident* "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/VectorMap.lean:184: [macro] local macro "" R:ident x:ident* "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/VectorMap.lean:188: [macro] local macro "" R:ident x:ident* "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/VectorMap.lean:191: [macro] local macro "" R:ident S:ident M:ident N:ident f:ident g:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/VectorMatrix.lean:18: [macro] local macro "" R:ident x:ident* "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/VectorSparse.lean:22: [macro] local macro "" ι:ident M:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/Eff/ZMod.lean:150: [set_option] set_option synthInstance.maxSize 512 in
+OAI/NumberTheory/Transcendence/Exponential/Braid/Product.lean:259: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Exponential/Braid/Run.lean:312: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Exponential/Braid/Scene.lean:147: [set_option] set_option maxHeartbeats 800000 in
+OAI/NumberTheory/Transcendence/Exponential/Fields/EPConj.lean:242: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Exponential/Instructions/Gates.lean:53: [set_option] set_option synthInstance.maxSize 512
+OAI/NumberTheory/Transcendence/Exponential/Instructions/Obstruction.lean:19: [set_option] set_option synthInstance.maxSize 512
+OAI/NumberTheory/Transcendence/Exponential/Instructions/Scales.lean:101: [set_option] set_option exponentiation.threshold 1001 in
+OAI/NumberTheory/Transcendence/Exponential/Instructions/Stitch.lean:27: [set_option] set_option synthInstance.maxSize 512
+OAI/NumberTheory/Transcendence/Exponential/Lift/Build.lean:23: [set_option] set_option synthInstance.maxSize 1024
+OAI/NumberTheory/Transcendence/Exponential/Lift/Close.lean:39: [set_option] set_option synthInstance.maxSize 1024
+OAI/NumberTheory/Transcendence/Exponential/Lift/Config.lean:23: [set_option] set_option synthInstance.maxSize 1024
+OAI/NumberTheory/Transcendence/Exponential/Lift/Drive.lean:24: [set_option] set_option synthInstance.maxSize 1024
+OAI/NumberTheory/Transcendence/Exponential/Lift/Grid.lean:20: [set_option] set_option synthInstance.maxSize 1024
+OAI/NumberTheory/Transcendence/Exponential/Lift/Issue.lean:21: [set_option] set_option synthInstance.maxSize 1024
+OAI/NumberTheory/Transcendence/Exponential/Lift/Letters.lean:26: [set_option] set_option synthInstance.maxSize 1024
+OAI/NumberTheory/Transcendence/Exponential/Lift/Raw.lean:23: [set_option] set_option synthInstance.maxSize 1024
+OAI/NumberTheory/Transcendence/Exponential/Lift/Save.lean:24: [set_option] set_option synthInstance.maxSize 1024
+OAI/NumberTheory/Transcendence/Exponential/Lift/Sense.lean:27: [set_option] set_option synthInstance.maxSize 1024
+OAI/NumberTheory/Transcendence/Exponential/Lift/Signals.lean:28: [set_option] set_option synthInstance.maxSize 1024
+OAI/NumberTheory/Transcendence/Exponential/Lift/Tile.lean:34: [set_option] set_option synthInstance.maxSize 1024
+OAI/NumberTheory/Transcendence/Exponential/Lift/Weyl.lean:37: [set_option] set_option synthInstance.maxSize 1024
+OAI/NumberTheory/Transcendence/Exponential/ME/Ramanujan.lean:105: [decide +kernel] norm_num [eisCoeff, show bernoulli 4 = -1 / 30 by decide +kernel]
+OAI/NumberTheory/Transcendence/Exponential/ME/Ramanujan.lean:110: [decide +kernel] norm_num [eisCoeff, show bernoulli 6 = 1 / 42 by decide +kernel]
+OAI/NumberTheory/Transcendence/Exponential/ME/Wronskian.lean:287: [decide +kernel] rw [show 12 = 4 * 3 from rfl, pow_mul, show S ^ 4 = 1 by decide +kernel, one_pow])
+OAI/NumberTheory/Transcendence/Exponential/ME/Wronskian.lean:289: [decide +kernel] rw [show 12 = 6 * 2 from rfl, pow_mul, show (S*T)^6 = 1 by decide +kernel, one_pow])
+OAI/NumberTheory/Transcendence/Exponential/Peak/Low.lean:215: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Exponential/Probe/Numeric.lean:484: [set_option] set_option exponentiation.threshold 100000000 in
+OAI/NumberTheory/Transcendence/Exponential/RR/KProof.lean:106: [set_option] set_option maxHeartbeats 1000000 in
+OAI/NumberTheory/Transcendence/Exponential/Transport/ApproxRow.lean:206: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Exponential/Transport/LoopEdges.lean:172: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Exponential/Transport/LoopWire.lean:229: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Exponential/Transport/RelayData.lean:24: [set_option] set_option synthInstance.maxSize 1024
+OAI/NumberTheory/Transcendence/Exponential/Transport/RelayForge.lean:27: [set_option] set_option synthInstance.maxSize 1024
+OAI/NumberTheory/Transcendence/Exponential/Transport/RelayTransfer.lean:33: [set_option] set_option synthInstance.maxSize 1024
+OAI/NumberTheory/Transcendence/Geo/Affine/Neck.lean:57: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/An/AffineBundle.lean:29: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/An/GeomTest.lean:122: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/An/GeomTest.lean:158: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/An/Hadamard.lean:42: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/An/SFTPlots.lean:70: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/An/StalkQuot.lean:144: [set_option] set_option maxHeartbeats 800000 in
+OAI/NumberTheory/Transcendence/Geo/An/StalkQuot.lean:145: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/An/StalkQuot.lean:186: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Analytic/FormAverage.lean:41: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Analytic/FormAverage.lean:86: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Analytic/FormAverage.lean:128: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Analytic/FormAverage.lean:174: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Analytic/FormChart.lean:377: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Analytic/FormFun.lean:258: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Analytic/FormFun.lean:264: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Analytic/FormFun.lean:270: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Analytic/FormFun.lean:276: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Analytic/FormFun.lean:285: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/DiagonalClass.lean:122: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/DiagonalClass.lean:134: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/Kunneth.lean:159: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/RelPath.lean:115: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/SubTriple.lean:29: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/SubTriple.lean:52: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/SubTriple.lean:59: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/SubTriple.lean:66: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/SupportAPI.lean:45: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/SupportAPI.lean:51: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/SupportAPI.lean:73: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/SupportAPI.lean:184: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/Trace.lean:131: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Betti/Transfer.lean:76: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/Transfer.lean:84: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/Transfer.lean:105: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/Transfer.lean:109: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/Transfer.lean:143: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZoneNormal.lean:70: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZoneNormal.lean:76: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZoneNormal.lean:86: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZoneNormal.lean:126: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZonePurity.lean:74: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZonePurity.lean:75: [set_option] set_option backward.defeqAttrib.useBackward true in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZonePurity.lean:76: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZonePurity.lean:94: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZonePurity.lean:95: [set_option] set_option backward.defeqAttrib.useBackward true in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZonePurity.lean:96: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZonePurity.lean:164: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZonePurity.lean:165: [set_option] set_option backward.defeqAttrib.useBackward true in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZonePurity.lean:166: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZonePurity.lean:196: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZonePurity.lean:197: [set_option] set_option backward.defeqAttrib.useBackward true in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZonePurity.lean:198: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZonePurity.lean:266: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZonePurity.lean:267: [set_option] set_option backward.defeqAttrib.useBackward true in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZonePurity.lean:268: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZonePurity.lean:327: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZonePurity.lean:328: [set_option] set_option backward.defeqAttrib.useBackward true in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZonePurity.lean:329: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZoneStd.lean:178: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZoneSupport.lean:25: [set_option] set_option maxHeartbeats 600000 in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZoneSupport.lean:114: [set_option] set_option maxHeartbeats 600000 in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZoneTrace.lean:275: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZoneTrace.lean:276: [set_option] set_option backward.defeqAttrib.useBackward true in
+OAI/NumberTheory/Transcendence/Geo/Betti/ZoneTrace.lean:277: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Blowup/Projection.lean:196: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Cx/AW.lean:301: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Cx/BackTower.lean:135: [macro] scoped macro "" : tactic =>
+OAI/NumberTheory/Transcendence/Geo/Cx/Telescope.lean:128: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Cx/Telescope.lean:214: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Cx/Tower.lean:144: [macro] scoped macro "" : tactic =>
+OAI/NumberTheory/Transcendence/Geo/Cycle/EtCompare.lean:301: [set_option] set_option maxHeartbeats 1000000 in
+OAI/NumberTheory/Transcendence/Geo/Cycle/Support.lean:73: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Cycle/Support.lean:78: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Cycle/Support.lean:93: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Cycle/Support.lean:99: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Cycle/Support.lean:105: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Deligne/MixedLog.lean:174: [set_option] set_option maxHeartbeats 850000 in
+OAI/NumberTheory/Transcendence/Geo/Deligne/Ratio.lean:57: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Gauge/Coords.lean:172: [set_option] set_option maxRecDepth 2000 in
+OAI/NumberTheory/Transcendence/Geo/Gauge/Coords.lean:193: [set_option] set_option maxRecDepth 2000 in
+OAI/NumberTheory/Transcendence/Geo/Gauge/Coords.lean:202: [set_option] set_option maxRecDepth 2000 in
+OAI/NumberTheory/Transcendence/Geo/Ideal/AffineSpace.lean:36: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Kahler/PolarProof.lean:46: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Katz/CoeffJet.lean:19: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Geo/Katz/Fiber.lean:76: [set_option] set_option maxHeartbeats 800000 in
+OAI/NumberTheory/Transcendence/Geo/Limit/Formal.lean:104: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Limit/Formal.lean:112: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Limit/Local.lean:256: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Limit/Local.lean:304: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Limit/Local.lean:410: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Limit/Local.lean:426: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Limit/Local.lean:448: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Log/Hollow.lean:377: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Log/Hollow.lean:382: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Log/ResidueSpec.lean:48: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Log/ResidueSpec.lean:55: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Log/Symbol.lean:64: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/ModSh/BC.lean:265: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/ModSh/Exterior.lean:213: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/PD/ProbeAPI.lean:27: [set_option] set_option maxHeartbeats 800000 in
+OAI/NumberTheory/Transcendence/Geo/PD/ProbeClass.lean:44: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/PD/ProbeClass.lean:66: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/PD/ProbeClass.lean:226: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/PD/ThomAPI.lean:74: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/PD/ThomAPI.lean:84: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/PD/TopPair.lean:104: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Point/ACRange.lean:19: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Point/AChart.lean:123: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Point/Coprod.lean:30: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Point/Countable.lean:66: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Point/Countable.lean:107: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Point/ExtGeom.lean:45: [set_option] set_option maxHeartbeats 800000 in
+OAI/NumberTheory/Transcendence/Geo/Point/LocalFamily.lean:222: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Point/LocalFamily.lean:229: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Point/LocalFamily.lean:249: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Point/LocalFamily.lean:267: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Point/LocalYoneda.lean:79: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Point/Model.lean:69: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Point/Model.lean:79: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Point/Power.lean:41: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Point/ProdProperty.lean:38: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Point/SFT.lean:32: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Point/SFT.lean:37: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Point/SFT.lean:42: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Point/SFT.lean:49: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Point/SFT.lean:53: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Point/SFT.lean:57: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Proj/Projective.lean:67: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Proj/RelMat.lean:188: [set_option] set_option maxHeartbeats 800000 in
+OAI/NumberTheory/Transcendence/Geo/Proj/Separates.lean:85: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Proj/VeryAmple.lean:146: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Proj/VeryAmple.lean:192: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/QC/Cech.lean:254: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/QC/PSpaceProof.lean:187: [set_option] set_option maxHeartbeats 600000 in
+OAI/NumberTheory/Transcendence/Geo/RET/Spread.lean:23: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/RET/Spread.lean:145: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/SA/BettiChain.lean:19: [macro] scoped macro "" Fs:ident+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/BettiChain.lean:24: [macro] local macro "" F:term:max ppSpace A:term:max "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/BettiChain.lean:338: [macro] local macro "" C:ident ppSpace X:ident ppSpace K:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/BettiCochain.lean:25: [macro] scoped macro "" Xs:ident+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/BettiCochain.lean:78: [macro] local macro "" Xs:ident+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/BettiCochain.lean:134: [macro] local macro "" Xs:ident+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/BettiCochain.lean:199: [macro] scoped macro "" Bs:ident+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/BettiCochain.lean:203: [macro] scoped macro "" Ks:ident+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/BettiCochain.lean:335: [macro] scoped macro "" C:ident Fs:(ppSpace ident)+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/BettiCochain.lean:338: [macro] scoped macro "" Bs:ident+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/BettiCochain.lean:382: [macro] scoped macro "" C:term:max ppSpace F:term:max Xs:(ppSpace ident)+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/BettiCompute.lean:27: [macro] local macro "" K:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/BettiCompute.lean:30: [macro] local macro "" B:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/BettiCompute.lean:37: [macro] scoped macro "" C:term:max ppSpace F:term:max As:(ppSpace ident)+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/BettiCompute.lean:44: [macro] local macro "" F:ident ppSpace A:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/BettiCross.lean:41: [macro] local macro "" R:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/BettiData.lean:95: [macro] scoped macro "" C:term:max ppSpace F:term:max As:(ppSpace ident)+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/BettiPull.lean:98: [macro] scoped macro "" R:ident ppSpace s:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/BettiRel.lean:36: [macro] local macro "" Xs:ident+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/Defs.lean:19: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Geo/SA/EffBaseDefs.lean:25: [macro] scoped macro "" R:term:max ss:(ppSpace ident)+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/EffBasic.lean:357: [elab] elab &"" opts:effOpts : tactic =>
+OAI/NumberTheory/Transcendence/Geo/SA/EffBasic.lean:377: [elab] elab &"" t:term : tactic => holeTactic fun hole => do
+OAI/NumberTheory/Transcendence/Geo/SA/EffBasic.lean:778: [macro] scoped macro "" t:term "" : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/EffBasic.lean:793: [elab] elab &"" h:(effLoc)? : tactic =>
+OAI/NumberTheory/Transcendence/Geo/SA/EffDeriv.lean:66: [macro] local macro "" K:ident X:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/EffDeriv.lean:70: [macro] local macro "" K:ident X:ident Y:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/EffMapDefs.lean:22: [macro] scoped macro "" Xs:ident+ "" t:term : term => do
+OAI/NumberTheory/Transcendence/Geo/SA/EffMapDefs.lean:27: [macro] scoped macro "" Xs:ident+ "" t:term : term => do
+OAI/NumberTheory/Transcendence/Geo/SA/EffMapDefs.lean:33: [macro] scoped macro "" Xs:ident+ "" t:term : term => do
+OAI/NumberTheory/Transcendence/Geo/SA/EffMapDefs.lean:40: [macro] scoped macro "" fs:ident+ "" ty:term "" t:term : term => do
+OAI/NumberTheory/Transcendence/Geo/SA/EffPath.lean:17: [macro] local macro "" X:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/EffSpace.lean:467: [macro] macro &"" opts:effOpts : tactic =>
+OAI/NumberTheory/Transcendence/Geo/SA/FrameCell.lean:36: [macro] scoped macro "" C:ident ppSpace K:ident ppSpace X:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/FrameCell.lean:132: [macro] local macro "" X:term:max ppSpace c:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/FrameOps.lean:60: [macro] scoped macro "" Fs:ident+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/FrameOps.lean:64: [macro] scoped macro "" Fs:ident+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/Geo/SA/Tactic.lean:34: [initialize] initialize
+OAI/NumberTheory/Transcendence/Geo/SA/Tactic.lean:140: [initialize] initialize ruleExt : SimpleScopedEnvExtension Entry RuleDB ←
+OAI/NumberTheory/Transcendence/Geo/SA/Tactic.lean:187: [syntax] syntax (name := «sadef») "" (&"")? (&"")? (ppSpace prio)? : attr
+OAI/NumberTheory/Transcendence/Geo/SA/Tactic.lean:189: [initialize] initialize
+OAI/NumberTheory/Transcendence/Geo/SA/Tactic.lean:419: [elab] elab "" : tactic =>
+OAI/NumberTheory/Transcendence/Geo/Scheme/FP.lean:36: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Scheme/FP.lean:41: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Scheme/FiniteFlat.lean:52: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Scheme/FiniteFlat.lean:75: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Scheme/Normalize.lean:215: [set_option] set_option maxHeartbeats 800000 in
+OAI/NumberTheory/Transcendence/Geo/Simplicial/EZ.lean:123: [opaque] opaque ezAwF : HomotopyF (awF ≫ ezF) (𝟙 _) :=
+OAI/NumberTheory/Transcendence/Geo/Simplicial/EZ.lean:293: [opaque] opaque awEzF : HomotopyF (ezF ≫ awF) (𝟙 _) :=
+OAI/NumberTheory/Transcendence/Geo/Simplicial/Normalization.lean:77: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Simplicial/Quillen.lean:86: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Simplicial/Quillen.lean:126: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Smooth/A1.lean:42: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Smooth/Basic.lean:55: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Smooth/Basic.lean:377: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Smooth/Basic.lean:400: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Smooth/Basic.lean:409: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Smooth/Dimension.lean:154: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Smooth/Dimension.lean:172: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Smooth/DimensionSmooth.lean:89: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Smooth/NilLift.lean:369: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Spread/UnifAGp.lean:35: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Topos/AbStep.lean:621: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Topos/AbStep.lean:632: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Geo/Topos/Continuity.lean:345: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Geo/Topos/SemiPairing.lean:83: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/GeometricPeriods/HodgeVariation/UniformGenerators.lean:73: [set_option] set_option maxHeartbeats 300000 in
+OAI/NumberTheory/Transcendence/Groups/Affine/CartierReduced.lean:31: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Groups/Affine/CartierReduced.lean:44: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Groups/Affine/CartierReduced.lean:55: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Groups/Motion/Basic.lean:81: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/IteratedPeriods/BlockChart.lean:130: [set_option] set_option maxHeartbeats 1000000 in
+OAI/NumberTheory/Transcendence/IteratedPeriods/GaussManinFiltration.lean:64: [set_option] set_option maxHeartbeats 150000 in
+OAI/NumberTheory/Transcendence/IteratedPeriods/Graphs.lean:14: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/IteratedPeriods/JointDifferentials.lean:18: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Lefschetz/Antipode.lean:146: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Lefschetz/Antipode.lean:159: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/Lefschetz/IntegralBasis.lean:32: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Lefschetz/IntegralBasis.lean:38: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Lefschetz/IntegralBasis.lean:45: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/AV/CoverageFpqc.lean:55: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MixedTate/AV/Dual.lean:66: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/AV/Dual.lean:127: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/AV/LocalTorsor.lean:116: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/AV/Product.lean:63: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/AV/Product.lean:66: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/AV/XMatchProof.lean:43: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MixedTate/AV/XMatchProof.lean:44: [set_option] set_option backward.defeqAttrib.useBackward true in
+OAI/NumberTheory/Transcendence/MixedTate/AV/XMatchProof.lean:45: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Andre/Abelians.lean:110: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Andre/NSegre.lean:54: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MixedTate/Andre/NSegre.lean:83: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MixedTate/Andre/NSegrePol.lean:76: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Andre/Scan.lean:30: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Cell/Colimit.lean:42: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/DA/Monoidal.lean:48: [set_option] set_option quotPrecheck false in
+OAI/NumberTheory/Transcendence/MixedTate/DA/System.lean:37: [set_option] set_option quotPrecheck false in
+OAI/NumberTheory/Transcendence/MixedTate/EDS/Flow.lean:73: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Elliptic/EllipticAlgebra.lean:355: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Elliptic/Independence.lean:38: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Elliptic/Total.lean:214: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Elliptic/Total.lean:284: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Elliptic/Total.lean:293: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Elliptic/Total.lean:305: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Elliptic/Upper.lean:204: [decide +kernel] norm_num [show bernoulli 6 = 1/42 by decide +kernel] at h
+OAI/NumberTheory/Transcendence/MixedTate/Elliptic/Volume.lean:202: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Elliptic/Volume.lean:210: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Elliptic/Volume.lean:215: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Elliptic/WeierstrassBridge.lean:36: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Joint/KummerBasic.lean:269: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/KTheory/BorelInterpolation.lean:23: [set_option] set_option backward.isDefEq.respectTransparency false
+OAI/NumberTheory/Transcendence/MixedTate/KTheory/BorelPartition.lean:47: [set_option] set_option backward.isDefEq.respectTransparency false
+OAI/NumberTheory/Transcendence/MixedTate/KTheory/ConstructionHorizontal.lean:202: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MixedTate/KTheory/ConstructionHorizontal.lean:203: [set_option] set_option backward.defeqAttrib.useBackward true in
+OAI/NumberTheory/Transcendence/MixedTate/KTheory/ConstructionHorizontal.lean:204: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/KTheory/ConstructionRaw.lean:553: [opaque] opaque interimChoice : {W : PChain // W = raw.select.reduce} := ⟨_, rfl⟩
+OAI/NumberTheory/Transcendence/MixedTate/KTheory/ConstructionRaw.lean:563: [opaque] opaque interimProj :
+OAI/NumberTheory/Transcendence/MixedTate/KTheory/RingsLocalization.lean:290: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/KTheory/RingsLocalization.lean:435: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/KTheory/RingsPresented.lean:97: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/KTheory/RingsPresented.lean:303: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/LoopD/Scales.lean:17: [set_option] set_option maxHeartbeats 2000000 in
+OAI/NumberTheory/Transcendence/MixedTate/LoopD/Scales.lean:33: [set_option] set_option maxHeartbeats 4000000 in
+OAI/NumberTheory/Transcendence/MixedTate/MT/Base.lean:60: [set_option] set_option maxHeartbeats 800000 in
+OAI/NumberTheory/Transcendence/MixedTate/MT/Stable.lean:252: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/MT/Stable.lean:315: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/MT/TailTri.lean:62: [set_option] set_option backward.isDefEq.respectTransparency false
+OAI/NumberTheory/Transcendence/MixedTate/Modular/Calibration.lean:213: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Modular/ComplexKernel.lean:120: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MixedTate/Modular/ComplexKernel.lean:261: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MixedTate/Modular/Detection.lean:174: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Modular/Integral.lean:429: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Modular/SegreDiagonal.lean:583: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Modular/SegreDiagonal.lean:673: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Modular/SegreLocus.lean:330: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Modular/SegreLocus.lean:355: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Modular/SegreLocus.lean:409: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MixedTate/Modular/SegreLocus.lean:524: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Modular/SegreLocus.lean:535: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Modular/SegrePlane.lean:239: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Modular/SegrePlane.lean:610: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Modular/SegreTiles.lean:306: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Modular/VolumeTrace.lean:67: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Nori/Component.lean:39: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Nori/Mark.lean:134: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Nori/NGProof.lean:96: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Nori/TriSystem.lean:153: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Obstruction/EngineBook.lean:163: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Obstruction/EngineBook.lean:176: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Obstruction/EngineBook.lean:198: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Tri/Cochain.lean:46: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Tri/Cochain.lean:328: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Tri/Cochain.lean:340: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Tri/Cochain.lean:344: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Tri/Cochain.lean:352: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Tri/Cochain.lean:357: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Tri/Cochain.lean:375: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MixedTate/Tri/Cochain.lean:379: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/Aut/BridgeProof.lean:45: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/Aut/Fourier.lean:22: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Aut/GAd.lean:20: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Aut/GDecomp.lean:12: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Aut/GDecomp.lean:218: [set_option] set_option maxHeartbeats 1200000 in
+OAI/NumberTheory/Transcendence/Modularity/Aut/GFinite.lean:23: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Aut/GLocal.lean:27: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Aut/GReduction.lean:19: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Aut/GRestricted.lean:21: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Aut/GSplit.lean:10: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Aut/GUnits.lean:18: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/CM/Characteristic.lean:189: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/Classicality/DetectionBase.lean:232: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/Classicality/DetectionFreedom.lean:34: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/Classicality/Extraction.lean:22: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/Def/SelmerConstraint.lean:308: [set_option] set_option maxHeartbeats 1200000 in
+OAI/NumberTheory/Transcendence/Modularity/Def/SieveHeart.lean:77: [decide +kernel] decide +kernel
+OAI/NumberTheory/Transcendence/Modularity/Def/SieveHeart.lean:86: [decide +kernel] decide +kernel
+OAI/NumberTheory/Transcendence/Modularity/Def/SieveHeart.lean:93: [decide +kernel] decide +kernel
+OAI/NumberTheory/Transcendence/Modularity/Def/SieveHeart.lean:109: [decide +kernel] decide +kernel
+OAI/NumberTheory/Transcendence/Modularity/Def/SieveHeart.lean:128: [decide +kernel] decide +kernel
+OAI/NumberTheory/Transcendence/Modularity/Def/SieveHeart.lean:198: [decide +kernel] decide +kernel
+OAI/NumberTheory/Transcendence/Modularity/Def/SieveInvolutions.lean:48: [decide +kernel] · decide +kernel
+OAI/NumberTheory/Transcendence/Modularity/Def/SieveInvolutions.lean:49: [decide +kernel] · decide +kernel
+OAI/NumberTheory/Transcendence/Modularity/Def/SieveInvolutions.lean:51: [decide +kernel] · decide +kernel
+OAI/NumberTheory/Transcendence/Modularity/Def/SieveSigned.lean:198: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/Def/SieveSigned.lean:204: [decide +kernel] decide +kernel
+OAI/NumberTheory/Transcendence/Modularity/Def/SieveSigned.lean:206: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/Def/SieveSigned.lean:219: [decide +kernel] decide +kernel
+OAI/NumberTheory/Transcendence/Modularity/Def/SieveSigned.lean:266: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/Def/SieveSigned.lean:272: [decide +kernel] decide +kernel
+OAI/NumberTheory/Transcendence/Modularity/Def/SieveSigned.lean:274: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/Def/SieveSigned.lean:287: [decide +kernel] decide +kernel
+OAI/NumberTheory/Transcendence/Modularity/Def/SieveSigned.lean:291: [decide +kernel] decide +kernel
+OAI/NumberTheory/Transcendence/Modularity/EC/Galois.lean:27: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/EC/Hom.lean:360: [set_option] set_option maxHeartbeats 800000 in
+OAI/NumberTheory/Transcendence/Modularity/EC/Hom.lean:371: [set_option] set_option maxHeartbeats 800000 in
+OAI/NumberTheory/Transcendence/Modularity/EC/Hom.lean:416: [set_option] set_option maxHeartbeats 800000 in
+OAI/NumberTheory/Transcendence/Modularity/EC/Iso.lean:259: [set_option] set_option maxHeartbeats 600000 in
+OAI/NumberTheory/Transcendence/Modularity/EC/LiftNil.lean:276: [set_option] set_option maxHeartbeats 700000 in
+OAI/NumberTheory/Transcendence/Modularity/EC/MapFiber.lean:338: [set_option] set_option maxHeartbeats 700000 in
+OAI/NumberTheory/Transcendence/Modularity/EC/Scheme.lean:191: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/EC/Scheme.lean:235: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/EC/Scheme.lean:269: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/Galois/UnitParam.lean:113: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/LLC/BBranch.lean:70: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/LLC/BLabel.lean:95: [opaque] opaque pickLabel (q : Nat.Primes) (m : Lvl) :
+OAI/NumberTheory/Transcendence/Modularity/LLC/BOL.lean:12: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/LLC/CMoves.lean:84: [opaque] opaque witness : {F : Family // Laws F ∧ (Moves → Full F)} :=
+OAI/NumberTheory/Transcendence/Modularity/LLC/DOrdinary.lean:10: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/LLC/DSpec.lean:214: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/LLC/ModelCore.lean:213: [opaque] opaque witness : {D : Family // FamilyLaws D ∧ (Model → ∀ m, Full (D.stage m))} :=
+OAI/NumberTheory/Transcendence/Modularity/LLC/ModelRigid.lean:384: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/LLC/ModelRigid.lean:506: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/LLC/ModelVolDVR.lean:368: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/LLC/ModelVolDVR.lean:444: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/LLC/ModelVolDVR.lean:462: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/Multiplier/Adelize.lean:446: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/Pat/Applications.lean:17: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Pat/Counts.lean:16: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Pat/Detection.lean:16: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Pat/Global.lean:18: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Pat/Output.lean:15: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Pat/Paired.lean:13: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Pat/Panel.lean:23: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Pat/Probes.lean:21: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Pat/PulseEcho.lean:17: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Pat/PulseFade.lean:23: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Pat/PulseFrame.lean:25: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Pat/PulseNormalize.lean:14: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Pat/PulseRate.lean:22: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Pat/PulseRecord.lean:16: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Pat/PulseSound.lean:19: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Pat/PulseSpectrum.lean:21: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Pat/PulseSpot.lean:10: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Pat/Trace.lean:17: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Pat/TraceDesc.lean:16: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Modularity/Seed/Splice.lean:391: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/Switch/DescentNumbers.lean:87: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/Switch/DescentNumbers.lean:96: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Modularity/Switch/Exception.lean:322: [decide +kernel] · refine formula 25 200 400 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+OAI/NumberTheory/Transcendence/Modularity/Switch/Exception.lean:326: [decide +kernel] · refine formula (-7) (-32) 256 (by decide +kernel) (by decide +kernel) (by decide +kernel)
+OAI/NumberTheory/Transcendence/Modularity/Switch/Exception.lean:330: [decide +kernel] · refine formula 25 (-1800) (-50800) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+OAI/NumberTheory/Transcendence/Modularity/Switch/Exception.lean:334: [decide +kernel] · refine formula (-7) 368 (-1984) (by decide +kernel) (by decide +kernel) (by decide +kernel)
+OAI/NumberTheory/Transcendence/Modularity/Switch/Intersection.lean:408: [decide +kernel] rcases h with rfl|rfl <;> decide +kernel
+OAI/NumberTheory/Transcendence/Modularity/Switch/Intersection.lean:419: [decide +kernel] rcases h with (rfl|rfl|rfl|rfl)|rfl|rfl <;> decide +kernel
+OAI/NumberTheory/Transcendence/Modularity/Switch/Intersection.lean:434: [decide +kernel] decide +kernel
+OAI/NumberTheory/Transcendence/MumfordTate/A/AnchorAlgo.lean:26: [macro] scoped macro "" X:ident ppSpace i:ident ppSpace n:ident ppSpace f:ident ""
+OAI/NumberTheory/Transcendence/MumfordTate/A/AnchorSearch.lean:109: [macro] scoped macro "" pp:ident ppSpace K:ident ppSpace n:ident ppSpace X:ident ""
+OAI/NumberTheory/Transcendence/MumfordTate/A/AnchorUnram.lean:34: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/A/CellAPI.lean:109: [macro] local macro "" R:ident ppSpace S:ident ppSpace A:ident ppSpace B:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/A/CellBasicEff.lean:97: [macro] scoped macro "" J:term:max As:(ppSpace ident)+ "" t:term : term => do
+OAI/NumberTheory/Transcendence/MumfordTate/A/CellBasicEff.lean:145: [macro] local macro "" R:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/A/CellBasicEff.lean:187: [macro] local macro "" J:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/A/CellEnumProof.lean:103: [macro] local macro "" A:ident ppSpace B:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/A/CellMore.lean:181: [macro] scoped macro "" R:term:max As:(ppSpace ident)+ "" t:term : term => do
+OAI/NumberTheory/Transcendence/MumfordTate/A/CellMore.lean:186: [macro] scoped macro "" J:term:max ppSpace R:term:max As:(ppSpace ident)+ "" t:term :
+OAI/NumberTheory/Transcendence/MumfordTate/A/CellPostEff.lean:83: [macro] local macro "" R:ident ppSpace S:ident ppSpace φ:ident ppSpace v:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/A/CodecCell.lean:19: [macro] scoped macro "" R:ident ppSpace cf:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/A/CodecCell.lean:84: [macro] scoped macro "" R:ident ppSpace A:ident ppSpace l:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/A/CodecCell.lean:195: [macro] scoped macro "" K:ident ppSpace cf:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/A/CodecRead.lean:57: [macro] local macro "" K:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/A/CodecWrite.lean:92: [set_option] set_option maxHeartbeats 600000 in
+OAI/NumberTheory/Transcendence/MumfordTate/A/FiniteAdelic.lean:31: [macro] scoped macro "" n:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/A/FiniteAdelic.lean:97: [macro] scoped macro "" X:ident ppSpace i:ident ppSpace n:ident ppSpace b:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/A/FrameEff.lean:29: [macro] local macro "" X:ident ppSpace s:ident ppSpace i:ident ppSpace n:ident ""
+OAI/NumberTheory/Transcendence/MumfordTate/A/FreeAbAPI.lean:24: [macro] local macro "" xs:ident+ "" t:term : term => do
+OAI/NumberTheory/Transcendence/MumfordTate/A/IntegralEff.lean:18: [macro] local macro "" R:ident ppSpace s:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/A/PIProof.lean:22: [macro] local macro "" ι:ident ppSpace x:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/A/PeriodLocus.lean:20: [macro] scoped macro "" n:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/A/PeriodLocus.lean:24: [macro] scoped macro "" K:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/A/PeriodLocus.lean:120: [macro] scoped macro "" K:ident ppSpace n:ident ppSpace X:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/A/Relations.lean:53: [set_option] set_option synthInstance.maxSize 1000
+OAI/NumberTheory/Transcendence/MumfordTate/A/RelationsProof.lean:30: [set_option] set_option synthInstance.maxSize 1000
+OAI/NumberTheory/Transcendence/MumfordTate/A/RoundAlgorithm.lean:26: [macro] local macro "" n:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/A/RoundAlgorithm.lean:29: [macro] local macro "" n:ident ppSpace X:ident ppSpace ρ:ident ppSpace e:ident ppSpace W:ident
+OAI/NumberTheory/Transcendence/MumfordTate/B/PacketFrame.lean:55: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/CForms/DetectorCube.lean:88: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/CForms/DetectorPulse.lean:72: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/CForms/DetectorReduction.lean:46: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/E/Effective.lean:27: [macro] local macro "" n:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/E/TensorOracle.lean:77: [set_option] set_option synthInstance.maxSize 512
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/AffineAPI.lean:77: [macro] local macro "" R:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/AffineAPI.lean:148: [macro] local macro "" R:ident ppSpace S:ident ppSpace φ:ident ppSpace v:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/AffineAPI.lean:268: [macro] local macro "" X:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/AtlasProof.lean:145: [macro] local macro "" R:ident X:ident a:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/Binders.lean:22: [macro] scoped macro "" Rs:ident+ "" t:term : term => do
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/Binders.lean:28: [macro] scoped macro "" Ks:ident+ "" t:term : term => do
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/Binders.lean:33: [macro] scoped macro "" ιs:ident+ "" t:term : term => do
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/Binders.lean:38: [macro] scoped macro "" R:term:max Xs:(ppSpace ident)+ "" t:term : term => do
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/Binders.lean:44: [macro] scoped macro "" Js:ident+ "" t:term : term => do
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/Binders.lean:51: [macro] scoped macro "" J:term:max ppSpace R:term:max Fs:(ppSpace ident)+ "" t:term : term => do
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/Category.lean:89: [macro] local macro "" J:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/Category.lean:147: [macro] local macro "" J:ident C:ident F:ident G:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/CoordTest.lean:46: [macro] local macro "" A:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/DiagramAPI.lean:26: [macro] local macro "" J:ident ppSpace R:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/DiagramAPI.lean:157: [macro] local macro "" J:ident ppSpace R:ident ppSpace S:ident ppSpace
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/Glue.lean:195: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/LineAPI.lean:31: [macro] local macro "" ι:ident ppSpace A:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/Lower.lean:46: [macro] local macro "" α:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/NcfAPI.lean:28: [macro] scoped macro "" J:term:max ppSpace ι:term:max ppSpace R:term:max ppSpace C:ident
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/NcfAPI.lean:32: [macro] local macro "" R:ident ppSpace L:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/NcfAPI.lean:36: [macro] local macro "" ι:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/NcfAPI.lean:41: [macro] local macro "" J:ident ppSpace ι:ident ppSpace R:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/NcfSearch.lean:25: [macro] scoped macro "" i:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/Poly.lean:23: [macro] scoped macro "" R:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/Poly.lean:26: [macro] scoped macro "" R:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/Poly.lean:29: [macro] scoped macro "" i:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/Poly.lean:32: [macro] scoped macro "" i:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/RegAPI.lean:125: [macro] local macro "" X:ident ppSpace U:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/SchemeAPI.lean:41: [macro] local macro "" Rs:ident+ "" t:term : term => do
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/SchemeProof.lean:94: [set_option] set_option synthInstance.maxSize 1000
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/Symbolic.lean:90: [macro] local macro "" R:ident A:ident r:ident G:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/Symbolic.lean:95: [macro] scoped macro "" R:ident A:ident r:ident G:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/Symbolic.lean:100: [macro] scoped macro "" G:term:max ppSpace H:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/Symbolic.lean:400: [macro] macro &"" q:term : tactic =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/SymbolicFinite.lean:12: [macro] local macro "" i:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/SymbolicRoot.lean:38: [macro] scoped macro "" R:term:max ppSpace A:ident r:ident G:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/SymbolicRoot.lean:42: [macro] scoped macro "" R:term:max ppSpace A:ident r:ident G:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/SymbolicRoot.lean:201: [elab] elab &"" : tactic =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/SymbolicRoot.lean:209: [macro] macro &"" : tactic =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/SymbolsAP.lean:42: [macro] scoped macro "" R:ident S:ident f:ident v:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/SymbolsPt.lean:47: [macro] scoped macro "" D:ident A:ident d:ident G:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/SymbolsPt.lean:51: [macro] scoped macro "" R:term:max ppSpace X:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/SymbolsPt.lean:54: [macro] local macro "" R:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/SymbolsReg.lean:45: [macro] scoped macro "" R:term:max ppSpace X:term:max ppSpace
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/SymbolsTest.lean:24: [elab] elab &"" t:tactic : tactic => focus do
+OAI/NumberTheory/Transcendence/MumfordTate/EffAG/SymbolsTest.lean:52: [macro] scoped macro "" R:term:max ppSpace X:term:max ppSpace
+OAI/NumberTheory/Transcendence/MumfordTate/EffDR/Embeds.lean:23: [macro] scoped macro "" Ks:ident+ "" t:term : term => do
+OAI/NumberTheory/Transcendence/MumfordTate/EffDR/EvalEff.lean:61: [macro] local macro "" I:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffDR/EvalEff.lean:64: [macro] local macro "" I:ident ppSpace k:ident ppSpace F:ident ppSpace i:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffDR/EvalEff.lean:174: [macro] local macro "" I:ident ppSpace k:ident ppSpace l:ident
+OAI/NumberTheory/Transcendence/MumfordTate/EffDR/FrameEff.lean:47: [macro] scoped macro "" I:term:max ppSpace F:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffDR/IntegrationEff.lean:33: [macro] local macro "" K:ident ppSpace X:ident ppSpace σ:ident ppSpace n:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffDR/NForms.lean:49: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MumfordTate/EffDR/NForms.lean:81: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MumfordTate/EffDR/NForms.lean:108: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MumfordTate/EffDR/NForms.lean:155: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MumfordTate/EffDR/NFormsEff.lean:26: [macro] local macro "" R:ident ppSpace X:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/EffDR/PaidStep.lean:83: [set_option] set_option maxHeartbeats 1200000 in
+OAI/NumberTheory/Transcendence/MumfordTate/EffDR/PaidStep.lean:106: [set_option] set_option maxHeartbeats 1000000 in
+OAI/NumberTheory/Transcendence/MumfordTate/EffDR/PeriodFormula.lean:143: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/EffDR/PeriodStep.lean:55: [macro] local macro "" K:ident ppSpace σ:ident ppSpace n:ident ppSpace A:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/F/IntegralSlope.lean:719: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/G/Core.lean:93: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MumfordTate/G/Core.lean:167: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MumfordTate/G/Literal.lean:68: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/G/Torsor.lean:81: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/H/AJCycleLemmas.lean:54: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/H/AJCycleLemmas.lean:92: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/H/AJCycleLemmas.lean:100: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/H/AJCycleLemmas.lean:146: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/H/AJCycleLemmas.lean:158: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/H/AJCycleLemmas.lean:230: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/H/AJGeomEtale.lean:52: [set_option] set_option maxHeartbeats 1600000 in
+OAI/NumberTheory/Transcendence/MumfordTate/H/CIBranches.lean:100: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MumfordTate/H/CIBranches.lean:101: [set_option] set_option backward.defeqAttrib.useBackward true in
+OAI/NumberTheory/Transcendence/MumfordTate/H/CIBranches.lean:102: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/H/CIBranches.lean:305: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MumfordTate/H/CIBranches.lean:306: [set_option] set_option backward.defeqAttrib.useBackward true in
+OAI/NumberTheory/Transcendence/MumfordTate/H/CIBranches.lean:307: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/H/CIMarking.lean:52: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/H/IVHSConn.lean:154: [set_option] set_option maxHeartbeats 1000000 in
+OAI/NumberTheory/Transcendence/MumfordTate/H/IVHSRoof.lean:282: [set_option] set_option maxHeartbeats 800000 in
+OAI/NumberTheory/Transcendence/MumfordTate/J/BoundaryProof.lean:78: [macro] local macro "" n:ident g:ident c:ident h:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/J/CoverAlgorithm.lean:149: [macro] local macro "" n:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/J/LWAssemble.lean:18: [macro] local macro "" w:ident g:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/J/LWAssemble.lean:66: [macro] local macro "" w:ident g:ident i:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/J/LayerSearch.lean:40: [macro] local macro "" w:ident n:ident g:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/J/LayerSearch.lean:96: [macro] local macro "" n:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/J/ResidualGeneration.lean:214: [macro] local macro "" n:ident "" body:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/J/ResidualGeneration.lean:217: [macro] local macro "" w:ident n:ident G:ident c:ident "" body:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/J/ResidualGeneration.lean:219: [macro] local macro "" w:ident n:ident G:ident c:ident a:ident b:ident "" body:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/J/Symbolic.lean:20: [macro] local macro "" w:ident n:ident r:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/J/Symbolic.lean:234: [macro] local macro "" w:ident x:ident y:ident g:ident f:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/J/TameSearch.lean:26: [macro] local macro "" n:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/JLift/PlusTarget.lean:127: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/JLift/UniformTube.lean:160: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/JLift/UniformTube.lean:184: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/JLift/UniformVRational.lean:131: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/K/AlgorithmDefs.lean:40: [set_option] set_option synthInstance.maxSize 1000 in
+OAI/NumberTheory/Transcendence/MumfordTate/K/ComputeLevels.lean:31: [macro] local macro "" n:ident X:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/K/ComputeRadical.lean:88: [macro] local macro "" n:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/K/External.lean:27: [set_option] set_option synthInstance.maxSize 1000
+OAI/NumberTheory/Transcendence/MumfordTate/K/LevelOracle.lean:51: [macro] local macro "" K:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/KZ/Algorithm.lean:25: [set_option] set_option synthInstance.maxSize 1000
+OAI/NumberTheory/Transcendence/MumfordTate/KZ/AlgorithmDefs.lean:106: [set_option] set_option synthInstance.maxSize 500 in
+OAI/NumberTheory/Transcendence/MumfordTate/KZ/CellData.lean:40: [set_option] set_option synthInstance.maxSize 1000
+OAI/NumberTheory/Transcendence/MumfordTate/KZ/Codec.lean:20: [set_option] set_option synthInstance.maxSize 1000
+OAI/NumberTheory/Transcendence/MumfordTate/KZ/CodecDefs.lean:19: [set_option] set_option synthInstance.maxSize 500 in
+OAI/NumberTheory/Transcendence/MumfordTate/KZ/Coverage.lean:69: [set_option] set_option synthInstance.maxSize 1000
+OAI/NumberTheory/Transcendence/MumfordTate/KZ/GammaAlgorithm.lean:32: [set_option] set_option synthInstance.maxSize 1000
+OAI/NumberTheory/Transcendence/MumfordTate/KZ/GammaAlgorithmDefs.lean:26: [set_option] set_option synthInstance.maxSize 500 in
+OAI/NumberTheory/Transcendence/MumfordTate/KZ/Read.lean:31: [set_option] set_option synthInstance.maxSize 1000
+OAI/NumberTheory/Transcendence/MumfordTate/KZ/SimplexData.lean:26: [set_option] set_option synthInstance.maxSize 1000
+OAI/NumberTheory/Transcendence/MumfordTate/L/WholeProof.lean:241: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MumfordTate/M/EffFrontCodec.lean:93: [macro] local macro "" n:ident k:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/M/EffSysOps.lean:44: [macro] scoped macro "" K:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/M/EffSysOps.lean:47: [macro] scoped macro "" ns:ident+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/M/FamCart.lean:176: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/M/FamCart.lean:183: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/M/MarkArchMarker.lean:65: [set_option] set_option maxHeartbeats 550000 in
+OAI/NumberTheory/Transcendence/MumfordTate/M/MarkGaussET.lean:90: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MumfordTate/M/MarkRescale.lean:106: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MumfordTate/M/MarkRescale.lean:120: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MumfordTate/M/MarkSurvivalProof.lean:129: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MumfordTate/M/MarkSurvivalProof.lean:130: [set_option] set_option backward.defeqAttrib.useBackward true in
+OAI/NumberTheory/Transcendence/MumfordTate/M/MarkSurvivalProof.lean:131: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/M/StageCell.lean:269: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/MEff/BeamEff.lean:22: [macro] local macro "" i:ident ppSpace G:ident ppSpace r:ident ppSpace b:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/MEff/CubeSpark.lean:45: [macro] local macro "" i:ident ppSpace D:ident ppSpace r:ident ppSpace S:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/MEff/CubeSpark.lean:137: [macro] local macro "" i:ident ppSpace C:ident ppSpace F:ident ppSpace D:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/MEff/FlagEff.lean:15: [macro] scoped macro "" xs:ident+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/MEff/FlagEff.lean:20: [macro] local macro "" xs:ident+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/MEff/GaugeEnum.lean:15: [macro] local macro "" K:ident ppSpace s:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/MEff/GaugeLaw.lean:19: [macro] local macro "" K:ident ppSpace s:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/MEff/PreparedEff.lean:88: [macro] local macro "" S:ident ppSpace u:ident ppSpace f:ident ppSpace t:ident
+OAI/NumberTheory/Transcendence/MumfordTate/MEff/PreparedSpec.lean:21: [macro] scoped macro "" S:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/MEff/ProbeData.lean:13: [macro] local macro "" xs:ident+ "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/MEff/ShellEff.lean:26: [macro] local macro "" X:ident ppSpace r:ident ppSpace S:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/MEff/StageSpec.lean:45: [macro] scoped macro "" S:ident "" t:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/Padic/Closed.lean:25: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/MumfordTate/Padic/Corroborate.lean:10: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/MumfordTate/Padic/Cr.lean:19: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/MumfordTate/Padic/CrClosed.lean:19: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/MumfordTate/Padic/CrDefs.lean:18: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/MumfordTate/Padic/Defs.lean:11: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/MumfordTate/Realization/ACCell.lean:86: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/Realization/EtTrans.lean:107: [set_option] set_option maxHeartbeats 1000000 in
+OAI/NumberTheory/Transcendence/MumfordTate/Refine/CubeOrigin.lean:82: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/Refine/Cubify.lean:90: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/Refine/EffCube.lean:23: [macro] local macro "" i:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/Refine/EffCube.lean:54: [macro] scoped macro "" i:ident "" b:term : term =>
+OAI/NumberTheory/Transcendence/MumfordTate/Refine/Rim.lean:31: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/Refine/Rim.lean:43: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/MumfordTate/Refine/SmoothCover.lean:40: [set_option] set_option backward.isDefEq.respectTransparency.types false in
+OAI/NumberTheory/Transcendence/MumfordTate/Spec/Exact.lean:37: [set_option] set_option maxHeartbeats 900000 in
+OAI/NumberTheory/Transcendence/MumfordTate/Spec/Exact.lean:120: [set_option] set_option maxHeartbeats 900000 in
+OAI/NumberTheory/Transcendence/MumfordTate/Spec/FHorizontal.lean:189: [set_option] set_option maxHeartbeats 1200000 in
+OAI/NumberTheory/Transcendence/PadicLogarithms/AffRep.lean:15: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/Horizontal.lean:26: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/Kummer.lean:26: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/LogData.lean:18: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/PolyRep.lean:23: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/Proof.lean:29: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/SplitDrop.lean:27: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/Torus/Certification.lean:19: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/Torus/Fourier.lean:29: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/Torus/Localization.lean:27: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/Torus/Moves.lean:19: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/TorusData.lean:19: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/Trial.lean:22: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PeriodBounds/CuspComparison/TensorPowers.lean:121: [set_option] set_option maxHeartbeats 400000 in
+OAI/NumberTheory/Transcendence/PeriodBounds/Entropy/Displacement.lean:23: [macro] scoped macro "" : tactic =>
+OAI/NumberTheory/Transcendence/PeriodBounds/Entropy/PermutationTrace.lean:123: [elab] scoped elab &"" : tactic => liftMetaTactic AdmissibleGate.PermTrace.solve
+OAI/NumberTheory/Transcendence/PeriodBounds/MarkedSystems/FormalFlags/AlgebraicLift.lean:35: [set_option] set_option maxHeartbeats 25000
+OAI/NumberTheory/Transcendence/PeriodBounds/MarkedSystems/FormalFlags/BranchRefinement.lean:33: [set_option] set_option maxHeartbeats 25000
+OAI/NumberTheory/Transcendence/PeriodBounds/MarkedSystems/FormalFlags/FlagTransport.lean:34: [set_option] set_option maxHeartbeats 30000
+OAI/NumberTheory/Transcendence/PeriodBounds/MarkedSystems/FormalFlags/FlagTransport.lean:267: [set_option] set_option maxHeartbeats 50000 in
+OAI/NumberTheory/Transcendence/PeriodBounds/MarkedSystems/FormalFlags/HodgeFlags.lean:27: [set_option] set_option maxHeartbeats 25000
+OAI/NumberTheory/Transcendence/PeriodBounds/MarkedSystems/FormalFlags/TaylorExpansion.lean:37: [set_option] set_option maxHeartbeats 30000
+OAI/NumberTheory/Transcendence/PeriodBounds/MarkedSystems/FormalFlags/TransportLaws.lean:22: [set_option] set_option maxHeartbeats 30000
+OAI/NumberTheory/Transcendence/PeriodBounds/MarkedSystems/FormalFlags/Transversality.lean:35: [set_option] set_option maxHeartbeats 30000
+OAI/NumberTheory/Transcendence/PeriodBounds/MetricCompletion/PermutationIdentities.lean:44: [elab] scoped elab &"" : tactic => liftMetaTactic1 fun m => m.withContext do
+OAI/NumberTheory/Transcendence/PeriodBounds/MetricCompletion/PermutationIdentities.lean:56: [macro] scoped macro &"" "" i:ident "" j:ident "" : tactic =>
+OAI/NumberTheory/Transcendence/PeriodBounds/MetricCompletion/PermutationIdentities.lean:59: [macro] scoped macro &"" j:ident : tactic =>
+OAI/NumberTheory/Transcendence/PeriodBounds/MetricCompletion/Proof/Realization.lean:215: [set_option] set_option synthInstance.maxSize 1000
+OAI/NumberTheory/Transcendence/PeriodBounds/PreimageBounds/EtaleSpread.lean:16: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/PeriodBounds/SurfaceEnergy/JetWidths/MeshEnergy.lean:125: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/PeriodBounds/SurfaceEnergy/JetWidths/MeshEnergy.lean:135: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/PeriodRelations/Adelic/GaussManin/Connection.lean:410: [set_option] set_option maxHeartbeats 800000 in
+OAI/NumberTheory/Transcendence/PeriodRelations/Adelic/GaussManin/DiscPeriods.lean:114: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/PeriodRelations/Adelic/GaussManin/DiscPeriods.lean:176: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/PeriodRelations/Adelic/GaussManin/Variation.lean:53: [set_option] set_option maxHeartbeats 800000 in
+OAI/NumberTheory/Transcendence/PeriodRelations/AlgebraicNumbers/Algorithms.lean:54: [macro] scoped macro "" L:ident "" A:term : term =>
+OAI/NumberTheory/Transcendence/PeriodRelations/AlgebraicNumbers/CommonField.lean:126: [macro] local macro "" L:ident K:ident "" A:term : term =>
+OAI/NumberTheory/Transcendence/PeriodRelations/AlgebraicNumbers/LinearAlgebra.lean:23: [elab] scoped elab "" tac:tactic : tactic => focus do
+OAI/NumberTheory/Transcendence/PeriodRelations/AlgebraicNumbers/LinearAlgebra.lean:36: [macro] scoped macro "" m:ident "" A:term : term =>
+OAI/NumberTheory/Transcendence/PeriodRelations/AlgebraicNumbers/LinearAlgebra.lean:40: [macro] scoped macro "" m:ident "" A:term : term =>
+OAI/NumberTheory/Transcendence/PeriodRelations/AlgebraicNumbers/LinearAlgebra.lean:45: [macro] local macro "" K:ident "" A:term : term =>
+OAI/NumberTheory/Transcendence/PeriodRelations/AlgebraicNumbers/LinearAlgebra.lean:83: [macro] scoped macro "" K:ident "" A:term : term =>
+OAI/NumberTheory/Transcendence/PeriodRelations/Compactification/GoodPairs.lean:395: [set_option] set_option maxHeartbeats 800000 in
+OAI/NumberTheory/Transcendence/PeriodRelations/Compactification/LocalComparison.lean:321: [set_option] set_option maxHeartbeats 800000 in
+OAI/NumberTheory/Transcendence/PeriodRelations/Compactification/LocalComparison.lean:501: [set_option] set_option maxHeartbeats 800000 in
+OAI/NumberTheory/Transcendence/PeriodRelations/ConstructibleMaps/Tactic.lean:167: [elab] elab &"" : tactic => liftMetaTactic fun g => do
+OAI/NumberTheory/Transcendence/PeriodRelations/ConstructibleMaps/Tactic.lean:172: [elab] elab &"" : tactic => liftMetaTactic step
+OAI/NumberTheory/Transcendence/PeriodRelations/External/Basic.lean:61: [macro] scoped macro "" bs:ebinders "" A:term : term => do
+OAI/NumberTheory/Transcendence/PeriodRelations/External/Specifications.lean:62: [macro] scoped macro "" : tactic => `(tactic|
+OAI/NumberTheory/Transcendence/PeriodRelations/External/Specifications.lean:122: [macro] scoped macro "" : tactic => `(tactic|
+OAI/NumberTheory/Transcendence/PeriodRelations/FiniteIntegrals/Series.lean:138: [opaque] opaque liftData :
+OAI/NumberTheory/Transcendence/PeriodRelations/FiniteMeasurement/ConstantField.lean:374: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/PeriodRelations/FiniteMeasurement/GaloisAction.lean:58: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/PeriodRelations/LocalMotives/Tensor.lean:53: [set_option] set_option quotPrecheck false in
+OAI/NumberTheory/Transcendence/PeriodRelations/Marked/AlgebraicFrame.lean:104: [set_option] set_option maxHeartbeats 600000 in
+OAI/NumberTheory/Transcendence/PeriodRelations/Marked/SparseGauge.lean:73: [set_option] set_option maxRecDepth 2000 in
+OAI/NumberTheory/Transcendence/PeriodRelations/Marked/SparseGauge.lean:178: [set_option] set_option maxRecDepth 2000 in
+OAI/NumberTheory/Transcendence/PeriodRelations/Marked/SparseGauge.lean:203: [set_option] set_option maxRecDepth 2000 in
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Basic.lean:541: [syntax] syntax ptCasePat := "" introName* ""
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Basic.lean:542: [syntax] syntax ptDestruct := &"" <|> &""
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Basic.lean:544: [syntax] syntax ptEquation := atomic(binderIdent "")
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Basic.lean:547: [elab] elab kw:ptDestruct eq:(ptEquation)? t:term "" pats:(ppSpace colGt ptCasePat)* : tactic =>
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Computation.lean:210: [syntax] syntax ebPlain := "" binderIdent+ "" term ""
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Computation.lean:211: [syntax] syntax ebInst := "" (atomic(ident ""))? term ""
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Computation.lean:212: [syntax] syntax ebBracketed := ebPlain <|> ebInst
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Computation.lean:213: [syntax] syntax ebMany := ebBracketed+
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Computation.lean:214: [syntax] syntax ebOne := binderIdent+ ("" term)?
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Computation.lean:215: [syntax] syntax ebinders := ebOne <|> ebMany
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Computation.lean:233: [macro] scoped macro "" bs:ebinders "" A:term : term => do
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Computation.lean:236: [macro] scoped macro "" bs:ebinders "" A:term : term => do
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Computation.lean:239: [macro] scoped macro "" bs:ebinders "" A:term : term => do
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Computation.lean:242: [macro] scoped macro "" x:ident "" p:term : term =>
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Computation.lean:245: [macro] scoped macro "" x:ident "" ty:term "" p:term : term =>
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Static.lean:149: [elab] elab &"" opts:effOpts : tactic => effTactic opts staticHook
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Static.lean:175: [elab] elab &"" xs:(ppSpace colGt ident)+ "" body:tacticSeq : tactic => focus do
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Attribute.lean:14: [initialize] initialize
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Attribute.lean:18: [initialize] initialize ruleExt : SimpleScopedEnvExtension Entry RuleTree ←
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Attribute.lean:48: [initialize] initialize
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Basic.lean:714: [syntax] syntax effOption := "" ident ("" term)? ""
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Basic.lean:715: [syntax] syntax effLemma := ("")? ident
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Basic.lean:716: [syntax] syntax effOpts :=
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Basic.lean:774: [elab] elab &"" opts:effOpts : tactic => effTactic opts
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Basic.lean:791: [syntax] syntax specialArg := &"" <|> &"" <|> &"" <|> &"" <|> &""
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Basic.lean:792: [syntax] syntax binderTarget := ident <|> ""
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Basic.lean:793: [syntax] syntax targetArg := atomic("" binderTarget "") term ""
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Basic.lean:794: [syntax] syntax spineArg := targetArg <|> specialArg <|> term:max
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Basic.lean:795: [syntax] syntax appSrc := term:max (ppSpace colGt spineArg)*
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Basic.lean:968: [elab] elab &"" src:appSrc : tactic =>
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Basic.lean:972: [elab] elab pre:havePrefix "" src:appSrc : tactic =>
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Basic.lean:976: [elab] elab pre:obtainPrefix "" src:appSrc : tactic =>
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:242: [initialize] initialize ptAtomAttr : TagAttribute ←
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:245: [initialize] initialize ptBundleAttr : TagAttribute ←
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:434: [elab] elab &"" : tactic => holeTactic fun hole => return [hole.goal]
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:469: [syntax] syntax inputPair := "" binderIdent "" binderIdent ""
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:470: [syntax] syntax introName := binderIdent <|> inputPair
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:478: [elab] elab &"" xs:(ppSpace colGt introName)+ : tactic =>
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:485: [elab] elab &"" : tactic => holeTactic fun hole => do
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:507: [elab] elab &"" t:term : tactic => holeTactic fun hole => do
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:564: [syntax] syntax havePrefix :=
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:567: [syntax] syntax obtainPrefix :=
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:579: [elab] elab pre:havePrefix "" t:term : tactic =>
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:583: [elab] elab &"" id:(ppSpace binderIdent)? "" t:term : tactic =>
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:591: [elab] elab pre:obtainPrefix "" t:term : tactic =>
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:606: [elab] elab &"" id:binderIdent "" p:term : tactic =>
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:619: [elab] elab &"" : tactic => holeTactic fun hole => do
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:640: [elab] elab &"" : tactic => holeTactic fun hole => decideConst hole true
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:643: [elab] elab &"" : tactic => holeTactic fun hole => decideConst hole false
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:660: [syntax] syntax effLoc := "" ident
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:666: [elab] elab &"" t:term h:(effLoc)? : tactic =>
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:681: [elab] elab &"" h:(effLoc)? : tactic =>
+OAI/NumberTheory/Transcendence/PeriodRelations/Polytime/Tactic/Steps.lean:686: [elab] elab &"" t:term : tactic => holeTactic fun hole => do
+OAI/NumberTheory/Transcendence/PeriodRelations/Tame/Frame.lean:155: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/PeriodRelations/Tame/IntegralBases.lean:197: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/PeriodRelations/TensorCost/GaussianWidth.lean:480: [decide +kernel] decide +kernel
+OAI/NumberTheory/Transcendence/PeriodSystems/PairFamily.lean:14: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Schanuel/Circuit/PairIsometry.lean:309: [elab] scoped elab &"" : tactic =>
+OAI/NumberTheory/Transcendence/Schanuel/Circuit/Tactic.lean:237: [elab] scoped elab &"" : tactic => liftMetaTactic (discharge true)
+OAI/NumberTheory/Transcendence/Schanuel/Circuit/Tactic.lean:242: [elab] scoped elab &"" : tactic => liftMetaTactic (discharge false)
+OAI/NumberTheory/Transcendence/Schanuel/MatrixAction/Intertwining.lean:55: [macro] local macro "" : tactic =>
+OAI/NumberTheory/Transcendence/Schanuel/Presentation/Permutation.lean:127: [elab] scoped elab &"" : tactic => liftMetaTactic MatrixIso.PermTrace.solve
+OAI/NumberTheory/Transcendence/Schanuel/StateSpace/Defect.lean:30: [macro] scoped macro "" : tactic =>
+OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Amplification.lean:23: [set_option] set_option maxHeartbeats 50000
+OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Boundary.lean:22: [set_option] set_option maxHeartbeats 50000
+OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Comparison.lean:17: [set_option] set_option maxHeartbeats 50000
+OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Defect.lean:16: [set_option] set_option maxHeartbeats 50000
+OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Expansion.lean:24: [set_option] set_option maxHeartbeats 50000
+OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Plane.lean:19: [set_option] set_option maxHeartbeats 50000
+OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Powers.lean:18: [set_option] set_option maxHeartbeats 50000
+OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Span.lean:17: [set_option] set_option maxHeartbeats 50000
+OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/UniformBounds.lean:17: [set_option] set_option maxHeartbeats 50000
+OAI/NumberTheory/Transcendence/Schanuel/TensorHeight/Weights.lean:19: [set_option] set_option maxHeartbeats 50000
+OAI/NumberTheory/Transcendence/Shared/CDer.lean:73: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Shared/Einstein.lean:284: [syntax] syntax (name := einsteinTac) &"" ("" num,* "")? : tactic
+OAI/NumberTheory/Transcendence/Shared/Einstein.lean:287: [syntax] syntax (name := einsteinBangTac) &"" ("" num,* "")? : tactic
+OAI/NumberTheory/Transcendence/Shared/Einstein.lean:289: [elab_rules] elab_rules : tactic
+OAI/NumberTheory/Transcendence/Shared/GenericPoint.lean:301: [syntax] syntax (name := genericPoint) "" (num ppSpace)? ident "" tacticSeq : tactic
+OAI/NumberTheory/Transcendence/Shared/GenericPoint.lean:318: [elab] elab:max "" id:ident ppSpace h:term:max : term => do
+OAI/NumberTheory/Transcendence/Shared/GenericPoint.lean:328: [elab] elab "" id:ident : tactic => withMainContext do
+OAI/NumberTheory/Transcendence/Shared/ModCyc.lean:18: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Shared/PowerGrade.lean:150: [macro] scoped macro "" : tactic =>
+OAI/NumberTheory/Transcendence/TateAlgebra/Basic.lean:301: [opaque] opaque liftData : {φ : T ι K r →L[K] A // ∀ f, φ f = ∑' d, coeff d f • g d} :=
+OAI/NumberTheory/Transcendence/TateAlgebra/Basic.lean:486: [opaque] opaque toWData (hr : 1 < r) :
+OAI/NumberTheory/Transcendence/TateAlgebra/Basic.lean:658: [opaque] opaque bindData :
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/Bound.lean:394: [syntax] syntax (name := diagBound) "" term:max ("" term,* "" ("" term,* "")?)? : tactic
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/Bound.lean:396: [elab_rules] elab_rules : tactic
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/BoundCore.lean:37: [opaque] opaque evalBundle : {f : G → ℕ // ∀ g, f g = g.c * s.T^g.t * s.B g.b * s.N^g.n} :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DiskPanel.lean:184: [set_option] set_option exponentiation.threshold 1100 in
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:601: [set_option] set_option exponentiation.threshold 5000 in
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:33: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCodec.lean:21: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:40: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:33: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostVerify.lean:21: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseA.lean:33: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoom.lean:400: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:45: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:24: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:34: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean:43: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBRows.lean:32: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:17: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean:20: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/SensorTwo/Loss.lean:177: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Tensor/SensorTwo/Network.lean:492: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Tensor/SensorTwo/Trim.lean:258: [set_option] set_option backward.isDefEq.respectTransparency false in
+OAI/NumberTheory/Transcendence/Torsion/Components.lean:92: [set_option] set_option backward.isDefEq.respectTransparency false in

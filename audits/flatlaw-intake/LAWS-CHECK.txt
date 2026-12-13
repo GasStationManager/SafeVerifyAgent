@@ -1,0 +1,4 @@
+mean width, R^2, exact: violations over 3000 trials: {'monotone': 0, 'submod': 0, 'jointconvex': 0, 'pair': 0, 'triangle': 0}
+mean width, R^3, Monte Carlo (tol 0.02 between MC values on common samples; 4 s.e. against exact values): violations over 60 trials: {'monotone': 0, 'submod': 0, 'jointconvex': 0, 'pair': 0, 'triangle': 0}
+negative control (diameter^2 is not submodular): 46 violations -> fires
+CONSISTENT: mean width satisfies every law taken for delta

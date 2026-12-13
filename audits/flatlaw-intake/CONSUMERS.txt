@@ -1,0 +1,48 @@
+OAI/LinearAlgebra/SpectralBooks/Book/BookTangentMarginal.lean:4:import OAI.LinearAlgebra.SpectralBooks.SpectralFlatLaw
+OAI/LinearAlgebra/SpectralBooks/Book/BookTangentMarginal.lean:161:    (P : SpectralPlacementPrices K X) (hX : CATZero X) (hjoint : P.JointlyConvexDiagonal hX)
+OAI/LinearAlgebra/SpectralBooks/Book/BookTangentMarginal.lean:168:  have hQ : Q.JointlyConvexDiagonal hB := fun x y t ht ↦
+OAI/LinearAlgebra/SpectralBooks/Book/BookTangentMarginal.lean:181:  have h := Q.flatDiagonalLaw_chart hB hQ (convex_convexHull _ _) hd
+OAI/LinearAlgebra/SpectralBooks/SpectralFlatLaw.lean:47:def JointlyConvexDiagonal : Prop :=
+OAI/LinearAlgebra/SpectralBooks/SpectralFlatLaw.lean:56:theorem jointlyConvexPriceOn_chart (hjoint : P.JointlyConvexDiagonal hX) {C : Set E}
+OAI/LinearAlgebra/SpectralBooks/SpectralFlatLaw.lean:84:theorem flatDiagonalLaw_chart_of_submodular
+OAI/LinearAlgebra/SpectralBooks/SpectralFlatLaw.lean:85:    (hsub : IntersectingSubmodular P.diagonal) (hjoint : P.JointlyConvexDiagonal hX)
+OAI/LinearAlgebra/SpectralBooks/SpectralFlatLaw.lean:92:  apply flatDiagonalLaw (C := C) (δ := fun T ↦ P.diagonal (T.image e)) _ hc S hS hSC
+OAI/LinearAlgebra/SpectralBooks/SpectralFlatLaw.lean:94:    hsub.image_of_monotone P.diagonal_mono e, P.jointlyConvexPriceOn_chart hX hjoint hc he,
+OAI/LinearAlgebra/SpectralBooks/SpectralFlatLaw.lean:100:theorem flatDiagonalLaw_chart (hjoint : P.JointlyConvexDiagonal hX)
+OAI/LinearAlgebra/SpectralBooks/SpectralFlatLaw.lean:105:  apply flatDiagonalLaw (C := C) (δ := fun T ↦ P.diagonal (T.image e)) _ hc S hS hSC
+OAI/LinearAlgebra/SpectralBooks/SpectralFlatLaw.lean:108:    P.jointlyConvexPriceOn_chart hX hjoint hc he,
+OAI/LinearAlgebra/SpectralBooks/SpectralFlatLaw.lean:115:theorem flatDiagonalLaw_isometry (hjoint : P.JointlyConvexDiagonal hX)
+OAI/LinearAlgebra/SpectralBooks/SpectralFlatLaw.lean:118:  P.flatDiagonalLaw_chart hX hjoint convex_univ (fun x _ y _ ↦ he.dist_eq x y)
+OAI/LinearAlgebra/SpectralBooks/GridSpectralLimit.lean:61:    (hX : ∀ n, CATZero (X n)) (hQ : ∀ n, (Q n).JointlyConvexDiagonal (hX n)) :
+OAI/LinearAlgebra/SpectralBooks/GridSpectralLimit.lean:62:    (metricLimit (o := o) U Q).JointlyConvexDiagonal (MetricLimit.catZero hX) := by
+OAI/LinearAlgebra/SpectralBooks/GridCubeExtension.lean:45:      P.JointlyConvexDiagonal hY) :
+OAI/LinearAlgebra/SpectralBooks/GridCubeExtension.lean:47:      Q.JointlyConvexDiagonal hY ∧ Nonempty (SpectralCubeCharts ι Q) := by
+OAI/LinearAlgebra/SpectralBooks/GridCubeExtension.lean:51:  simpa using H.flatDiagonalLaw_isometry hE (hjoint H hE) isometry_id S hS
+OAI/LinearAlgebra/SpectralBooks/FlatPatch.lean:70:theorem flatDiagonalLaw_of_tangentMeanWidth
+OAI/LinearAlgebra/SpectralBooks/SpectralBookOutward.lean:2:import OAI.LinearAlgebra.SpectralBooks.SpectralFlatLaw
+OAI/LinearAlgebra/SpectralBooks/SpectralBookOutward.lean:31:    (P : SpectralPlacementPrices K X) (hX : CATZero X) (hjoint : P.JointlyConvexDiagonal hX)
+OAI/LinearAlgebra/SpectralBooks/SpectralBookOutward.lean:47:    exact P.flatDiagonalLaw_chart hX hjoint hC he
+OAI/LinearAlgebra/SpectralBooks/CenteredFlatLaw.lean:70:  apply flatDiagonalLaw_of_tangentMeanWidth δ H.monotone H.submodular hS0
+OAI/LinearAlgebra/SpectralBooks/SpectralBookConstruction.lean:26:variable (P : SpectralPlacementPrices K X) (hX : CATZero X) (hjoint : P.JointlyConvexDiagonal hX)
+OAI/LinearAlgebra/SpectralBooks/GridCubeConstruction.lean:31:      P.JointlyConvexDiagonal hY) :
+OAI/LinearAlgebra/SpectralBooks/GridCubeConstruction.lean:33:      P.JointlyConvexDiagonal hY ∧ Nonempty (SpectralCubeCharts ι P) := by
+OAI/LinearAlgebra/SpectralBooks/FlatLaw.lean:23:theorem flatDiagonalLaw {C : Set E} {δ : Finset E → ℝ} (H : DiagonalPriceLawsOn C δ)
+OAI/LinearAlgebra/SpectralBooks/PlacedDiagonal.lean:2:import OAI.LinearAlgebra.SpectralBooks.SpectralFlatLaw
+OAI/LinearAlgebra/SpectralBooks/PlacedDiagonal.lean:79:    (hraw : RawDiagonalJointConvexity K) : P.JointlyConvexDiagonal hX := by
+OAI/LinearAlgebra/SpectralBooks/StudentTestFromBook.lean:5:import OAI.LinearAlgebra.SpectralBooks.SpectralFlatLaw
+OAI/LinearAlgebra/SpectralBooks/StudentTestFromBook.lean:33:    have hjoint : Q.JointlyConvexDiagonal hY := Q.jointlyConvexDiagonal_of_raw hY (SiteTensor.rawDiagonalJointConvexity K)
+OAI/LinearAlgebra/SpectralBooks/StudentTestFromBook.lean:34:    simpa using Q.flatDiagonalLaw_isometry hY hjoint isometry_id S hS
+OAI/LinearAlgebra/FiniteFourier/RadialPlaneLaws.lean:30:    P.JointlyConvexDiagonal (innerProductSpace_catZero Plane) := by
+OAI/LinearAlgebra/FiniteFourier/RadialPlaneLaws.lean:50:  simpa using P.flatDiagonalLaw_isometry (innerProductSpace_catZero Plane)
+OAI/LinearAlgebra/FiniteFourier/RectangleWidth.lean:2:import OAI.LinearAlgebra.SpectralBooks.SpectralFlatLaw
+OAI/Combinatorics/Sunflower/PlanarInput.lean:30:    have hjoint : P.JointlyConvexDiagonal hE :=
+OAI/Combinatorics/Sunflower/PlanarInput.lean:32:    simpa using P.flatDiagonalLaw_isometry hE hjoint isometry_id (S.map x) hS.map
+OAI/Hierarchy/BallWidth.lean:2:import OAI.LinearAlgebra.SpectralBooks.SpectralFlatLaw
+OAI/Hierarchy/BallWidth.lean:22:  apply flatDiagonalLaw (C := Set.univ) _ convex_univ S hS (Set.subset_univ _)
+OAI/NumberTheory/ExtendedRiemannHypothesis/TensorRate/FlatLaw.lean:30:/-- Evaluate via a map f (fixed through the application of flatDiagonalLaw). -/
+OAI/NumberTheory/ExtendedRiemannHypothesis/TensorRate/FlatLaw.lean:148:    exact flatDiagonalLaw laws hc s hs (by rw [← range]; rintro _ ⟨a,rfl⟩; exact (i a).property)
+OAI/NumberTheory/Transcendence/TensorRate/NormalCone.lean:336:theorem flatDiagonalLaw_of_tangentMeanWidth
+OAI/NumberTheory/Transcendence/TensorRate/FlatDiagonal.lean:83:  apply flatDiagonalLaw_of_tangentMeanWidth δ H.monotone H.submodular hS0
+OAI/NumberTheory/Transcendence/TensorRate/FlatDiagonal.lean:214:theorem flatDiagonalLaw {C : Set E} {δ : Finset E → ℝ} (H : DiagonalPriceLawsOn C δ)
+OAI/NumberTheory/Transcendence/TensorRate/FlatLaw.lean:29:/-- Evaluate via a map f (fixed through the application of flatDiagonalLaw). -/
+OAI/NumberTheory/Transcendence/TensorRate/FlatLaw.lean:148:    exact flatDiagonalLaw laws hc s hs (by rw [← range]; rintro _ ⟨a,rfl⟩; exact (i a).property)

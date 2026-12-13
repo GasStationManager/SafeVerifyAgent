@@ -1,0 +1,41 @@
+OAI/NumberTheory/Transcendence/Arith/AlgHeight/Int.lean:11: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Arith/Diophantine/Eliminate.lean:22: [set_option] set_option maxSynthPendingDepth 4
+OAI/NumberTheory/Transcendence/Arith/Scl.lean:975: [syntax] syntax (name := tacticScl)
+OAI/NumberTheory/Transcendence/MixedTate/LoopD/Scales.lean:17: [set_option] set_option maxHeartbeats 2000000 in
+OAI/NumberTheory/Transcendence/MixedTate/LoopD/Scales.lean:33: [set_option] set_option maxHeartbeats 4000000 in
+OAI/NumberTheory/Transcendence/PadicLogarithms/AffRep.lean:15: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/Horizontal.lean:26: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/Kummer.lean:26: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/LogData.lean:18: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/PolyRep.lean:23: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/Proof.lean:29: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/SplitDrop.lean:27: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/Torus/Certification.lean:19: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/Torus/Fourier.lean:29: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/Torus/Localization.lean:27: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/Torus/Moves.lean:19: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/TorusData.lean:19: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/PadicLogarithms/Trial.lean:22: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Shared/GenericPoint.lean:301: [syntax] syntax (name := genericPoint) "" (num ppSpace)? ident "" tacticSeq : tactic
+OAI/NumberTheory/Transcendence/Shared/GenericPoint.lean:318: [elab] elab:max "" id:ident ppSpace h:term:max : term => do
+OAI/NumberTheory/Transcendence/Shared/GenericPoint.lean:328: [elab] elab "" id:ident : tactic => withMainContext do
+OAI/NumberTheory/Transcendence/Shared/ModCyc.lean:18: [set_option] set_option autoImplicit false
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/Bound.lean:394: [syntax] syntax (name := diagBound) "" term:max ("" term,* "" ("" term,* "")?)? : tactic
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/Bound.lean:396: [elab_rules] elab_rules : tactic
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/BoundCore.lean:37: [opaque] opaque evalBundle : {f : G → ℕ // ∀ g, f g = g.c * s.T^g.t * s.B g.b * s.N^g.n} :=
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/DiskPanel.lean:184: [set_option] set_option exponentiation.threshold 1100 in
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/GrammarStep.lean:601: [set_option] set_option exponentiation.threshold 5000 in
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCargo.lean:33: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostCodec.lean:21: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostPacket.lean:40: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostSimulate.lean:33: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/HostVerify.lean:21: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseA.lean:33: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoom.lean:400: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseALoomHost.lean:45: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseASpeed.lean:24: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBOutput.lean:34: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBProfile.lean:43: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBRows.lean:32: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/PhaseBSlabs.lean:17: [set_option] set_option exponentiation.threshold 6000
+OAI/NumberTheory/Transcendence/Tensor/Diagonal/SeparatorMeso.lean:20: [set_option] set_option exponentiation.threshold 6000

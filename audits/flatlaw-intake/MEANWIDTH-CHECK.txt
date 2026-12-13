@@ -1,0 +1,8 @@
+segment len 3 in R^1                          lean-def=3.0000 textbook=3.0000 se=0.0069 OK
+segment len 5 in R^3                          lean-def=5.0053 textbook=5.0000 se=0.0116 OK
+triangle 3-4-5 in R^2                         lean-def=5.9988 textbook=6.0000 se=0.0095 OK
+triangle 3-4-5 in R^3, translated             lean-def=6.0309 textbook=6.0000 se=0.0148 OK
+singleton                                     lean-def=0.0367 textbook=0.0000 se=0.0288 OK
+square side 1 (expect half perimeter 2)       lean-def=1.9930 textbook=2.0000 se=0.0033 OK
+negative control (no sqrt(2pi)) segment len 3: 1.1965 -> fires
+ALL OK

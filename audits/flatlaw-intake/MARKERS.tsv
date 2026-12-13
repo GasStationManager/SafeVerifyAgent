@@ -1,0 +1,59 @@
+Classical.choose/choice	OAI/Geometry/HyperbolicGroups/CATZero.lean:18	def segment (h : CATZero X) (x y : X) : ℝ → X := (h x y).choose
+Classical.choose/choice	OAI/LinearAlgebra/MatrixMultiplication/Tensor/ComplexTensorFlattening.lean:45	let b₀ : B := Classical.choice inferInstance
+Classical.choose/choice	OAI/LinearAlgebra/SpectralBooks/Crossing.lean:84	let i := Classical.choice (inferInstance : Nonempty I)
+Classical.choose/choice	OAI/LinearAlgebra/SpectralBooks/DiagonalProduct.lean:35	let i₀ : I := Classical.choice inferInstance
+Classical.choose/choice	OAI/LinearAlgebra/SpectralBooks/MaskDiagonalPrice.lean:127	let a : α := Classical.choice inferInstance
+Classical.choose/choice	OAI/LinearAlgebra/SpectralBooks/PatchPrice.lean:86	refine ⟨fun S ↦ if hS : S.Nonempty then (hex S hS).choose else 0, ?_⟩
+Classical.choose/choice	OAI/LinearAlgebra/SpectralBooks/PlacedSpectralWires.lean:63	apply Classical.choice
+Classical.choose/choice	OAI/LinearAlgebra/SpectralBooks/PlacementDiagonal.lean:32	⟨((hS i).mp h).choose, ((hS i).mp h).choose_spec⟩
+Classical.choose/choice	OAI/LinearAlgebra/SpectralBooks/PriceSelection.lean:121	obtain ⟨i₀, _⟩ := hcover (Classical.choice inferInstance)
+Classical.choose/choice	OAI/LinearAlgebra/SpectralBooks/SiteSpectrum.lean:34	let o : I := Classical.choice inferInstance
+Classical.choose/choice	OAI/LinearAlgebra/SpectralBooks/SiteSpectrum.lean:53	let o : I := Classical.choice inferInstance
+Classical.choose/choice	OAI/LinearAlgebra/SpectralBooks/SiteTensor/DiagonalEmbedding.lean:29	let i₀ : I := Classical.choice inferInstance
+Classical.choose/choice	OAI/LinearAlgebra/SpectralBooks/SpectralDiagonal.lean:37	let i : I := Classical.choice inferInstance
+Classical.choose/choice	OAI/LinearAlgebra/SpectralBooks/SpectralDiagonal.lean:63	have : Nonempty (Fin S.card) := ⟨σ (Classical.choice inferInstance)⟩
+Classical.choose/choice	OAI/Probability/Perceptron/Cascade/PoissonLaplace.lean:378	if κ univ = 0 then Measure.dirac (Classical.choice ‹Nonempty S›) else (κ univ)⁻¹ • κ
+Classical.choose/choice	OAI/Probability/Perceptron/Variational/Trial.lean:339	let x₀ : X := Classical.choice ‹Nonempty X›
+instance	OAI/Geometry/HyperbolicGroups/Basic.lean:38	instance (K : FiniteComplex) : TopologicalSpace K.Carrier :=
+instance	OAI/LinearAlgebra/SpectralBooks/IncrementFormat.lean:28	instance (q k m L : ℕ) (i : IncrementSite k m) : Fintype (incrementOldInput q k m L i) :=
+instance	OAI/LinearAlgebra/SpectralBooks/IncrementFormat.lean:34	instance (q k m : ℕ) (i : IncrementSite k m) : Fintype (incrementSiteOutput q k m i) :=
+instance	OAI/LinearAlgebra/SpectralBooks/SiteTensor/Nonzero.lean:43	instance [Nonempty I] [Nontrivial K] : Nontrivial (TensorClass.{v} I K) := by
+instance	OAI/LinearAlgebra/SpectralBooks/SiteTensor/Nonzero.lean:48	instance [Nonempty I] [NoZeroDivisors K] : NoZeroDivisors (TensorClass.{v} I K) where
+instance	OAI/LinearAlgebra/SpectralBooks/SiteTensor/Quotient.lean:30	instance : LE (TensorClass.{v} I K) where
+instance	OAI/LinearAlgebra/SpectralBooks/SiteTensor/Quotient.lean:38	instance : PartialOrder (TensorClass.{v} I K) where
+instance	OAI/LinearAlgebra/SpectralBooks/SourceRestrictions.lean:27	instance {q k m : ℕ} (c : IncrementCoordinate q k m) : Decidable c.shared := by
+instance	OAI/LinearAlgebra/SpectralBooks/TensorSemiring.lean:27	instance : Add (TensorClass.{v} I K) where
+instance	OAI/LinearAlgebra/SpectralBooks/TensorSemiring.lean:31	instance : Mul (TensorClass.{v} I K) where
+instance	OAI/LinearAlgebra/SpectralBooks/TensorSemiring.lean:35	instance : Zero (TensorClass.{v} I K) := ⟨ofRaw (Raw.zero I K)⟩
+instance	OAI/LinearAlgebra/SpectralBooks/TensorSemiring.lean:36	instance : One (TensorClass.{v} I K) := ⟨ofRaw (Raw.one I K)⟩
+instance	OAI/LinearAlgebra/SpectralBooks/TensorSemiring.lean:74	instance : CommSemiring (TensorClass.{v} I K) where
+instance	OAI/LinearAlgebra/SpectralBooks/WidthSphere.lean:51	instance (e : S) : IsFiniteMeasure (widthSphereMeasure e) :=
+instance	OAI/LinearAlgebra/SpectralBooks/WidthSphere.lean:54	instance (e : S) : Measure.IsOpenPosMeasure (widthSphereMeasure e) :=
+instance	OAI/Probability/Perceptron/Cascade/PoissonLaplace.lean:111	instance countablePoissonLaw_probability {S : Type*} [MeasurableSpace S]
+instance	OAI/Probability/Perceptron/Cascade/PoissonLaplace.lean:380	instance finiteIntensityMarks_probability {S : Type*} [MeasurableSpace S] [Nonempty S]
+instance	OAI/Probability/Perceptron/Cascade/PoissonLaplace.lean:402	instance poissonRandomMeasureLaw_probability {S : Type*} [MeasurableSpace S] [Nonempty S]
+instance	OAI/Probability/Perceptron/Cascade/StableCascade.lean:24	instance stableCascadeNonempty (n : ℕ) : Nonempty (StableCascade n) := by
+instance	OAI/Probability/Perceptron/Interpolation/FiniteOverlap.lean:380	instance finitePoissonLaw_probability {S : Type*} [MeasurableSpace S]
+instance	OAI/Probability/Perceptron/Model.lean:14	instance : MeasurableSpace BrownianPath := borel BrownianPath
+instance	OAI/Probability/Perceptron/Model.lean:15	instance : BorelSpace BrownianPath := ⟨rfl⟩
+instance	OAI/Probability/Perceptron/Model.lean:53	instance : CoeFun Trial (fun _ => Time → ℝ) := ⟨Trial.toFun⟩
+instance	OAI/Probability/Perceptron/Pressure/FiniteTerminal.lean:387	instance (n : ℕ) : IsProbabilityMeasure (canonicalRadialMass n 1) := by
+instance	OAI/Probability/Perceptron/Sphere/GaussianPolar.lean:69	instance gaussianRadiusLaw_probability (n : ℕ) : IsProbabilityMeasure (gaussianRadiusLaw n) := by
+instance	OAI/Probability/Perceptron/Sphere/SphereBridge.lean:426	instance coordinateCascadeLaw_probability (d k : ℕ) (z : Fin k → ℝ) (r : ℝ≥0) :
+instance	OAI/Probability/Perceptron/Sphere/SphereIsometryMap.lean:238	local instance (N : ℕ) : IsFiniteMeasure (sphereLaw N) := by
+instance	OAI/Probability/Perceptron/Variational/CovarianceMatrix.lean:19	instance covarianceMatrixMeasurableSpace (ι : Type*) [Fintype ι] [DecidableEq ι] :
+instance	OAI/Probability/Perceptron/Variational/CovarianceMatrix.lean:23	instance covarianceMatrixBorelSpace (ι : Type*) [Fintype ι] [DecidableEq ι] :
+instance	OAI/Probability/Perceptron/Variational/FocusedShapeProbability.lean:293	instance decoratedCascadeNonempty (S : Type) [MeasurableSpace S] (n : ℕ) :
+instance	OAI/Probability/Perceptron/Variational/StableLogIntensity.lean:38	instance stableLogIntensity_sigmaFinite (b : ℝ) : SigmaFinite (stableLogIntensity b) := by
+instance	OAI/Probability/Perceptron/Variational/StableLogIntensity.lean:381	instance finiteMeasureCutKernel_finite {S : Type*} [MeasurableSpace S] (n : ℕ) :
+instance	OAI/Probability/Perceptron/Variational/StableMassKernel.lean:128	instance stableLogIntensity_noAtoms (b : ℝ) : NullSingletonClass (stableLogIntensity b) := by
+instance	OAI/Probability/Perceptron/Variational/StableMassKernel.lean:25	instance stableMassKernel_finite : IsFiniteKernel stableMassKernel := by
+instance	OAI/Probability/Perceptron/Variational/StableMassKernel.lean:35	instance stableCountKernel_sFinite : IsSFiniteKernel stableCountKernel :=
+instance	OAI/Probability/Perceptron/Variational/StableTotalBiasedLaw.lean:331	instance markedStableMassKernel_finite : IsFiniteKernel (markedStableMassKernel (S := S)) := by
+instance	OAI/Probability/Perceptron/Variational/StableTotalBiasedLaw.lean:341	instance markedStableCountKernel_sfinite : IsSFiniteKernel (markedStableCountKernel (S := S)) :=
+instance	OAI/Probability/Perceptron/Variational/Trial.lean:104	instance (N : ℕ) : IsProbabilityMeasure (unitSphereLaw (N + 1)) := by
+instance	OAI/Probability/Perceptron/Variational/Trial.lean:110	instance (N : ℕ) : IsProbabilityMeasure (sphereLaw (N + 1)) := by
+instance	OAI/Probability/Perceptron/Variational/Trial.lean:16	instance : IsProbabilityMeasure timeLaw := by
+instance	OAI/Probability/Perceptron/Variational/Trial.lean:20	instance : NullSingletonClass timeLaw := by
+set_option	OAI/LinearAlgebra/MatrixMultiplication/Arithmetic/Programs.lean:122	set_option linter.auxLemma false in
+set_option	OAI/LinearAlgebra/SpectralBooks/FormalCircuit.lean:76	set_option linter.auxLemma false in
