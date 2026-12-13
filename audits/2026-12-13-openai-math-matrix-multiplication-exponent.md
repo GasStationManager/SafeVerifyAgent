@@ -58,6 +58,21 @@ subadditive and monotone on 2·10⁶ random pairs (`tools/convex.py`), never abo
 upper bound nor below a published lower bound, and no explicit identity in the literature
 gives an exponent below 2.25.
 
+Two further alignment points. (i) Companion paper. The Lean proof does not depend on the
+companion "Euclidean geometry in the asymptotic spectrum of tensors": that paper's own
+formalisation, `OAI/LinearAlgebra/SpectralBooks/SpectralFlatLaw.lean`, is not among the 592
+closure modules, and the geometric content the lower bound needs (spectral distances on
+EPR-graph tensors, Busemann convexity, the six-site identity) is proved inside the closure
+under `MatrixExponent/Spectral/`. The written 9/4 paper does lean on the companion for tools
+stated without proof. (ii) Division. The comparator-checked headline is for division-free
+programs. The closure also proves `MatrixExponent.omega_eq : omega F = 9/4` for a
+rational-function model with a division gate (`MatrixExponent/RationalCircuits.lean`,
+definitions read; same three axioms), on the route to the headline. The paper's per-n
+statements (at least ⌈n^{9/4}/2⌉ nonscalar multiplication or division gates at every n ≥ 2;
+border rank ≥ n^{9/4}) were not found in the top-level files of the closure; the Lean
+theorems are asymptotic exponents counting all gates. Not all 592 modules were searched for
+them.
+
 ## 4. The argument, as read from the Lean
 
 Nodes in `mm-intake/argument/`; each cites only `file:line` that was read.
