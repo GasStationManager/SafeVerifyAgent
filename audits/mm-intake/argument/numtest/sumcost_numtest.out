@@ -1,0 +1,26 @@
+== per-bundle, one subround: selector bits vs wire bits saved ==
+b=  1 |menu|=       4 bsel=  2 z=       1  selector=2  saved=1/8  ok=False
+b=  1 |menu|=       4 bsel=  2 z=       8  selector=2  saved=1  ok=False
+b=  1 |menu|=       4 bsel=  2 z=      64  selector=2  saved=8  ok=True
+b=  1 |menu|=       4 bsel=  2 z= 1048576  selector=2  saved=131072  ok=True
+b=  3 |menu|=      50 bsel=  6 z=       1  selector=6  saved=1/8  ok=False
+b=  3 |menu|=      50 bsel=  6 z=       8  selector=6  saved=1  ok=False
+b=  3 |menu|=      50 bsel=  6 z=      64  selector=6  saved=8  ok=True
+b=  3 |menu|=      50 bsel=  6 z= 1048576  selector=6  saved=131072  ok=True
+b= 10 |menu|= 1000000 bsel= 20 z=       1  selector=20  saved=1/8  ok=False
+b= 10 |menu|= 1000000 bsel= 20 z=       8  selector=20  saved=1  ok=False
+b= 10 |menu|= 1000000 bsel= 20 z=      64  selector=20  saved=8  ok=False
+b= 10 |menu|= 1000000 bsel= 20 z= 1048576  selector=20  saved=131072  ok=True
+
+== trivial rank-one decomposition (menu 4^(b z)): bsel = 2bz ==
+b=1 z=1: selector bits/bundle=2, saved=1/8, ok=False
+b=1 z=8: selector bits/bundle=16, saved=1, ok=False
+b=1 z=64: selector bits/bundle=128, saved=8, ok=False
+b=3 z=1: selector bits/bundle=6, saved=1/8, ok=False
+b=3 z=8: selector bits/bundle=48, saved=1, ok=False
+b=3 z=64: selector bits/bundle=384, saved=8, ok=False
+
+== end-to-end per-copy budgets (exponents of 2, per unit J) ==
+c=1 e=1 Pb=1: B=2400  short/copy exp=-2396  long/copy exp=-11  target exp=-1  both below target: True
+c=5 e=7 Pb=3: B=4800  short/copy exp=-4786  long/copy exp=-15  target exp=-1  both below target: True
+c=20 e=40 Pb=10: B=14800  short/copy exp=-14738  long/copy exp=-30  target exp=-1  both below target: True
